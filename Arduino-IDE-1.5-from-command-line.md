@@ -12,8 +12,8 @@ arduino [--board **\<arch:core:board\>**] [--port **\<portname\>**] [--upload] *
 * Board is the identifier of the board to use, as defined in boards.txt, some examples:     
     `uno` for **Arduino Uno**      
     `atmega328diecimila` for **Arduino Duemilanove or Diecimila**       
-    `mega2560` for **Arduino Mega2560**
-    `arduino_due_x_dbg: for **Arduino Due (Programming Port)**
+    `mega2560` for **Arduino Mega2560**       
+    `arduino_due_x_dbg`: for **Arduino Due (Programming Port)**
 
 `--port portname` : Select the serial port to perform upload of the sketch.
 
