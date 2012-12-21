@@ -7,7 +7,7 @@ arduino [--board **\<package:arch:board\>**] [--port **\<portname\>**] [-v|--ver
 
 `--board package:arch:board` : Selects the board specified by the triple "package", "architecture" and "board".
 * Package is the identifier of the packager or vendor (the first level folders inside `hardware` folder). Use `arduino` if you don't have any 3rd party package installed.
-* Architecture could be any architecure installed inside the package (second level forlders inside `hardware` folder), for example, referring to `arudino` package we have:       
+* Architecture could be any architecture installed inside the package (second level folders inside `hardware` folder), for example, referring to `arduino` package we have:       
      `avr` for all AVR-based boards (like Uno, Mega or Leonardo)      
      `sam` for 32bit SAM-based boards (like Arduino Due)
 * Board is the identifier of the board to use, as defined in `boards.txt` contained in the architecture folder selected, some examples:     
@@ -18,7 +18,7 @@ arduino [--board **\<package:arch:board\>**] [--port **\<portname\>**] [-v|--ver
 
 `--port portname` : Select the serial port to perform upload of the sketch.
 
-`-v` or `--verbose` : Turn on verbose mode during build and upload.
+`-v` or `--verbose` : Turn ON verbose mode during build and upload.
 
 `--upload` : Build and upload the sketch to the board.
 
