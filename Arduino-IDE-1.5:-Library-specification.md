@@ -17,10 +17,10 @@ Let's look directly to an example:
     Servo/src/
     Servo/src/Servo.h
     Servo/src/Servo.cpp
-    Servo/src/avr/
-    Servo/src/avr/Servo.cpp
-    Servo/src/sam/
-    Servo/src/sam/Servo.cpp
+    Servo/src/arch-avr/
+    Servo/src/arch-avr/Servo.cpp
+    Servo/src/arch-sam/
+    Servo/src/arch-sam/Servo.cpp
     Servo/examples/
     Servo/examples/Sweep/Sweep.ino
     Servo/examples/Pot/Pot.ino
@@ -84,7 +84,7 @@ Example:
 
 When the user chooses a board the IDE automatically selects the correct library implementation for the board's architecture. If there isn't such implementation the library will be ignored.
 
-The examples are shown only if the library has an implementation for the currently selected board architecture.
+The examples are shown only if the library has an implementation for the currently selected board's architecture.
 
 Library packagers should agree on a common name for every available architecture.
 
