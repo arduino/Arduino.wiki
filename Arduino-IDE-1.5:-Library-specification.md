@@ -1,4 +1,3 @@
-
 WARNING
 
 # this document is a **DRAFT**. to be completed...
@@ -8,38 +7,86 @@ This new library format is intended to be used together with an automatic **Libr
 
 # New (multi-platform) libraries
 
-## What's new with the new library format?
+## Layout of folders and files
+
+Let's look directly to an example:
+
+    Servo/
+    Servo/library.properties
+    Servo/keywords.txt
+    Servo/src/
+    Servo/src/Servo.h
+    Servo/src/Servo.cpp
+    Servo/src/avr/
+    Servo/src/avr/Servo.cpp
+    Servo/src/sam/
+    Servo/src/sam/Servo.cpp
+    Servo/examples/
+    Servo/examples/Sweep/Sweep.ino
+    Servo/examples/Pot/Pot.ino
+    Servo/extra/
+    Servo/extra/Servo_Connectors.pdf
 
 There are a couple of new elements:
 
-1) a properties file called library.properties inside the library root folder. The Arduino IDE looks for this file and if found handles the library as a "New" library. This file also contains a bunch of useful metadata about the library itself.
+1) the most important is a properties file called **library.properties** inside the library root folder. The Arduino IDE looks for this file and if found handles the library as a "New" library. This file also contains a bunch of useful meta-data about the library itself (more on that below).
 
     Servo/library.properties
 
-2) the library's source code should be put inside a **src** folder. 
+2) the library's source code resides inside a **src** folder. 
 
-3) An optional folder for every architecture the library is going to support. For example:
+3) code for specific architectures resides in an optional sub-folder for every architecture the library is going to support. For example:
 
     Servo/src/... - source code (common to all architectures)
-    Servo/src/avr/... - source code (for AVR only)
-    Servo/src/sam/... - source code (for ARM only)
-    Servo/src/xxxx/... - source code (xxxx architecture)
+    Servo/src/arch-avr/... - source code (for AVR only)
+    Servo/src/arch-sam/... - source code (for ARM only)
+    Servo/src/arch-xxxx/... - source code (for an hypothetical xxxx architecture)
 
-4) An example folder (the same as for old-style libraries)
+4) examples resides in the **examples** folder (the same as for old-style libraries)
 
     Servo/examples/... - Examples, valid for all architecture
 
+5) an **extra** folder that can be used by the developer to put everything considered useful to be bundled with the library
+
+6) An important rule: **no other** sub-folders or files must be put inside the library root. Any root's sub-folder or file is reserved for future expansion of this specification.
+
 ## library.properties file format
 
-[...to be done...]
+This file contains a property list with various meta-data about the library. These data is used by a library management system that will allow to download and install a library (and its dependencies) automatically. There will be a centralized repository where (most of) all the libraries published will reside.
+
+### library properties list
+
+Every field in this file is UTF8 encoded.
+
+**name** - the actual name of the library    
+**author** - the author's username     
+**email** - the author’s name and email       
+**description** - a sentence or paragraph explaining the propose of the library     
+**homepage** - the URL of the library project, for a person to visit. Can be a github or similar page as well.     
+**architectures** - a list of supported architectures (wildcards allowed)       
+**version** - version string, numeric only       
+**dependencies** - a list of other libraries that are needed by this one, optionally including version numbers      
+**core-dependecies** - the core on which this library works on (multiple cores can be specified)      
+
+Example:
+
+    name=WebServer
+    author=cmaglie
+    email=Cristian Maglie <c.maglie@asdasd.com>
+    description=A library that makes coding Webserver a breeze.
+    homepage=http://asdasd.com/
+    architectures=avr,sam
+    version=1.0
+    dependencies=Ethernet (>=1.0)
+    core-dependencies=arduino (>=1.0.0)
+
+## IDE behaviour
 
 When the user chooses a board the IDE automatically selects the correct library implementation for the board's architecture. If there isn't such implementation the library will be ignored.
 
 The examples are shown only if the library has an implementation for the currently selected board architecture.
 
-The packagers should agree on a common name for every available architecture.
-
-The library.properties file is a safe way to detect _NEW_ libraries against old-style libraries.
+Library packagers should agree on a common name for every available architecture.
 
 ## How libraries are searched in the IDE
 
