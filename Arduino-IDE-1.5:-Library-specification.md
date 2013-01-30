@@ -38,9 +38,9 @@ There are a couple of new elements:
 3) code for specific architectures resides in an optional sub-folder for every architecture the library is going to support. For example:
 
     Servo/src/... - source code (common to all architectures)
-    Servo/src/arch-avr/... - source code (for AVR only)
-    Servo/src/arch-sam/... - source code (for ARM only)
-    Servo/src/arch-xxxx/... - source code (for an hypothetical xxxx architecture)
+    Servo/src/avr/... - source code (for AVR architecture only)
+    Servo/src/sam/... - source code (for ARM architecture only)
+    Servo/src/xxxx/... - source code (for an hypothetical xxxx architecture)
 
 4) examples resides in the **examples** folder (the same as for old-style libraries)
 
@@ -61,8 +61,9 @@ Every field in this file is UTF8 encoded.
 **name** - the actual name of the library    
 **author** - the author's username     
 **email** - the author’s name and email       
-**description** - a sentence or paragraph explaining the propose of the library     
-**homepage** - the URL of the library project, for a person to visit. Can be a github or similar page as well.     
+**sentence** - a sentence explaining the propose of the library     
+**paragraph** - a longer description of the library. The value of **sentence** always will be prepended, so you should start by writing the second sentence here.     
+**url** - the URL of the library project, for a person to visit. Can be a github or similar page as well.     
 **architectures** - a list of supported architectures (wildcards allowed)       
 **version** - version string, numeric only       
 **dependencies** - a list of other libraries that are needed by this one, optionally including version numbers      
@@ -73,12 +74,13 @@ Example:
     name=WebServer
     author=cmaglie
     email=Cristian Maglie <c.maglie@asdasd.com>
-    description=A library that makes coding Webserver a breeze.
-    homepage=http://asdasd.com/
+    sentence=A library that makes coding Webserver a breeze.
+    paragraph=Supports HTTP1.1 and you can do GET and POST.
+    url=http://asdasd.com/
     architectures=avr,sam
     version=1.0
     dependencies=Ethernet (>=1.0)
-    core-dependencies=arduino (>=1.0.0)
+    core-dependencies=arduino (>=1.5.0)
 
 ## IDE behaviour
 
