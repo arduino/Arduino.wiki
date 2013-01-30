@@ -17,10 +17,10 @@ Let's look directly to an example:
     Servo/src/
     Servo/src/Servo.h
     Servo/src/Servo.cpp
-    Servo/src/arch-avr/
-    Servo/src/arch-avr/Servo.cpp
-    Servo/src/arch-sam/
-    Servo/src/arch-sam/Servo.cpp
+    Servo/src/avr/
+    Servo/src/avr/Servo.cpp
+    Servo/src/sam/
+    Servo/src/sam/Servo.cpp
     Servo/examples/
     Servo/examples/Sweep/Sweep.ino
     Servo/examples/Pot/Pot.ino
