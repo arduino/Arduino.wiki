@@ -79,7 +79,7 @@ Example:
     url=http://asdasd.com/
     architectures=avr,sam
     version=1.0
-    dependencies=Ethernet (>=1.0)
+    dependencies=Ethernet (>=1.0),Servo (=2.0)
     core-dependencies=arduino (>=1.5.0)
 
 ## IDE behaviour
