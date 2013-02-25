@@ -2,8 +2,8 @@ WARNING
 
 # this document is a **DRAFT**. to be completed...
 
-This specification is a proposal for a new 3rd party library format to be used within Arduino IDE.
-This new library format is intended to be used together with an automatic **Libraries Manager**, that will be implemented in future versions of the Arduino IDE 1.5 series.
+This specification is a proposal for a new 3rd party library format to be used in Arduino IDE starting from version 1.5.
+This new library format is intended to be used together with an automatic **Libraries Manager**, that will be implemented in future versions of the Arduino IDE.
 
 # New 1.5 library format
 
@@ -11,11 +11,11 @@ This new library format is intended to be used together with an automatic **Libr
 
 The most important improvement is the possibility to add information about the library itself through a properties file called **library.properties**. 
 
-This file will allow a future *Libraries Manager* to search and install a library and its dependencies in an easy and automated way. There will be a centralized repository provided by Arduino where (hopefully) all the libraries published will reside.
+This file allows a future *Libraries Manager* to search and install a library and its dependencies in an easy and automated way. There will be a centralized repository, provided by Arduino, where (hopefully) all the published libraries will reside.
 
 ### library.properties file format
 
-The library.properties file is a key=value property list. Every field in this file is UTF8 encoded. The available fields are:
+The library.properties file is a key=value properties list. Every field in this file is UTF8 encoded. The available fields are:
 
 **name** - the actual name of the library    
 **author** - the author's username     
@@ -43,19 +43,19 @@ Example:
 
 ## Layout of folders and files
 
-An Arduino library is composed of many folders. Each folder is reserved for a specific purpose (sources, examples, documentation, etc). Many folders could be added as needed in future version of this specification.
+An Arduino library is composed of many folders. Each folder is reserved for a specific purpose (sources, examples, documentation, etc). Folders not covered in this specification may be added, as needed, in future revisions.
 
 ### Source code
 
-The library's source code resides inside the **src** folder.    
-Some libraries are optimized or contains code that runs on a specific CPU architecture. Such code should be placed in a sub-folder of the **arch** folder for every architecture the library is going to support. For example:
+The library's source code resides in the **src** folder.    
+Some libraries are optimized or contains code that runs on a specific CPU architecture: such code should be placed in a sub-folder of the **arch** folder for every architecture the library is going to support. For example:
 
     Servo/src/... - source code common to all architectures.
     Servo/arch/avr/... - source code optimized for AVR architecture only
     Servo/arch/sam/... - source code optimized for ARM architecture only
     Servo/arch/xxxx/... - source code optimized for an hypothetical xxxx architecture
 
-We can also put unoptimized code inside a folder called **default**. This folder will be used when a version optimized for the current architecture is not found.
+We can also provide an unoptimized variant inside a folder called **arch/default**. This folder will be used when a version optimized for the current architecture is not found.
 
     Servo/arch/default/... - source code not optimized
 
@@ -64,17 +64,17 @@ For example, if we try to compile the above library for a board based on avr arc
     Servo/src/*
     Servo/arch/avr/*
 
-If we choose a board based on an architecture different from both avr and sam, the default folder is compiled:
+If we choose a board based on an architecture that is different from both avr and sam, the **default** folder is compiled:
 
     Servo/src/*
     Servo/arch/default/*
 
-The implementation found inside *default* may use the generic function provided by the Arduino core or by the standard C libraries, that are slower but have the advantage to be portable across different architectures.
+The implementation found inside *default* may use the generic functions provided by the Arduino core or use the standard C libraries, that are slower, but they have the advantage to be portable across different architectures.
 
-### Examples
+### Library Examples
 
-Examples must be placed in the **examples** folder (the same as for old-style libraries).    
-Note that the **examples** folder should be named exactly like that (with lower case letters).   
+Library examples must be placed in the **examples** folder (the same as for old-style libraries).    
+Note that the **examples** folder must be written exactly like that (with lower case letters).   
 
     Servo/examples/... - Examples, valid for all architecture
 
@@ -82,9 +82,9 @@ The sketches contained inside the examples folder will be shown in the Examples 
 
 ### Extra documentation
 
-An **extra** folder can be used by the developer to put everything considered useful to be bundled within the library. The content of this folder is totally ignored by the IDE, so the library's developer is free to put anything inside. 
+An **extra** folder can be used by the developer to put documentation or other stuff to be bundled with the library. Consider that the files placed inside this folder will increase the size of the library, so putting a 20MB PDF in a library that weights a bunch of kilobytes may be not a good idea.
 
-On the other hand, the developer is denied to put anything that is not covered in this specification *outside* the **extra** folder.
+The content of the *extra* folder is totally ignored by the IDE, so the library's developer is free to put anything inside. On the other hand, the developer is denied to put anything that is not covered in this specification *outside* the **extra** folder.
 
 ### Keywords
 
@@ -142,12 +142,12 @@ means that the library is shown only for AVR and SAM architectures, while:
 
 means that the library is shown for every architecture.
 
-Library packagers should agree on names used for every available architecture.
+Library packagers should agree on short-names used for every available architecture.
 
 # Old library format (pre-1.5)
 
 Old libraries are deprecated, but they can still be used on the Arduino IDE 1.5 series.
 
-By the way, future series of the IDE at some point will drop pre-1.5 libraries support, when the new library format become more widespread.
+By the way, future releases of the IDE, at some point, will drop the pre-1.5 libraries support, when the new library format become more widespread.
 
 With the old libraries we didn't have any information on the architecture they works on: the library is always shown by the IDE but its not guaranteed to work on every architecture. This is the best we can do with pre-1.5 libraries.
