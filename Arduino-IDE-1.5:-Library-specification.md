@@ -124,6 +124,9 @@ Some notes:
 - there are two examples, these are the same for every architecture
 - there is one PDF file provided as documentation
 
+You can see an example of how an existing library can be ported to the new structure here : https://github.com/cmaglie/LibTest/tree/master/libraries 
+In this example, the Servo library is the pre-1.5 version. Servo2 is the 1.5+ version of the library, explicitly supporting two different architectures.
+
 ## IDE behaviour
 
 When the user chooses a board the IDE automatically selects the correct library implementation for the board's architecture. If a library doesn't provide an implementation for the currently selected architecture, the library is not showed at all and cannot be selected. Also the examples are shown only if the library has an implementation for the currently selected board's architecture.
