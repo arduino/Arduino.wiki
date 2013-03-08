@@ -5,6 +5,8 @@ WARNING
 This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE starting from version 1.5.4.
 This new library format is intended to be used together with an automatic **Library Manager**, that will be implemented in future versions of the Arduino IDE.
 
+### See also
+
 The Arduino library style guide is here : http://arduino.cc/en/Reference/APIStyleGuide
 
 The style guide for examples is here : http://arduino.cc/en/Reference/StyleGuide
@@ -128,8 +130,8 @@ Some notes:
 - there are two examples, these are the same for every architecture
 - there is one PDF file provided as documentation
 
-You can see an example of how an existing library can be ported to the new structure here : https://github.com/cmaglie/LibTest/tree/master/libraries 
-In this example, the Servo library is the pre-1.5 version. Servo2 is the 1.5+ version of the library, explicitly supporting two different architectures.
+You can see an example of how an existing library can be ported to the new structure here: https://github.com/cmaglie/LibTest/tree/master/libraries/Servo2
+Servo2 is the 1.5+ version of the library, explicitly supporting two different architectures.
 
 ## IDE behaviour
 
