@@ -5,6 +5,9 @@ WARNING
 This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE starting from version 1.5.4.
 This new library format is intended to be used together with an automatic **Library Manager**, that will be implemented in future versions of the Arduino IDE.
 
+The Arduino library style guide is here : http://arduino.cc/en/Reference/APIStyleGuide
+The style guide for examples is here : http://arduino.cc/en/Reference/StyleGuide
+
 # New 1.5 library format
 
 ## Library metadata
