@@ -60,38 +60,61 @@ will set the variable **tools.bossac.cmd** to the value **bossac** on linux and 
 
 ## Build process and platform.txt configuration file
 
-The platform.txt file is used to configure the build process performed by the Arduino IDE through a list of **recipes**. Each recipe specify how to call the compiler or tools for every build step and which parameter should be passed to them.
+The platform.txt file is used to configure the build process performed by the Arduino IDE through a list of **recipes**. Each recipe specify how to call the compiler or tools for every build step and which parameter should be passed from command line.
 
-The build process is performed by the Arduino IDE in 6 steps
+### Recipes to compile source code
 
-### 1. Source compile
-
-The Arduino IDE determine a list of files to compile. This list contains source code in C (.c files), C++ (.cpp files) or Assembly (.S files). Every language is compiled using its respective **recipe**
+The Arduino IDE determine a list of files to compile. Each file could be source code in C (.c files), C++ (.cpp files) or Assembly (.S files). Every language is compiled using its respective **recipe**
 
 ```
 recipe.c.o.pattern       - for C files
 recipe.cpp.o.pattern     - for CPP files
 recipe.S.o.pattern       - for Assembly files
 ```
-these **recipe** variables can be built using the following utility variables set by the IDE for each file:
+the recipes variables can be built concatenating utility variables set by the IDE for each file:
 ```
 ide_version              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
 includes                 - the list of include paths in the format "-I/include/path -I/another/path...."
 source_file              - the path to the source file
 object_file              - the path to the output file
 ```
+For example the following is used for AVR:
+```
+## Compiler global definitions
+compiler.path={runtime.ide.path}/tools/avr/bin/
+compiler.c.cmd=avr-gcc
+compiler.c.flags=-c -g -Os -w -ffunction-sections -fdata-sections -MMD
 
+[......]
 
-TODO
-The recipes are defined for each type of file to be compiled (C, C++) through the variables:
+## Compile c files
+recipe.c.o.pattern="{compiler.path}{compiler.c.cmd}" {compiler.c.flags} -mmcu={build.mcu} -DF_CPU={build.f_cpu} -DARDUINO={runtime.ide.version} -DARDUINO_{build.board} -DARDUINO_ARCH_{build.arch} {build.extra_flags} {includes} "{source_file}" -o "{object_file}"
+```
+Note: the variables **build.something** are taken from the **boards.txt**, we will look at this later.
 
+The list of files to compile is composed by:
+- the user's Sketch
+- the selected board's Core
+- the Libraries used in the sketch
 
+### Recipes to build core.a archive file
 
+The selected board's Core is compiled as described in the previous paragraph, but the object files obtained are also archived using the **recipe.ar.pattern**.
 
-    recipe.ar.pattern
-    recipe.c.combine.pattern
-    recipe.objcopy.eep.pattern
-    recipe.objcopy.hex.pattern
-    recipe.size.pattern
-    recipe.size.regex
+TODO...
+the recipe can be built concatenating the following utility variables set by the IDE for each file:
+```
+ide_version              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
+object_file              - the object file to include in the archive
+archive_file             - the name of the resulting archive (ex. "core.a")
+```
+For example the following is used for AVR:
+```
+compiler.ar.cmd=avr-ar
+compiler.ar.flags=rcs
 
+[......]
+
+## Create archives
+recipe.ar.pattern="{compiler.path}{compiler.ar.cmd}" {compiler.ar.flags} "{build.path}/{archive_file}" "{object_file}"
+```
