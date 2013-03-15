@@ -101,7 +101,6 @@ The list of files to compile is composed by:
 
 The selected board's Core is compiled as described in the previous paragraph, but the object files obtained are also archived using the **recipe.ar.pattern**.
 
-TODO...
 the recipe can be built concatenating the following utility variables set by the IDE for each file:
 ```
 ide_version              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
@@ -118,3 +117,26 @@ compiler.ar.flags=rcs
 ## Create archives
 recipe.ar.pattern="{compiler.path}{compiler.ar.cmd}" {compiler.ar.flags} "{build.path}/{archive_file}" "{object_file}"
 ```
+
+### Recipes for linking
+
+All the artifacts produced by the previous steps (sketch and libraries object files and core.a archive) are linked together using the **recipe.c.combine.pattern** 
+
+the recipe can be built concatenating the following utility variables set by the IDE:
+```
+ide_version              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
+object_files             - the list of object files to include in the archive ("file1.o file2.o ....")
+archive_file             - the name of the core archive file (ex. "core.a")
+```
+For example the following is used for AVR:
+```
+compiler.c.elf.flags=-Os -Wl,--gc-sections
+compiler.c.elf.cmd=avr-gcc
+
+[......]
+
+## Combine gc-sections, archives, and objects
+recipe.c.combine.pattern="{compiler.path}{compiler.c.elf.cmd}" {compiler.c.elf.flags} -mmcu={build.mcu} -o "{build.path}/{build.project_name}.elf" {object_files} "{build.path}/{archive_file}" "-L{build.path}" -lm
+```
+
+TODO....
