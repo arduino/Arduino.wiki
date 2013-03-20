@@ -60,6 +60,19 @@ We can specify an OS-specific value for a variable. For example the following sn
 
 will set the variable **tools.bossac.cmd** to the value **bossac** on linux and macos and **bossac.exe** on windows.
 
+## platform.txt
+
+The platform.txt file contains information about a bunch of platform's specific aspects (compilers
+command line flags, path, system libraries, etc.). In addition it defines also the following meta-data:
+
+```
+name=Arduino AVR Boards
+version=1.5.3
+```
+
+The **name** variable will be shown in the Boards menu of the Arduino IDE. The **version** variable
+currently unused but it will be available for future extensions.
+
 ## Build process and platform.txt configuration file
 
 The platform.txt file is used to configure the build process performed by the Arduino IDE through a list of **recipes**. Each recipe specify how to call the compiler or tools for every build step and which parameter should be passed from command line.
