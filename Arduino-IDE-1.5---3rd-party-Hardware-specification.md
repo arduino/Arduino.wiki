@@ -60,7 +60,7 @@ We can specify an OS-specific value for a variable. For example the following sn
 
 will set the variable **tools.bossac.cmd** to the value **bossac** on linux and macos and **bossac.exe** on windows.
 
-## platform.txt
+# platform.txt
 
 The platform.txt file contains information about a bunch of platform's specific aspects (compilers
 command line flags, path, system libraries, etc.). In addition it defines also the following meta-data:
@@ -183,5 +183,25 @@ For AVR we have:
 recipe.size.pattern="{compiler.path}{compiler.size.cmd}" -A "{build.path}/{build.project_name}.hex"
 recipe.size.regex=Total\s+([0-9]+).*
 ```
+
+# boards.txt
+
+This file contains definitions and meta-data for the supported boards. Every board must be referred through a short name: the board ID. The settings for a board are defined through a set of variables
+whose name begins with the board ID as prefix.
+
+For example: the board ID chosen for the "Arduino Uno" board is "uno" and an extract of the Uno configuration (in boards.txt file) looks like:
+
+```
+[......]
+uno.name=Arduino Uno
+uno.build.mcu=atmega328p
+uno.build.f_cpu=16000000L
+uno.build.board=AVR_UNO
+uno.build.core=arduino
+uno.build.variant=standard
+[......]
+```
+
+the variable **uno.name** is the extended name of the board that will be shown in the Boards menu of the Arduino IDE. The other variables are used to override the global configuration of the IDE when the use selects the board. The value of these variables will be available in other configuration files (this explains the presence of **{build.mcu}** or **{build.board}** in the recipes of platform.txt).
 
 TODO....
