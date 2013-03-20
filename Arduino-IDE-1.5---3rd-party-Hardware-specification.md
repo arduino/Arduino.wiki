@@ -202,6 +202,6 @@ uno.build.variant=standard
 [......]
 ```
 
-the variable **uno.name** is the extended name of the board that will be shown in the Boards menu of the Arduino IDE. The other variables are used to override the global configuration of the IDE when the use selects the board. The value of these variables will be available in other configuration files (this explains the presence of **{build.mcu}** or **{build.board}** in the recipes of platform.txt).
+the variable **uno.name** contains the extended name of the board that is shown in the Boards menu of the Arduino IDE. The other variables are used to override the global configuration of the IDE when the use selects the board. The value of these variables will be available in other configuration files (this explains the presence of **{build.mcu}** or **{build.board}** in the recipes of platform.txt for example).
 
 TODO....
