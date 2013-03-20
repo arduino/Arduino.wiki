@@ -40,6 +40,8 @@ The configuration files are a list of "variable=value" properties. The *value* o
 
 in this example the variable **recipe.c.o.pattern** will be set to **/tools/g++_arm_none_eabi/bin/arm-none-eabi-gcc** that is the composition of the two variables **compiler.path** and **compiler.c.cmd**.
 
+Lines starting with # are comments and will be ignored.
+
 ### Global Predefined variables
 
 The Arduino IDE sets the following variables that can be used in all configurations files:
@@ -137,6 +139,36 @@ compiler.c.elf.cmd=avr-gcc
 
 ## Combine gc-sections, archives, and objects
 recipe.c.combine.pattern="{compiler.path}{compiler.c.elf.cmd}" {compiler.c.elf.flags} -mmcu={build.mcu} -o "{build.path}/{build.project_name}.elf" {object_files} "{build.path}/{archive_file}" "-L{build.path}" -lm
+```
+
+### Recipes for executables and eeprom binary data extraction
+
+Two extra steps are performed by the IDE at the end of objects linking **recipe.objcopy.eep.pattern**
+and **recipe.objcopy.hex.pattern**.
+
+There are no specific variables set by the IDE. 
+
+AVR platform has the following:
+
+```
+## Create eeprom
+recipe.objcopy.eep.pattern="{compiler.path}{compiler.objcopy.cmd}" {compiler.objcopy.eep.flags} "{build.path}/{build.project_name}.elf" "{build.path}/{build.project_name}.eep"
+
+## Create hex
+recipe.objcopy.hex.pattern="{compiler.path}{compiler.elf2hex.cmd}" {compiler.elf2hex.flags} "{build.path}/{build.project_name}.elf" "{build.path}/{build.project_name}.hex"
+```
+
+### Recipes to compute binary sketch size
+
+At the end of the build the Arduino IDE shows the final binary sketch size to the user. The size is 
+calculated using the recipe **recipe.size.pattern**. The output of the recipe is parsed through the regular expression in the variable **recipe.size.regex**. The regular expression should match the output part that shows the sketch size.
+
+For AVR we have:
+
+```
+## Compute size
+recipe.size.pattern="{compiler.path}{compiler.size.cmd}" -A "{build.path}/{build.project_name}.hex"
+recipe.size.regex=Total\s+([0-9]+).*
 ```
 
 TODO....
