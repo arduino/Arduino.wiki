@@ -189,7 +189,7 @@ recipe.size.regex=Total\s+([0-9]+).*
 This file contains definitions and meta-data for the supported boards. Every board must be referred through a short name: the board ID. The settings for a board are defined through a set of variables
 whose name begins with the board ID as prefix.
 
-For example: the board ID chosen for the "Arduino Uno" board is "uno" and an extract of the Uno configuration (in boards.txt file) looks like:
+For example: the board ID chosen for the "Arduino Uno" board is "uno", an extract of the Uno configuration (in boards.txt file) looks like:
 
 ```
 [......]
@@ -202,6 +202,31 @@ uno.build.variant=standard
 [......]
 ```
 
-the variable **uno.name** contains the extended name of the board that is shown in the Boards menu of the Arduino IDE. The other variables are used to override the global configuration of the IDE when the use selects the board. The value of these variables will be available in other configuration files (this explains the presence of **{build.mcu}** or **{build.board}** in the recipes of platform.txt for example).
+the **name** variable (**uno.name**) contains the extended name of the board that is shown in the Boards menu of the Arduino IDE. 
+
+The other variables are used to override the global configuration of the IDE when the use selects the board. The value of these variables will be available in other configuration files: this explains the presence of **{build.mcu}** or **{build.board}** in the recipes of platform.txt for example.
+
+## Selecting Core with build.core variable
+
+The board's variable **build.core** is used by the Arduino IDE to find the core to compile and link with the sketch. Cores are placed inside the **cores** subfolder, and different cores can be provided inside a single platform. For example the following could be a valid layout:
+
+```
+hardware/arduino/avr/cores/         - Cores folder for AVR architecture, arduino package
+hardware/arduino/avr/cores/arduino  - Arduino Core
+hardware/arduino/avr/cores/rtos     - an hypotetical RTOS Core
+```
+
+in this case a specific board can refer to the Arduino core by setting the **build.core** variable to:
+
+```
+uno.build.core=arduino
+```
+
+or may use the hypotetic RTOS core with
+
+```
+uno.build.core=rtos
+```
+
 
 TODO....
