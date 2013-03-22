@@ -3,7 +3,8 @@ WARNING
 # this document is a **DRAFT** and work in progress
 
 This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE starting from version 1.5.4.
-This new library format is intended to be used together with an automatic **Library Manager**, that will be implemented in future versions of the Arduino IDE.
+This new library format is intended to be used together with an automatic **Library Manager**, that will be implemented in future versions of the Arduino IDE. The Library Manager will allow users to automatically download and install the libraries needed in their projects, taking care of dependencies between libraries, with an easy to use graphic interface.
+Eventually, there will be an online centralized repository, provided by Arduino, where contributed libraries will reside.
 
 ### See also
 
@@ -17,7 +18,7 @@ The style guide for examples is here : http://arduino.cc/en/Reference/StyleGuide
 
 The most important improvement is the possibility to add information about the library itself through a properties file called **library.properties**. 
 
-This file will allow the future *Library Manager* to search and install a library and its dependencies in an easy and automated way. Eventually, there will be a centralized repository, provided by Arduino, where contributed libraries will reside.
+This file will allow the future *Library Manager* to search and install a library and its dependencies in an easy and automated way.
 
 ### library.properties file format
 
