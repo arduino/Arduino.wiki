@@ -77,6 +77,15 @@ currently unused but it will be available for future extensions.
 
 The platform.txt file is used to configure the build process performed by the Arduino IDE through a list of **recipes**. Each recipe specify how to call the compiler or tools for every build step and which parameter should be passed from command line.
 
+The Arduino IDE sets the following variables available in every step of the build process:
+
+```
+build.path
+build.project_name
+```
+
+**TODO**
+
 ### Recipes to compile source code
 
 The Arduino IDE determine a list of files to compile. Each file could be source code in C (.c files), C++ (.cpp files) or Assembly (.S files). Every language is compiled using its respective **recipe**
@@ -208,7 +217,7 @@ The other variables are used to override the global configuration of the IDE whe
 
 ## Selecting Core with build.core variable
 
-The board's variable **build.core** is used by the Arduino IDE to find the core to compile and link with the sketch. Cores are placed inside the **cores** subfolder, and different cores can be provided inside a single platform. For example the following could be a valid layout:
+The board's variable **build.core** is used by the Arduino IDE to find the core to compile and link with the sketch. Cores are placed inside the **cores** subfolder, and different cores can be provided within a single platform. For example the following could be a valid layout:
 
 ```
 hardware/arduino/avr/cores/         - Cores folder for AVR architecture, arduino package
@@ -216,7 +225,7 @@ hardware/arduino/avr/cores/arduino  - Arduino Core
 hardware/arduino/avr/cores/rtos     - an hypotetical RTOS Core
 ```
 
-in this case a specific board can refer to the Arduino core by setting the **build.core** variable to:
+in this case a specific board can use the Arduino core by setting the **build.core** variable to:
 
 ```
 uno.build.core=arduino
@@ -227,6 +236,50 @@ or may use the hypotetic RTOS core with
 ```
 uno.build.core=rtos
 ```
+
+In any case the contents of the selected core folder are compiled and the folder path is added to the search path for include files.
+
+## Core variants and build.variant variable
+
+Specific boards that needs tweaking on default core configuration (different pin mapping is a typical example) could use the **variant** folder as an additional folder that is compiled together with the **core** and allows to easily add specific configurations. 
+
+The variants must be place inside the **variant** forlder in the current architecure, for example Arduino AVR uses:
+
+```
+hardware/arduino/avr/variant/            - Variant folder for AVR architecture, arduino package
+hardware/arduino/avr/variant/standard    - mega328 based variants
+hardware/arduino/avr/variant/leonardo    - mega32u4 based variants
+```
+
+in this case a specific board can use the *standard* variant by setting the **build.variant** variable to:
+
+```
+[.....]
+uno.build.core=arduino
+uno.build.variant=standard
+[.....]
+```
+
+or may use the *leonardo* variant with
+
+```
+[.....]
+leonardo.build.core=arduino
+leonardo.build.variant=leonardo
+[.....]
+```
+
+In any case the contents of the selected variant folder are compiled and the folder path is added to the search path for include files *before* the core (this means that if the same include file is present in both core folder and variant folder the variant folder has priority).
+
+# Tools
+
+The Arduino IDE uses external command line tools to upload the compiled sketch to the board or to burn bootloaders using external programmers. Currently *avrdude* is used for AVR based boards and *bossac* for SAM based boards, but there is no limit.
+
+Tools are configured inside the platform.txt file. Every Tool is identified by a short name, the Tool ID, and its configuration variables have the name staring with **tool.TOOLID.** prefix.
+
+**TODO**
+
+# Sketch upload configuration
 
 
 TODO....
