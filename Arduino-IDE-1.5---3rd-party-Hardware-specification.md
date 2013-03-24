@@ -199,7 +199,7 @@ For AVR we have:
 
 # boards.txt
 
-This file contains definitions and meta-data for the supported boards. Every board must be referred through a short name: the board ID. The settings for a board are defined through a set of variables
+This file contains definitions and meta-data for the supported boards. Every board must be referred through its short name, the board ID. The settings for a board are defined through a set of variables
 whose name begins with the board ID as prefix.
 
 For example: the board ID chosen for the "Arduino Uno" board is "uno", an extract of the Uno configuration (in boards.txt file) looks like:
@@ -213,106 +213,121 @@ For example: the board ID chosen for the "Arduino Uno" board is "uno", an extrac
     uno.build.variant=standard
     [......]
 
-the **name** variable *uno.name* contains the extended name of the board that is shown in the Boards menu of the Arduino IDE. 
+the **uno.name** variable contains the extended name of the board shown in the Boards menu of the Arduino IDE. 
 
-The other variables are used to override the global configuration of the IDE when the use selects the board. The value of these variables will be available in other configuration files: this explains the presence of **{build.mcu}** or **{build.board}** in the recipes of platform.txt.
+The other variables are used to override the global configuration of the IDE when the user selects the board. These variables will be globally available (in other configuration files too) without the board ID prefix: this explains the presence of **{build.mcu}** or **{build.board}** in the platform.txt recipes.
 
-## Selecting Core (build.core variable)
+## Cores
 
-The board's variable **build.core** is used by the Arduino IDE to find the core to compile and link with the sketch. Cores are placed inside the **cores** subfolder, and different cores can be provided within a single platform. For example the following could be a valid layout:
+Cores are placed inside the **cores** subfolder. Many different cores can be provided within a single platform. For example the following could be a valid platform layout:
 
-```
-hardware/arduino/avr/cores/         - Cores folder for AVR architecture, arduino package
-hardware/arduino/avr/cores/arduino  - Arduino Core
-hardware/arduino/avr/cores/rtos     - an hypotetical RTOS Core
-```
+    hardware/arduino/avr/cores/         - Cores folder for "avr" architecture, package "arduino"
+    hardware/arduino/avr/cores/arduino  - Arduino Core
+    hardware/arduino/avr/cores/rtos     - an hypotetical RTOS Core
 
-in this case a specific board can use the Arduino core by setting the **build.core** variable to:
+The board's variable **build.core** is used by the Arduino IDE to find the core that must be compiled and linked with the sketch. For example if a board needs the Arduino core the **build.core** variable should be set to:
 
-```
-uno.build.core=arduino
-```
+    uno.build.core=arduino
 
-or may use the hypotetic RTOS core with
+or if the RTOS core is needed to:
 
-```
-uno.build.core=rtos
-```
+    uno.build.core=rtos
 
-In any case the contents of the selected core folder are compiled and the folder path is added to the search path for include files.
+In any case the contents of the selected core folder are compiled and the core folder path is added to the inlcude files search path.
 
-## Core variants and build.variant variable
+## Core Variants
 
-Specific boards that needs tweaking on default core configuration (different pin mapping is a typical example) could use the **variant** folder as an additional folder that is compiled together with the **core** and allows to easily add specific configurations. 
+Sometime a board needs some tweaking on default core configuration (different pin mapping is a typical example). A Variant folder is an additional folder that is compiled together with the core and allows to easily add specific configurations. 
 
-The variants must be place inside the **variant** forlder in the current architecure, for example Arduino AVR uses:
+Variants must be placed inside the **variant** folder in the current architecture.
+For example Arduino AVR uses:
 
-```
-hardware/arduino/avr/variant/            - Variant folder for AVR architecture, arduino package
-hardware/arduino/avr/variant/standard    - mega328 based variants
-hardware/arduino/avr/variant/leonardo    - mega32u4 based variants
-```
+    hardware/arduino/avr/variant/            - Variant folder for "avr" architecture, "arduino" package
+    hardware/arduino/avr/variant/standard    - mega328 based variants
+    hardware/arduino/avr/variant/leonardo    - mega32u4 based variants
 
-in this case a specific board can use the *standard* variant by setting the **build.variant** variable to:
+for example, the *uno* board needs the *standard* variant, so his **build.variant** variable is set to:
 
-```
-[.....]
-uno.build.core=arduino
-uno.build.variant=standard
-[.....]
-```
+    [.....]
+    uno.build.core=arduino
+    uno.build.variant=standard
+    [.....]
 
-or may use the *leonardo* variant with
+another example: the *leonardo* board needs the *leonardo* variant:
 
-```
-[.....]
-leonardo.build.core=arduino
-leonardo.build.variant=leonardo
-[.....]
-```
+    [.....]
+    leonardo.build.core=arduino
+    leonardo.build.variant=leonardo
+    [.....]
 
-In any case the contents of the selected variant folder are compiled and the folder path is added to the search path for include files *before* the core (this means that if the same include file is present in both core folder and variant folder the variant folder has priority).
+In any case the contents of the selected variant folder are compiled and the folder path is added to the include search path *before* the core folder (this means that if the same include file is present in both core folder and variant folder the variant folder has priority).
 
 # Tools
 
 The Arduino IDE uses external command line tools to upload the compiled sketch to the board or to burn bootloaders using external programmers. Currently *avrdude* is used for AVR based boards and *bossac* for SAM based boards, but there is no limit, any command line executable can be used. The command line parameters are specified using **recipes** as for the compilers.
 
-Tools are configured inside the platform.txt file. Every Tool is identified by a short name, the Tool ID, and its configuration is done through variable whose name starts with **tool.ToolID.** prefix.
+Tools are configured inside the platform.txt file. Every Tool is identified by a short name, the Tool ID, and its configuration is done through variable whose name starts with **tool.ToolID** prefix.
 
-A tool can be, currently, used for different purposes:
+A tool can be used for different purposes:
 
 - **upload** a sketch to the target board (using a bootloader preinstalled on the board)
 - **program** a sketch to the target board using an external programmer
 - **erase** the target board's flash memory using an external programmer
 - burn a **bootloader** into the target board using an external programmer
 
-every action has its own recipe. For example the avrdude's ID is "avrdude" and the actions are configured using the following variables:
+each action has its own recipe:
 
-```
-[....]
-tools.avrdude.upload.pattern=[......]
-tools.avrdude.program.pattern=[......]
-tools.avrdude.erase.pattern=[......]
-tools.avrdude.bootloader.pattern=[......]
-[.....]
-```
+    [....]
+    tools.avrdude.upload.pattern=[......]
+    tools.avrdude.program.pattern=[......]
+    tools.avrdude.erase.pattern=[......]
+    tools.avrdude.bootloader.pattern=[......]
+    [.....]
 
-For example, a possible **upload** action could be:
+A tool may have some actions not defined (it's not mandatory to define all four actions).      
+Let's look how the **upload** action is defined for avrdude:
 
-```
-tools.avrdude.cmd.path={runtime.ide.path}/hardware/tools/avr/bin/avrdude
-tools.avrdude.config.path={runtime.ide.path}/hardware/tools/avr/etc/avrdude.conf
-tools.avrdude.cmd.path.linux={runtime.ide.path}/hardware/tools/avrdude
-tools.avrdude.config.path.linux={runtime.ide.path}/hardware/tools/avrdude.conf
+    tools.avrdude.cmd.path={runtime.ide.path}/hardware/tools/avr/bin/avrdude
+    tools.avrdude.config.path={runtime.ide.path}/hardware/tools/avr/etc/avrdude.conf
+    tools.avrdude.cmd.path.linux={runtime.ide.path}/hardware/tools/avrdude
+    tools.avrdude.config.path.linux={runtime.ide.path}/hardware/tools/avrdude.conf
+    
+    tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
 
-tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
-```
+The Arduino IDE makes the tool configuration variables available globally without the prefix, so, for example, the **tools.avrdude.cmd.path** variable can be used as **{cmd.path}** inside the recipe, and the same happens for all the other avrdude configuration variables.
 
-The Arduino IDE makes the configuration variables of the tool available globally so, for example, the **tools.avrdude.cmd.path** variable can be used as **{cmd.path}** inside the recipe, and the same happens for the other avrdude configuration variables.
+## Sketch upload configuration
 
-**TODO**
+The Arduino IDE selects the tool to be used for upload by looking the **upload.tool** variable.
+A specific **upload.tool** variable is defined for every board in boards.txt file:
 
-# Sketch upload configuration
+    [......]
+    uno.upload.tool=avrdude
+    [......]
+    leonardo.upload.tool=avrdude
+    [......]
+
+Also some other upload parameter is defined together, for example in the boards.txt we have:
+
+    [.....]
+    uno.name=Arduino Uno
+    uno.upload.tool=avrdude
+    uno.upload.protocol=arduino
+    uno.upload.maximum_size=32256
+    uno.upload.speed=115200
+    [.....]
+    leonardo.name=Arduino Leonardo
+    leonardo.upload.tool=avrdude
+    leonardo.upload.protocol=avr109
+    leonardo.upload.maximum_size=28672
+    leonardo.upload.speed=57600
+    [.....]
+
+The **upload.XXXX** variables are used later in the avrdude upload recipe in platform.txt:
+
+   [.....]
+   tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" {upload.verbose} -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
+   [.....]
 
 
 TODO....
