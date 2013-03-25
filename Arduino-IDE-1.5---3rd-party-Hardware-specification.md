@@ -350,11 +350,11 @@ Also some other upload parameter can be defined together, for example in the Ard
     leonardo.upload.speed=57600
     [.....]
 
-The **upload.XXXX** variables are used later in the avrdude upload recipe in platform.txt:
+The **{upload.XXXX}** variables are used later in the avrdude upload recipe in platform.txt:
 
-   [.....]
-   tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" {upload.verbose} -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
-   [.....]
+    [.....]
+    tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" {upload.verbose} -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
+    [.....]
 
 ## Serial port
 
@@ -370,3 +370,65 @@ The Arduino IDE auto-detects all available serial port on the running system and
 
 # Board custom menus
 
+The Arduino IDE allows to add extra menus items under the Tools menu. With these sub-menus the user can select different configurations for a specific board (for example the same board could perform two or more different CPUs, or may have different crystal speed based on the board model, and so on...).
+
+Let's see an example of how a custom menu can be implemented.    
+The board used in the example is the Arduino Duemilanove: this board was produced in two
+different models one that mounts an Atmega168 CPU and another that mounts an Atmega328.    
+We are going, then, to define a custom menu "Processor" that allows the user to choose between the two
+different microcontrollers.
+
+We must define a set of MENU_ID=Text entries. Text is what is displayed on the GUI for every custom menu we are going to create and must be declared at the beginning of the boards.txt file using the **menu.MENU_ID=Text** property:
+
+    menu.cpu=Processor
+    [.....]
+
+in this case we declare a custom menu "Processor" which we refer using "cpu" MENU_ID.    
+Now let's add, always in the boards.txt file, the default configuration (common to all processors) for the duemilanove board:
+
+    menu.cpu=Processor
+    [.....]
+    duemilanove.name=Arduino Duemilanove
+    duemilanove.upload.tool=avrdude
+    duemilanove.upload.protocol=arduino
+    duemilanove.build.f_cpu=16000000L
+    duemilanove.build.board=AVR_DUEMILANOVE
+    duemilanove.build.core=arduino
+    duemilanove.build.variant=standard
+    [.....]
+
+Now let's define the options to show in the "Processor" menu:
+
+    [.....]
+    duemilanove.menu.cpu.atmega328=ATmega328
+    [.....]
+    duemilanove.menu.cpu.atmega168=ATmega168
+    [.....]
+
+We have defined two options: "ATmega328" and "ATmega168".       
+Note that the property keys must follow the format **BOARD_ID.menu.MENU_ID.OPTION_ID=Text**.     
+Finally, the specific configuration for every option:
+
+    [.....]
+    ## Arduino Duemilanove w/ ATmega328
+    duemilanove.menu.cpu.atmega328=ATmega328
+    duemilanove.menu.cpu.atmega328.upload.maximum_size=30720
+    duemilanove.menu.cpu.atmega328.upload.speed=57600
+    duemilanove.menu.cpu.atmega328.build.mcu=atmega328p
+    
+    ## Arduino Duemilanove w/ ATmega168
+    duemilanove.menu.cpu.atmega168=ATmega168
+    duemilanove.menu.cpu.atmega168.upload.maximum_size=14336
+    duemilanove.menu.cpu.atmega168.upload.speed=19200
+    duemilanove.menu.cpu.atmega168.build.mcu=atmega168
+    [.....]
+
+Note that when the user selects and option, all the "sub properties" of that option are copied in the global configuration. For example when the user selects "ATmega168" from the "Processor" menu the Arduino IDE makes the configuration under atmega168 available globally:
+
+    duemilanove.menu.cpu.atmega168.upload.maximum_size     =>   upload.maximum_size
+    duemilanove.menu.cpu.atmega168.upload.speed            =>   upload.speed
+    duemilanove.menu.cpu.atmega168.build.mcu               =>   build.mcu
+
+There is no limit to the number of custom menus that can be defined.
+
+**TODO: add an example with more than one submenu**
