@@ -241,37 +241,39 @@ In any case the contents of the selected core folder are compiled and the core f
 
 ## Core Variants
 
-Sometime a board needs some tweaking on default core configuration (different pin mapping is a typical example). A Variant folder is an additional folder that is compiled together with the core and allows to easily add specific configurations. 
+Sometime a board needs some tweaking on default core configuration (different pin mapping is a typical example). A core variant folder is an additional folder that is compiled together with the core and allows to easily add specific configurations. 
 
 Variants must be placed inside the **variant** folder in the current architecture.
 For example Arduino AVR uses:
 
+    hardware/arduino/avr/cores               - Core folder for "avr" architecture, "arduino" package
+    hardware/arduino/avr/cores/arduino       - The Arduino core
     hardware/arduino/avr/variant/            - Variant folder for "avr" architecture, "arduino" package
     hardware/arduino/avr/variant/standard    - mega328 based variants
     hardware/arduino/avr/variant/leonardo    - mega32u4 based variants
 
-for example, the *uno* board needs the *standard* variant, so his **build.variant** variable is set to:
+for example, the Arduino Uno board needs the *standard* variant, so his **build.variant** property is set to:
 
     [.....]
     uno.build.core=arduino
     uno.build.variant=standard
     [.....]
 
-another example: the *leonardo* board needs the *leonardo* variant:
+another example, the Arduino Leonardo board needs the *leonardo* variant:
 
     [.....]
     leonardo.build.core=arduino
     leonardo.build.variant=leonardo
     [.....]
 
-In any case the contents of the selected variant folder are compiled and the folder path is added to the include search path *before* the core folder (this means that if the same include file is present in both core folder and variant folder the variant folder has priority).
+In the example above, both Uno and Leonardo shares the same core but uses different variants.     
+In any case the contents of the selected variant folder path is added to the include search path and its contents are compiled and linked with the sketch.
 
 # Tools
 
-The Arduino IDE uses external command line tools to upload the compiled sketch to the board or to burn bootloaders using external programmers. Currently *avrdude* is used for AVR based boards and *bossac* for SAM based boards, but there is no limit, any command line executable can be used. The command line parameters are specified using **recipes** as for the compilers.
+The Arduino IDE uses external command line tools to upload the compiled sketch to the board or to burn bootloaders using external programmers. Currently *avrdude* is used for AVR based boards and *bossac* for SAM based boards, but there is no limit, any command line executable can be used. The command line parameters are specified using **recipes** in the same way used for platform build process.
 
-Tools are configured inside the platform.txt file. Every Tool is identified by a short name, the Tool ID, and its configuration is done through variable whose name starts with **tool.ToolID** prefix.
-
+Tools are configured inside the platform.txt file. Every Tool is identified by a short name, the Tool ID.
 A tool can be used for different purposes:
 
 - **upload** a sketch to the target board (using a bootloader preinstalled on the board)
@@ -279,12 +281,15 @@ A tool can be used for different purposes:
 - **erase** the target board's flash memory using an external programmer
 - burn a **bootloader** into the target board using an external programmer
 
-each action has its own recipe:
+Each action has its own recipe and its configuration is done through a set of properties having key starting with **tool** prefix followed by the tool ID:
 
     [....]
     tools.avrdude.upload.pattern=[......]
+    [....]
     tools.avrdude.program.pattern=[......]
+    [....]
     tools.avrdude.erase.pattern=[......]
+    [....]
     tools.avrdude.bootloader.pattern=[......]
     [.....]
 
@@ -298,12 +303,30 @@ Let's look how the **upload** action is defined for avrdude:
     
     tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
 
-The Arduino IDE makes the tool configuration variables available globally without the prefix, so, for example, the **tools.avrdude.cmd.path** variable can be used as **{cmd.path}** inside the recipe, and the same happens for all the other avrdude configuration variables.
+The Arduino IDE makes the tool configuration properties available globally without tool the prefix, so, for example, the **tools.avrdude.cmd.path** property can be used as **{cmd.path}** inside the recipe, and the same happens for all the other avrdude configuration variables.
+
+### Verbose parameter
+
+It is possible for the user to enable verbosity from Arduino IDE preferences panel. This preference is transferred by the IDE to the command line using the **ACTION.verbose** property (where ACTION is the action we are considering).     
+More precisely when the verbose mode is enabled the **tools.TOOL_ID.ACTION.params.verbose** property is copied into **ACTION.verbose**, otherwise the **tools.TOOL_ID.ACTION.params.quiet** property is copied (always into **ACTION.verbose**). Confused? Maybe an example will clear things:
+
+    tools.avrdude.upload.params.verbose=-v -v -v -v
+    tools.avrdude.upload.params.quiet=-q -q
+    tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" {upload.verbose} -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
+
+in this example if the user enables verbosity, then **{upload.params.verbose}** is used in **{upload.verbose}**:
+
+    tools.avrdude.upload.params.verbose    =>    upload.verbose
+
+else, if the user didn't enable verbosity, the **{upload.params.quiet}** is used in **{upload.verbose}**:
+
+    tools.avrdude.upload.params.quiet      =>    upload.verbose
 
 ## Sketch upload configuration
 
-The Arduino IDE selects the tool to be used for upload by looking the **upload.tool** variable.
-A specific **upload.tool** variable is defined for every board in boards.txt file:
+The Upload action is triggered when the user click on the "upload" button on the IDE toolbar.
+The Arduino IDE selects the tool to be used for upload by looking the **upload.tool** property.
+A specific **upload.tool** property should be defined for every board in boards.txt file:
 
     [......]
     uno.upload.tool=avrdude
@@ -311,7 +334,7 @@ A specific **upload.tool** variable is defined for every board in boards.txt fil
     leonardo.upload.tool=avrdude
     [......]
 
-Also some other upload parameter is defined together, for example in the boards.txt we have:
+Also some other upload parameter can be defined together, for example in the Arduino boards.txt we have:
 
     [.....]
     uno.name=Arduino Uno
@@ -333,5 +356,17 @@ The **upload.XXXX** variables are used later in the avrdude upload recipe in pla
    tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" {upload.verbose} -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
    [.....]
 
+## Serial port
 
-TODO....
+The Arduino IDE auto-detects all available serial port on the running system and let the user choose one from the GUI. The selected port is available as a configuration property **{serial.port}***
+
+## Upload using an external programmer
+
+**TODO...**
+
+## Burn Bootloader
+
+**TODO...**
+
+# Board custom menus
+
