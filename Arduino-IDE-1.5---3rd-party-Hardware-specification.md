@@ -435,4 +435,25 @@ There is no limit to the number of custom menus that can be defined.
 
 **TODO: add an example with more than one submenu**
 
+# Referencing another core, variant or tool
 
+Inside the boards.txt we can define a board that use a core provided by another vendor/mantainer using the syntax **VENDOR_ID:CORE_ID**. For example, if we want to define a board that uses the "arduino" core from the "arduino" vendor we should write:
+
+    [....]
+    myboard.name=My Wonderful Arduino Compatible board
+    myboard.core=arduino:arduino
+    [....]
+
+note that we don't need to specify any architeture since the same architecture of "myboard" is used, so we just say "arduino:arduino" instead of "arduino:avr:arduino".      
+
+The platform.txt settings are inherited from the referenced platform, thus there is no need to provide a platform.txt unless there are some specific properties that needs to be overridden.
+
+In the same way we can use variants and tools defined on another platform:
+
+    [....]
+    myboard.variant=arduino:standard
+    myboard.upload.tool=arduino:avrdude
+    myboard.bootloader.tool=arduino:avrdude
+    [....]
+
+Using this syntax allow us to reduce the minimum set of files needed to define a new "hardware" to just the boards.txt file.
