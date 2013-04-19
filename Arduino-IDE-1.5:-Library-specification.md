@@ -1,4 +1,3 @@
-
 This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE starting with version 1.5.3.
 This new library format is intended to be used in tandem with an automatic **Library Manager**, that will be implemented in future versions of the Arduino IDE. The Library Manager will allow users to automatically download and install the libraries needed in their projects, taking care of dependencies between libraries, with an easy to use graphic interface.
 Eventually, there will be an online centralized repository, provided by Arduino, where contributed libraries will reside.
@@ -86,9 +85,9 @@ Sketches contained inside the examples folder will be shown in the Examples menu
 
 ### Extra documentation
 
-An **extra** folder can be used by the developer to put documentation or other items to be bundled with the library. Remember that files placed inside this folder will increase the size of the library, so putting a 20MB PDF in a library that weights a few kilobytes may be not a good idea.
+An **extras** folder can be used by the developer to put documentation or other items to be bundled with the library. Remember that files placed inside this folder will increase the size of the library, so putting a 20MB PDF in a library that weights a few kilobytes may be not a good idea.
 
-The content of the *extra* folder is totally ignored by the IDE; you are free to put anything inside such as supporting documentation, etc. Similarly, you cannot put anything that is not covered in this specification *outside* the **extra** folder.
+The content of the *extras* folder is totally ignored by the IDE; you are free to put anything inside such as supporting documentation, etc. Similarly, you cannot put anything that is not covered in this specification *outside* the **extras** folder.
 
 ### Keywords
 
@@ -117,8 +116,8 @@ A hypothetical library named "Servo" that adheres to the specification follows:
     Servo/examples/
     Servo/examples/Sweep/Sweep.ino
     Servo/examples/Pot/Pot.ino
-    Servo/extra/
-    Servo/extra/Servo_Connectors.pdf
+    Servo/extras/
+    Servo/extras/Servo_Connectors.pdf
 
 Some notes:
 - the library has a Servo.h file that is common for every architecture. 
