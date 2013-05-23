@@ -1,4 +1,3 @@
-
 This specification is a proposal of a new 3rd party Hardware format to be used in Arduino IDE starting from 1.5 series.    
 This specification allows a 3rd party vendor/maintainer to add support for new boards inside the Arduino IDE by providing a file to unzip into the *hardware* folder of Arduino's sketchbook folder.     
 It is also possible to add new 3rd party boards by providing just one configuration file.
@@ -209,7 +208,7 @@ For example the board ID chosen for the Arduino Uno board is "uno". An extract o
     uno.build.variant=standard
     [......]
 
-Note that all the relevant keys starts with the board ID **uno.xxxxx**.       
+Note that all the relevant keys start with the board ID **uno.xxxxx**.       
 
 The **uno.name** property contains the name of the board shown in the Boards menu of the Arduino IDE. The other properties will override the corresponding global properties of the IDE when the user selects the board. These properties will be globally available, in other configuration files too, without the board ID prefix:
 
@@ -252,7 +251,7 @@ For example Arduino AVR uses:
     hardware/arduino/avr/variant/standard    - mega328 based variants
     hardware/arduino/avr/variant/leonardo    - mega32u4 based variants
 
-in this example, the Arduino Uno board needs the *standard* variant so his **build.variant** property is set to *standard*:
+in this example, the Arduino Uno board needs the *standard* variant so the **build.variant** property is set to *standard*:
 
     [.....]
     uno.build.core=arduino
@@ -266,7 +265,7 @@ instead the Arduino Leonardo board needs the *leonardo* variant:
     leonardo.build.variant=leonardo
     [.....]
 
-In the example above, both Uno and Leonardo shares the same core but uses different variants.     
+In the example above, both Uno and Leonardo share the same core but use different variants.     
 In any case the contents of the selected variant folder path is added to the include search path and its contents are compiled and linked with the sketch.
 
 # Tools
@@ -303,12 +302,12 @@ Let's look how the **upload** action is defined for avrdude:
     
     tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
 
-The Arduino IDE makes the tool configuration properties available globally without the prefix so, for example, the **tools.avrdude.cmd.path** property can be used as **{cmd.path}** inside the recipe, and the same happens for all the other avrdude configuration variables.
+The Arduino IDE makes the tool configuration properties available globally without the prefix, for example, the **tools.avrdude.cmd.path** property can be used as **{cmd.path}** inside the recipe, and the same happens for all the other avrdude configuration variables.
 
 ### Verbose parameter
 
 It is possible for the user to enable verbosity from Arduino IDE preferences panel. This preference is transferred into to the command line by the IDE using the **ACTION.verbose** property (where ACTION is the action we are considering).     
-When the verbose mode is enabled the **tools.TOOL_ID.ACTION.params.verbose** property is copied into **ACTION.verbose** instead, when the verbose is disabled, the **tools.TOOL_ID.ACTION.params.quiet** property is copied, always into **ACTION.verbose**. Confused? Maybe an example will clear things:
+When the verbose mode is enabled the **tools.TOOL_ID.ACTION.params.verbose** property is copied into **ACTION.verbose**. When the verbose is disabled, the **tools.TOOL_ID.ACTION.params.quiet** property is copied into **ACTION.verbose**. Confused? Maybe an example will clear things:
 
     tools.avrdude.upload.params.verbose=-v -v -v -v
     tools.avrdude.upload.params.quiet=-q -q
@@ -318,14 +317,14 @@ in this example if the user enables verbose mode, then **{upload.params.verbose}
 
     tools.avrdude.upload.params.verbose    =>    upload.verbose
 
-else, if the user didn't enable verbose mode, the **{upload.params.quiet}** is used in **{upload.verbose}**:
+if the user didn't enable verbose mode, the **{upload.params.quiet}** is used in **{upload.verbose}**:
 
     tools.avrdude.upload.params.quiet      =>    upload.verbose
 
 ## Sketch upload configuration
 
-The Upload action is triggered when the user click on the "upload" button on the IDE toolbar.
-The Arduino IDE selects the tool to be used for upload by looking the **upload.tool** property.
+The Upload action is triggered when the user clicks on the "upload" button on the IDE toolbar.
+The Arduino IDE selects the tool to be used for upload by looking at the **upload.tool** property.
 A specific **upload.tool** property should be defined for every board in boards.txt file:
 
     [......]
@@ -334,7 +333,7 @@ A specific **upload.tool** property should be defined for every board in boards.
     leonardo.upload.tool=avrdude
     [......]
 
-Also some other upload parameter can be defined together, for example in the Arduino boards.txt we have:
+Also other upload parameters can be defined together, for example in the Arduino boards.txt we have:
 
     [.....]
     uno.name=Arduino Uno
@@ -358,7 +357,7 @@ The **{upload.XXXX}** variables are used later in the avrdude upload recipe in p
 
 ## Serial port
 
-The Arduino IDE auto-detects all available serial ports on the running system and let the user choose one from the GUI. The selected port is available as a configuration property **{serial.port}***
+The Arduino IDE auto-detects all available serial ports on the running system and lets the user choose one from the GUI. The selected port is available as a configuration property **{serial.port}***
 
 ## Upload using an external programmer
 
@@ -370,7 +369,7 @@ The Arduino IDE auto-detects all available serial ports on the running system an
 
 # Custom board menus
 
-The Arduino IDE allows to add extra menus items under the Tools menu. With these sub-menus the user can select different configurations for a specific board (for example a board could be provided in two or more variants with different CPUs, or may have different crystal speed based on the board model, and so on...).
+The Arduino IDE allows adding extra menus items under the Tools menu. With these sub-menus the user can select different configurations for a specific board (for example a board could be provided in two or more variants with different CPUs, or may have different crystal speed based on the board model, and so on...).
 
 Let's see an example of how a custom menu is implemented.    
 The board used in the example is the Arduino Duemilanove: this board was produced in two models one with an Atmega168 CPU and another with an Atmega328.    
