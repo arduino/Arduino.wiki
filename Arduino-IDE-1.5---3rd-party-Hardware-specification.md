@@ -210,7 +210,11 @@ For example the board ID chosen for the Arduino Uno board is "uno". An extract o
 
 Note that all the relevant keys start with the board ID **uno.xxxxx**.       
 
-The **uno.name** property contains the name of the board shown in the Boards menu of the Arduino IDE. The other properties will override the corresponding global properties of the IDE when the user selects the board. These properties will be globally available, in other configuration files too, without the board ID prefix:
+The **uno.name** property contains the name of the board shown in the Boards menu of the Arduino IDE.
+
+The **uno.build.board** property is used to set a compile-time variable **ARDUINO_{build.board}** to allow use of conditional code between #ifdefs. The Arduino IDE automatically generate a **build.board** value if not defined. In this case the variable defined at compile time will be ARDUINO_AVR_UNO.
+
+The other properties will override the corresponding global properties of the IDE when the user selects the board. These properties will be globally available, in other configuration files too, without the board ID prefix:
 
     uno.build.mcu           =>   build.mcu
     uno.build.f_cpu         =>   build.f_cpu
