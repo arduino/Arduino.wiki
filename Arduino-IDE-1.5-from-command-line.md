@@ -2,7 +2,7 @@ This section explains how to launch a build from command line with Arduino IDE 1
 This feature will be available from beta release 1.5.2 (soon to be released).
 
 # Command line syntax
-arduino [--board **\<package:arch:board\>**] [--port **\<portname\>**] [-v|--verbose]      
+arduino [--board **\<package:arch:board\>**][**\<:parameters\>**] [--port **\<portname\>**] [-v|--verbose]      
         [--upload] [--verify] **/path/to/sketch/sketch.ino**
 
 `--board package:arch:board` : Selects the board specified by the triple "package", "architecture" and "board".
@@ -15,6 +15,8 @@ arduino [--board **\<package:arch:board\>**] [--port **\<portname\>**] [-v|--ver
     `atmega328diecimila` for **Arduino Duemilanove or Diecimila**       
     `mega2560` for **Arduino Mega2560**       
     `arduino_due_x_dbg`: for **Arduino Due (Programming Port)**
+* Parameters is a comma-separated list, of boards specific parameters that are normally shown under submenus of the "Tools" menu. For example:
+    `cpu=atmega328`
 
 `--port portname` : Select the serial port to perform upload of the sketch.
 
@@ -39,3 +41,6 @@ Compile and upload a sketch using the last selected board and serial port:
 
 Compile and upload a sketch to an Arduino Uno connected on port /dev/ttyACM0:     
      `arduino --board arduino:avr:uno --port /dev/ttyACM0 --upload /path/to/sketch/sketch.ino`
+
+Compile and upload a sketch to an Arduino Nano, with an Atmega168 CPU, connected on port /dev/ttyACM0:
+     `arduino --board arduino:avr:nano:cpu=atmega168 --port /dev/ttyACM0 --upload /path/to/sketch/sketch.ino`
