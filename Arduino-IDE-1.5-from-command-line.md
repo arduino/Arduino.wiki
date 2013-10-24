@@ -15,7 +15,7 @@ arduino [--board **\<package:arch:board\>**][**\<:parameters\>**] [--port **\<po
     `atmega328diecimila` for **Arduino Duemilanove or Diecimila**       
     `mega2560` for **Arduino Mega2560**       
     `arduino_due_x_dbg`: for **Arduino Due (Programming Port)**
-* Parameters is a comma-separated list, of boards specific parameters that are normally shown under submenus of the "Tools" menu. For example:
+* Parameters is a comma-separated list of boards specific parameters that are normally shown under submenus of the "Tools" menu. For example:
     `cpu=atmega328`
 
 `--port portname` : Select the serial port to perform upload of the sketch.
