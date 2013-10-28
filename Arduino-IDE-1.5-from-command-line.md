@@ -1,5 +1,5 @@
 This section explains how to launch a build from command line with Arduino IDE 1.5.    
-This feature will be available from beta release 1.5.2 (soon to be released).
+This feature is available since beta release 1.5.2
 
 # Command line syntax
 arduino [--board **\<package:arch:board\>**][**\<:parameters\>**] [--port **\<portname\>**] [-v|--verbose]      
