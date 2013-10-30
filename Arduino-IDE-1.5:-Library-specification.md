@@ -1,4 +1,10 @@
-This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE starting with version 1.5.3.
+
+# WARNING:
+
+### This specification is under heavy review on the Arduino Developers mailing list. We suggest to delay its adoption until an 1.5 IDE stable version is released.
+### If you want to join the conversation subscribe to the Arduino developers list: https://groups.google.com/a/arduino.cc/forum/#!forum/developers
+
+This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE 1.5.x series (it has been implemented starting with version 1.5.3).
 This new library format is intended to be used in tandem with an automatic **Library Manager**, that will be implemented in future versions of the Arduino IDE. The Library Manager will allow users to automatically download and install the libraries needed in their projects, taking care of dependencies between libraries, with an easy to use graphic interface.
 Eventually, there will be an online centralized repository, provided by Arduino, where contributed libraries will reside.
 
