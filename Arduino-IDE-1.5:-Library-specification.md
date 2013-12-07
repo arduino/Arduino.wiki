@@ -1,4 +1,3 @@
-
 # WARNING:
 
 ### This specification is under heavy review on the Arduino Developers mailing list. We suggest to delay its adoption until an 1.5 IDE stable version is released.
@@ -99,7 +98,7 @@ The content of the *extras* folder is totally ignored by the IDE; you are free t
 
 The list of highlighted keywords must be placed in a file called *keywords.txt*. The format of this file is the same as the old-style libraries.
 
-    Servo/kewords.txt
+    Servo/keywords.txt
 
 ### A complete example
 
