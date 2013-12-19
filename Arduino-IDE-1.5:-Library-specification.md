@@ -122,7 +122,7 @@ In 1.5.x, libraries placed in the user’s sketchbook folder (in the libraries/ 
       // generic, non-platform specific code
     #endif
 
-Alternatively, if a library only works on certain libraries, you can provide an explicit error message (instead of allowing the compilation to fail in an difficult to understand way):
+Alternatively, if a library only works on certain architectures, you can provide an explicit error message (instead of allowing the compilation to fail in an difficult to understand way):
 
     #if defined(ARDUINO_ARCH_AVR)
       // AVR-specific code
