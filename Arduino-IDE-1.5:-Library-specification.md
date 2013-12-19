@@ -3,9 +3,15 @@
 ### This specification is under heavy review on the Arduino Developers mailing list. We suggest to delay its adoption until an 1.5 IDE stable version is released.
 ### If you want to join the conversation subscribe to the Arduino developers list: https://groups.google.com/a/arduino.cc/forum/#!forum/developers
 
-This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE 1.5.x series (it has been implemented starting with version 1.5.3).
+This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE 1.5.x series.
+
+* rev.1 has been implemented starting with version 1.5.3 (now suprseded by rev.2)
+* rev.2 will be implemented starting from version 1.5.6.
+
 This new library format is intended to be used in tandem with an automatic **Library Manager**, that will be implemented in future versions of the Arduino IDE. The Library Manager will allow users to automatically download and install the libraries needed in their projects, taking care of dependencies between libraries, with an easy to use graphic interface.
 Eventually, there will be an online centralized repository, provided by Arduino, where contributed libraries will reside.
+
+Arduino 1.5.x supports multiple microcontroller architectures (e.g. AVR, SAM, etc), meaning that libraries may need to work on multiple architectures. The new 1.5.x library format doesn’t contain special support for cross-architecture libraries, but it does provide a pre-processor based mechanism for libraries to target sections of code to specific architectures.
 
 ### See also
 
@@ -13,7 +19,7 @@ The Arduino library style guide is here : http://arduino.cc/en/Reference/APIStyl
 
 The style guide for examples is here : http://arduino.cc/en/Reference/StyleGuide
 
-# New 1.5 library format
+# 1.5 library format (rev. 2)
 
 ## Library metadata
 
@@ -23,31 +29,27 @@ This file will allow the future *Library Manager* to search and install a librar
 
 ### library.properties file format
 
-The library.properties file is a key=value properties list. Every field in this file is UTF8 encoded. The available fields are:
+The library.properties file is a key=value properties list. Every field in this file is UTF-8 encoded. The available fields are:
 
-**name** - the actual name of the library    
-**author** - the author's username     
-**email** - the author’s name and email       
+**name** - the name of the library      
+**version** - version of the library      
+**author** - name/nickname of the authors and their email addresses (not mandatory) separated by comma ","     
+**maintainer** - name and email of the maintainer      
 **sentence** - a sentence explaining the purpose of the library     
-**paragraph** - a longer description of the library. The value of **sentence** always will be prepended, so you should start by writing the second sentence here.     
-**url** - the URL of the library project, for a person to visit. Can be a github or similar page as well.     
-**architectures** - a list of supported architectures (wildcards * and ? allowed)       
-**version** - version string, numeric only       
-**dependencies** - a list of other libraries that are needed by this one, optionally including version numbers      
-**core-dependecies** - the core on which this library works on (multiple cores can be specified)      
+**paragraph** - a longer description of the library. The value of **sentence** always will be prepended, so you should start by writing the second sentence here     
+**url** - the URL of the library project, for a person to visit. Can be a github or similar page as well     
+**architectures** - a comma separated list of architectures supported by the library. If the library doesn’t contain architecture specific code use “*” to match all architectures
 
 Example:
 
     name=WebServer
-    author=cmaglie
-    email=Cristian Maglie <c.maglie@asdasd.com>
+    version=1.0
+    author=Cristian Maglie <c.maglie@example.com>, Pippo Pluto <pippo@example.com>
+    maintainer=Cristian Maglie <c.maglie@example.com>
     sentence=A library that makes coding a Webserver a breeze.
     paragraph=Supports HTTP1.1 and you can do GET and POST.
-    url=http://asdasd.com/
-    architectures=avr,sam
-    version=1.0
-    dependencies=Ethernet (>=1.0),Servo (=2.0)
-    core-dependencies=arduino (>=1.5.0)
+    url=http://example.com/
+    architectures=avr
 
 ## Layout of folders and files
 
@@ -55,36 +57,27 @@ Arduino libraries will be composed of a number of folders. Each folder has a spe
 
 ### Source code
 
-The library's source code resides in the **src** folder.
-Code for libraries that are optimized for a specific CPU architecture should be placed in a sub-folder of the **arch** folder for each architecture the library supports. For example:
+For 1.5.x-only libraries, the source code resides in the **src** folder. For example:
 
-    Servo/src/... - source code common to all architectures.
-    Servo/arch/avr/... - source code optimized for AVR architecture only
-    Servo/arch/sam/... - source code optimized for ARM architecture only
-    Servo/arch/xxxx/... - source code optimized for an hypothetical xxxx architecture
+    Servo/src/Servo.h
+    Servo/src/Servo.cpp
 
-An unoptimized variant can reside inside a folder called **arch/default**. This folder will be used when a version optimized for the current architecture is not found.
+The source code found in **src** folder and *all its subfolders* is compiled and linked in the user’s sketch. Only the *src* folder is added to the include search path.
 
-    Servo/arch/default/... - source code not optimized
+For backward compatibility with Arduino 1.0.x, the library author may opt to not place source code into a folder called **src**. In this case the 1.0 library format is applied and the source code is searched from the **library root folder** and the **utility** folder, for example:
 
-For example, if we try to compile the above library for a board based on AVR architecture, the IDE will automatically compile and include the following folders:
+    Servo/Servo.h
+    Servo/Servo.cpp
+    Servo/utility/ServoTimers.h
+    Servo/utility/ServoTimers.cpp
 
-    Servo/src/*
-    Servo/arch/avr/*
-
-If we choose a board based on an architecture that is different from both AVR and SAM, the **default** folder is compiled:
-
-    Servo/src/*
-    Servo/arch/default/*
-
-The implementation found inside *default* may use the generic functions provided by the Arduino core or use the standard C libraries that are slower, but which have the advantage of being portable across different architectures.
+This will allow existing 1.0.x libraries to compile under 1.5.x as well and vice-versa. If a library only needs to run on 1.5.x, we recommend placing all source code in the src/ folder. If a library requires recursive compilation of nested source folders, its code must be in the src/ folder (since 1.0.x doesn’t support recursive compilation, backwards compatibility wouldn’t be possible anyway).
 
 ### Library Examples
 
-Library examples must be placed in the **examples** folder (the same as with pre-1.5 libraries).    
-Note that the **examples** folder must be written exactly like that (with lower case letters).   
+Library examples must be placed in the **examples** folder. Note that the **examples** folder must be written exactly like that (with lower case letters).   
 
-    Servo/examples/... - Examples, valid for all architecture
+    Servo/examples/...
 
 Sketches contained inside the examples folder will be shown in the Examples menu of the IDE.
 
@@ -92,11 +85,11 @@ Sketches contained inside the examples folder will be shown in the Examples menu
 
 An **extras** folder can be used by the developer to put documentation or other items to be bundled with the library. Remember that files placed inside this folder will increase the size of the library, so putting a 20MB PDF in a library that weights a few kilobytes may be not a good idea.
 
-The content of the *extras* folder is totally ignored by the IDE; you are free to put anything inside such as supporting documentation, etc. Similarly, you cannot put anything that is not covered in this specification *outside* the **extras** folder.
+The content of the *extras* folder is totally ignored by the IDE; you are free to put anything inside such as supporting documentation, etc. 
 
 ### Keywords
 
-The list of highlighted keywords must be placed in a file called *keywords.txt*. The format of this file is the same as the old-style libraries.
+The list of highlighted keywords must be placed in a file called *keywords.txt*. The format of this file is the same as the 1.0 libraries
 
     Servo/keywords.txt
 
@@ -109,56 +102,36 @@ A hypothetical library named "Servo" that adheres to the specification follows:
     Servo/keywords.txt
     Servo/src/
     Servo/src/Servo.h
-    Servo/arch/avr/
-    Servo/arch/avr/ServoTimers.h
-    Servo/arch/avr/Servo.cpp
-    Servo/arch/sam/
-    Servo/arch/sam/ServoTimers.h
-    Servo/arch/sam/Servo.cpp
-    Servo/arch/default/
-    Servo/arch/default/ServoTimers.h
-    Servo/arch/default/Servo.cpp
+    Servo/src/Servo.cpp
+    Servo/src/ServoTimers.h
     Servo/examples/
     Servo/examples/Sweep/Sweep.ino
     Servo/examples/Pot/Pot.ino
     Servo/extras/
     Servo/extras/Servo_Connectors.pdf
 
-Some notes:
-- the library has a Servo.h file that is common for every architecture. 
-- there are three copies of ServoTimers.h, one for AVR architecture, one for SAM, and one that is generic (default).
-- ServoTimers.h is included from Servo.h. The IDE will set the include-path based on the currently selected board so only the correct version of the file is included.
-- the same happens for the Servo.cpp file: there are three variants of this file, but only one is compiled and linked by the IDE.
-- there are two examples, these are the same for every architecture
-- there is one PDF file provided as documentation in the extras folder
+# Working with multiple architectures
 
-You can see an example of how an existing library can be ported to the new structure here: https://github.com/cmaglie/LibTest/tree/master/libraries/Servo2
-Servo2 is the 1.5+ version of the library, explicitly supporting two different architectures.
+In 1.5.x, libraries placed in the user’s sketchbook folder (in the libraries/ sub-folder) will be made available for all boards, which may include multiple different processor architectures. To provide architecture-specific code or optimizations, library authors can use the ARDUINO_ARCH_XXX preprocessor macro (#define), where XXX is the name of the architecture (as determined by the name of the folder containing it), e.g. ARDUINO_ARCH_AVR will be defined when compiling for AVR-based boards. For example,
 
-## IDE behaviour
+    #if defined(ARDUINO_ARCH_AVR)
+      // AVR-specific code
+    #elif defined(ARDUINO_ARCH_SAM)
+      // SAM-specific code
+    #else
+      // generic, non-platform specific code
+    #endif
 
-When the user chooses a board the IDE automatically selects the correct library implementation for the board's architecture. If a library doesn't provide an implementation for the currently selected architecture, the library is not displayed cannot be selected. Examples are shown only if the library has an implementation for the currently selected board architecture.
+Alternatively, if a library only works on certain libraries, you can provide an explicit error message (instead of allowing the compilation to fail in an difficult to understand way):
 
-The list of the supported architectures is provided in the **architectures** field in the **library.properties** file. For example, the following settings:
-
-    [....]
-    architectures=avr,sam
-    [....]
-
-means that the library is shown only for AVR and SAM architectures, while:
-
-    [....]
-    architectures=*
-    [....]
-
-means that the library is shown for every architecture.
-
-Library packagers should agree on short-names used for every available architecture.
+    #if defined(ARDUINO_ARCH_AVR)
+      // AVR-specific code
+    #elif defined(ARDUINO_ARCH_SAM)
+      // SAM-specific code
+    #else
+      #error “This library only supports boards with an AVR or SAM processor.”
+    #endif
 
 # Old library format (pre-1.5)
 
-Old libraries are deprecated, but they can still be used on the Arduino IDE 1.5 series.
-
-At some point in the future, the IDE will drop pre-1.5 library support. There is no specific timeline for this, it will be determined once the new library format has become widespread.
-
-In the old library structure there is no information regarding the architecture they worked on. This led to some instances where the the library would be shown by the IDE but it may not have worked with the selected  architecture.
+In order to support old libraries (from Arduino 1.0.x), the Arduino 1.5.x will also compile libraries missing a library.properties metadata file. As a result, these libraries should behave as they did in Arduino 1.0.x, although they will be available for all boards, including non-AVR ones (which wouldn’t have been present in 1.0.x).
