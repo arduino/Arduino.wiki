@@ -1,6 +1,4 @@
-# WARNING:
-
-### This specification is under heavy review on the Arduino Developers mailing list. We suggest to delay its adoption until an 1.5 IDE stable version is released.
+### The updated (rev. 2) 1.5.x library format is implemented from IDE 1.5.6. We don't expect to make any major changes but it may be tweaked while the 1.5.x releases remain in beta.
 ### If you want to join the conversation subscribe to the Arduino developers list: https://groups.google.com/a/arduino.cc/forum/#!forum/developers
 
 This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE 1.5.x series.
