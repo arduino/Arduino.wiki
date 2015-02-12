@@ -4,7 +4,7 @@ Arduino 1.6 is the stable release of the changes that have been made and tested 
 
 This tutorial provides a list of useful hints to migrate hardware cores for Arduino 1.0.x to a format suitable for the new Arduino IDE 1.5.x/1.6.x. (See also the [full specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification) of the Arduino 1.5.x / 1.6.x third-party hardware format.).
 
-We'll use as an example the core for [Sparkfun 34u2 boards](https://github.com/sparkfun/SF32u4_boards) and, step by step, we'll transform it into a core for the latest Arduino IDE 1.5.x/1.6.x.
+We'll use as an example the core for [Sparkfun 34u2 boards](https://github.com/sparkfun/SF32u4_boards/tree/pre-1.6) and, step by step, we'll transform it into a core for the latest Arduino IDE 1.5.x/1.6.x.
 
 ## Starting situation
 
