@@ -245,6 +245,8 @@ or if the RTOS core is needed to:
 
 In any case the contents of the selected core folder are compiled and the core folder path is added to the include files search path.
 
+The parameters **build.core.path**& **build.system.path** are automatically found and defined by the IDE.
+
 ## Core Variants
 
 Sometime a board needs some tweaking on default core configuration (different pin mapping is a typical example). A core variant folder is an additional folder that is compiled together with the core and allows to easily add specific configurations. 
@@ -274,6 +276,8 @@ instead the Arduino Leonardo board needs the *leonardo* variant:
 
 In the example above, both Uno and Leonardo share the same core but use different variants.     
 In any case the contents of the selected variant folder path is added to the include search path and its contents are compiled and linked with the sketch.
+
+The parameter **build.variant.path** is automatically found by the IDE.
 
 # Tools
 
