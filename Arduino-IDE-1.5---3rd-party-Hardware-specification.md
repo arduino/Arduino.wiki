@@ -120,6 +120,11 @@ For example the following is used for AVR:
 
 Note that some properties, like **{build.mcu}** for example, are taken from the **boards.txt** file, we will look how later.
 
+**{build.arch}** identify the uC architecture. Actually there are the following architectures:
+avr
+sam
+
+
 ### Recipes to build the core.a archive file
 
 The core of the selected board is compiled as described in the previous paragraph, but the object files obtained from the compile are also archived into a static library named *core.a* using the **recipe.ar.pattern**.
