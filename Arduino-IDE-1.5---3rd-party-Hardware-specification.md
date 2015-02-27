@@ -120,9 +120,7 @@ For example the following is used for AVR:
 
 Note that some properties, like **{build.mcu}** for example, are taken from the **boards.txt** file, we will look how later.
 
-**{build.arch}** identify the uC architecture. Actually there are the following architectures:
-avr
-sam
+**{build.arch}** identify the uC architecture. At the moment there are the following architectures: **avr** & **sam**.
 
 
 ### Recipes to build the core.a archive file
