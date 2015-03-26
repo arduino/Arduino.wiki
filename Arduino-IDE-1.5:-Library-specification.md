@@ -47,6 +47,7 @@ Example:
     maintainer=Cristian Maglie <c.maglie@example.com>
     sentence=A library that makes coding a Webserver a breeze.
     paragraph=Supports HTTP1.1 and you can do GET and POST.
+    category=Communication
     url=http://example.com/
     architectures=avr
 
