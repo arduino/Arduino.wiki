@@ -29,15 +29,15 @@ This file will allow the future *Library Manager* to search and install a librar
 
 The library.properties file is a key=value properties list. Every field in this file is UTF-8 encoded. The available fields are:
 
-**name** - the name of the library      
-**version** - version of the library. Version should be [semver](http://semver.org/) compliant. 1.2.0 is correct; 1.2 is accepted; r5, 003, 1.1c are invalid
-**author** - name/nickname of the authors and their email addresses (not mandatory) separated by comma ","     
-**maintainer** - name and email of the maintainer      
-**sentence** - a sentence explaining the purpose of the library     
-**paragraph** - a longer description of the library. The value of **sentence** always will be prepended, so you should start by writing the second sentence here     
-**category** - if present, one of these: "Display", "Communication", "Signal Input/Output", "Sensors", "Device Control", "Timing", "Data Storage", "Data Processing", "Other"     
-**url** - the URL of the library project, for a person to visit. Can be a github or similar page as well     
-**architectures** - a comma separated list of architectures supported by the library. If the library doesn’t contain architecture specific code use “*” to match all architectures
+ * **name** - the name of the library      
+ * **version** - version of the library. Version should be [semver](http://semver.org/) compliant. 1.2.0 is correct; 1.2 is accepted; r5, 003, 1.1c are invalid
+ * **author** - name/nickname of the authors and their email addresses (not mandatory) separated by comma ","     
+ * **maintainer** - name and email of the maintainer      
+ * **sentence** - a sentence explaining the purpose of the library     
+ * **paragraph** - a longer description of the library. The value of **sentence** always will be prepended, so you should start by writing the second sentence here     
+ * **category** - if present, one of these: "Display", "Communication", "Signal Input/Output", "Sensors", "Device Control", "Timing", "Data Storage", "Data Processing", "Other"     
+ * **url** - the URL of the library project, for a person to visit. Can be a github or similar page as well     
+ * **architectures** - a comma separated list of architectures supported by the library. If the library doesn’t contain architecture specific code use “*” to match all architectures
 
 Example:
 
