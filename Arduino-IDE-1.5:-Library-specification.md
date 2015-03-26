@@ -30,7 +30,7 @@ This file will allow the future *Library Manager* to search and install a librar
 The library.properties file is a key=value properties list. Every field in this file is UTF-8 encoded. The available fields are:
 
 **name** - the name of the library      
-**version** - version of the library      
+**version** - version of the library. Version should be [semver](http://semver.org/) compliant. 1.2.0 is correct; 1.2 is accepted; r5, 003, 1.1c are invalid
 **author** - name/nickname of the authors and their email addresses (not mandatory) separated by comma ","     
 **maintainer** - name and email of the maintainer      
 **sentence** - a sentence explaining the purpose of the library     
