@@ -26,7 +26,7 @@ Open your sketchbook "libraries" folder with your OS file explorer (win: explore
 
 ##### Rationale
 
-No, we don't have a delete button. Deleting files is critical: making a mistake is too easy. That's why trash bins exist. But the IDE has no knowledge of your trash bin. So we didn't implement a "delete" button.
+No, we don't have a delete button. Libraries managed by the Library Manager are mixed with those you've manually installed, maybe libraries you've written: making a mistake and deleting the wrong library is too easy. That's why trash bins exist. Since the IDE has no knowledge of your trash bin, we didn't implement a "delete" button.
 
 ## Limitations
 
