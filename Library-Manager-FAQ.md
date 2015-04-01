@@ -20,6 +20,14 @@ The job runs every hour. If a new library has been released, you can expect it t
 Just tag your library once more and push the new tag, or create a new release with github "releases".
 Our job will eventually fetch and publish your new release.
 
+### How can I delete a library?
+
+Open your sketchbook "libraries" folder with your OS file explorer (win: explorer, mac: finder, linux: nautilus, kfiles...) and delete the folder containing your library.
+
+##### Rationale
+
+No, we don't have a delete button. Deleting files is critical: making a mistake is too easy. That's why trash bins exist. But the IDE has no knowledge of your trash bin. So we didn't implement a "delete" button.
+
 ## Limitations
 
 ### Can I add my own url with my own library list?
