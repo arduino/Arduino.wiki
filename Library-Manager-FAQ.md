@@ -1,6 +1,6 @@
 ### How is the library list generated?
 
-From a list of public git repos, a job fetches every tag, verifies library files and push the updated list onto the Arduino download server.
+From a list of public git repos, a job (a small program that runs regularly) fetches every tag, verifies library files and push the updated list onto the Arduino download server.
 Only valid libraries and their tags are published. A library is not valid when:
 * it's not in [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) and in particular it misses a [library.properties](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#library-metadata) file
 * its version number is not [semver compliant](http://semver.org/)
@@ -9,7 +9,7 @@ Only valid libraries and their tags are published. A library is not valid when:
 
 The job runs every hour. If a new library has been released, you can expect it to be listed within the hour.
 
-### How can I add my library?
+### How can I add my library to Library Manager?
 
 * Ensure your library is complaint with [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification)
 * Tag it and push the tag, or create a release with github "releases"
@@ -20,7 +20,17 @@ The job runs every hour. If a new library has been released, you can expect it t
 Just tag your library once more and push the new tag, or create a new release with github "releases".
 Our job will eventually fetch and publish your new release.
 
+## Limitations
+
 ### Can I add my own url with my own library list?
 
 At the moment, the IDE handles one URL only, and that's written into the code (dev jargon: it's hardcoded). This is a known limitation.
 However, if you know your way through the code, you can change that URL with another one.
+
+### When I install a library that I know depends on another library, will this other library be installed as well?
+
+No, at the moment library dependencies are ignored. Current Library Manager aims at simplifying your life when dealing with installing a single library. If a library depends on another one, you'll have to install both.
+
+### Can I install multiple versions of one library and use the proper one in my sketches?
+
+Library Manager installs libraries into your sketchbook "libraries" folder. Since you cannot create two folders with the same name, we can't install two versions of the same library. However, you can switch between library versions, by selecting the appropriate one from the version dropdown that pops up on Library Manager when more than one version is available.
