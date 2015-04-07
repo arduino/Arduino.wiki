@@ -13,6 +13,6 @@ Built-in cores cannot be deleted: they are part of the minimum setup provided by
 
 ### Where are installed cores located?
 
-* On GNU/Linuxes: ~/.arduino15/packages/
-* On Windows: %APPDATA%\Arduino15\packages\
-* On MacOSXes: ~/Library/Arduino15/
+* On GNU/Linuxes: `~/.arduino15/packages/`
+* On Windows: `%APPDATA%\Arduino15\packages\`
+* On MacOSXes: `~/Library/Arduino15/`
