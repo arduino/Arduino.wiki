@@ -30,6 +30,10 @@ No, we don't have a delete button. Libraries managed by the Library Manager are 
 
 ## Limitations
 
+### Is my git repo ok?
+
+Your repo is ok if its root folder contains file `libraries.properties` and the rest of the library source code. If your library is stored into a subfolder, your repo it's not ok and we can't include your library in the list.
+
 ### Can I add my own url with my own library list?
 
 At the moment, the IDE handles one URL only, and that's written into the code (dev jargon: it's hardcoded). This is a known limitation.
