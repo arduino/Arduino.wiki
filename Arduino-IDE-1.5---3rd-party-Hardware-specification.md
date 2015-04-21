@@ -1,4 +1,4 @@
-This specification is a proposal of a new 3rd party Hardware format to be used in Arduino IDE starting from 1.5 series.    
+This specification is a 3rd party Hardware format to be used in Arduino IDE starting from 1.5.x series.    
 This specification allows a 3rd party vendor/maintainer to add support for new boards inside the Arduino IDE by providing a file to unzip into the *hardware* folder of Arduino's sketchbook folder.     
 It is also possible to add new 3rd party boards by providing just one configuration file.
 
@@ -58,7 +58,8 @@ will set the property **tools.bossac.cmd** to the value **bossac** on linux and 
 
 The Arduino IDE sets the following properties that can be used globally in all configurations files:
 
-    {runtime.hardware.path}     - the absolute path of the *hardware* folder     
+    {runtime.platform.path}     - the absolute path of the platform folder (i.e. the folder containing boards.txt)    
+    {runtime.hardware.path}     - the absolute path of the hardware folder (i.e. the folder containing the current platform folder)    
     {runtime.ide.path}          - the absolute path of the Arduino IDE folder     
     {runtime.ide.version}       - the version number of the Arduino IDE as a number (for example "152" for Arduino IDE 1.5.2)     
     {runtime.os}                - the running OS ("linux", "windows", "macosx")      
