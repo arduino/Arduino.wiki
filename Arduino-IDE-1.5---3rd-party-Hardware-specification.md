@@ -87,10 +87,13 @@ The Arduino IDE, before starting the build, determine the list of files to compi
 - source code in the selected board's Core
 - source code in the Libraries used in the sketch
 
-The IDE creates a temporary folder to store the build artifacts whose path is available through the global property **{build.path}**. A property **{build.project_name}** with the name of the project is set as well.
+The IDE creates a temporary folder to store the build artifacts whose path is available through the global property **{build.path}**. A property **{build.project_name}** with the name of the project and a property **{build.arch}** with the name of the architecture is set as well.
 
     {build.path}              - The path to the temporary folder to store build artifacts
     {build.project_name}      - The project name
+    {build.arch}              - The MCU architecture (avr, sam, etc...)
+
+There are some other **{build.xxx}** properties available, that are explained in the boards.txt section of this guide.
 
 ### Recipes to compile source code
 
@@ -120,9 +123,6 @@ For example the following is used for AVR:
     recipe.c.o.pattern="{compiler.path}{compiler.c.cmd}" {compiler.c.flags} -mmcu={build.mcu} -DF_CPU={build.f_cpu} -DARDUINO={runtime.ide.version} -DARDUINO_{build.board} -DARDUINO_ARCH_{build.arch} {build.extra_flags} {includes} "{source_file}" -o "{object_file}"
 
 Note that some properties, like **{build.mcu}** for example, are taken from the **boards.txt** file, we will look how later.
-
-**{build.arch}** identify the uC architecture. At the moment there are the following architectures: **avr** & **sam**.
-
 
 ### Recipes to build the core.a archive file
 
@@ -231,6 +231,14 @@ The other properties will override the corresponding global properties of the ID
     uno.build.variant       =>   build.variant
 
 this explains the presence of **{build.mcu}** or **{build.board}** in the platform.txt recipes: their value is overwritten respectively by **{uno.build.mcu}** and **{uno.build.board}** when the Uno board is selected!
+Moreover the IDE automatically provides the following properties:
+
+    {build.core.path}         - The path to the selected board's core folder     
+                                (for example hardware/arduino/avr/core/arduino)     
+    {build.system.path}       - The path to the selected platform's system folder if available     
+                                (for example hardware/arduino/sam/system)     
+    {build.variant.path}      - The path to the selected board variant folder      
+                                (for example hardware/arduino/avr/variants/micro)
 
 ## Cores
 
@@ -249,8 +257,6 @@ or if the RTOS core is needed to:
     uno.build.core=rtos
 
 In any case the contents of the selected core folder are compiled and the core folder path is added to the include files search path.
-
-The parameters **build.core.path**& **build.system.path** are automatically found and defined by the IDE.
 
 ## Core Variants
 
