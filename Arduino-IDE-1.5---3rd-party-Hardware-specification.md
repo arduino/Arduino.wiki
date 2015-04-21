@@ -163,18 +163,22 @@ For example the following is used for AVR:
     ## Combine gc-sections, archives, and objects
     recipe.c.combine.pattern="{compiler.path}{compiler.c.elf.cmd}" {compiler.c.elf.flags} -mmcu={build.mcu} -o "{build.path}/{build.project_name}.elf" {object_files} "{build.path}/{archive_file}" "-L{build.path}" -lm
 
-### Recipers for extraction of executable files and eeprom data
+### Recipers for extraction of executable files and other binary data
 
-Two extra steps are performed by the IDE at the end of objects linking:
+An arbitrary number of extra steps can be performed by the IDE at the end of objects linking.
+These steps can be used to extract binary data used for upload and they are defined by a set of recipes with the following format:
+
+    recipe.objcopy.FILE_EXTENSION_1.pattern=[.....]
+    recipe.objcopy.FILE_EXTENSION_2.pattern=[.....]
+    [.....]
+
+`FILE_EXTENSION_x` must be replaced with the extension of the extracted file, for example the AVR platform needs two files a `.hex` and a `.eep`, so we made two recipes like:
 
     recipe.objcopy.eep.pattern=[.....]
     recipe.objcopy.hex.pattern=[.....]
 
-There are no specific properties set by the IDE here. These steps can be used to extract binary data 
-used for upload (.hex files or .bin files to upload into the microcontroller, or .eep files for eeprom
-data, etc.)
-
-For example, Arduino provides the following settings for AVR platform:
+There are no specific properties set by the IDE here.
+A full example for the AVR platform can be:
 
     ## Create eeprom
     recipe.objcopy.eep.pattern="{compiler.path}{compiler.objcopy.cmd}" {compiler.objcopy.eep.flags} "{build.path}/{build.project_name}.elf" "{build.path}/{build.project_name}.eep"
