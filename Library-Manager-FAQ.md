@@ -17,7 +17,7 @@ The job runs every hour. If a new library has been released, you can expect it t
 
 ### How can I publish a new release once my library is in the list?
 
-Just tag your library once more and push the new tag, or create a new release with github "releases".
+Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag, or create a new release with github "releases".
 Our job will eventually fetch and publish your new release.
 
 ### How can I delete a library?
