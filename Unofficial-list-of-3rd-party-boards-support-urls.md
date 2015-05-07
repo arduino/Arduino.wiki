@@ -2,9 +2,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 ### List of 3rd party boards support urls
 * **Adafruit**
-  * Adafruit AVR Boards: https://adafruit.github.io/arduino-board-index/package_adafruit_avr_index.json
+  * Adafruit AVR Boards (Flora, Trinket, Trinket Pro, & Gemma): https://adafruit.github.io/arduino-board-index/package_adafruit_avr_index.json
   * Leonardo & Micro USB MIDI support (arcore): https://adafruit.github.io/arduino-board-index/package_adafruit_arcore_index.json
-  * ESP8266 support: https://adafruit.github.io/arduino-board-index/package_adafruit_esp8266_index.json
+  * HUZZAH ESP8266 support: https://adafruit.github.io/arduino-board-index/package_adafruit_esp8266_index.json
 * **TKJ Electronics**
   * Balanduino: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
 * **Kristian Sloth Lauszus**
