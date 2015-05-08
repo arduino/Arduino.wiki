@@ -9,3 +9,5 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Balanduino: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
 * **Kristian Sloth Lauszus**
   * Sanguino: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
+* **ATtiny**
+  * ATtiny45 / ATtiny85 and ATtiny44 / ATtiny84 support: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
