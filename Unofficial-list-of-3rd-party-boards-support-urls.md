@@ -3,8 +3,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 ### List of 3rd party boards support urls
 * **Adafruit**:
   * Adafruit AVR Boards (Flora, Trinket, Trinket Pro, & Gemma), HUZZAH ESP8266 support, & Leonardo & Micro USB MIDI support (arcore): https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
-* **Ariadne Bootloader**:
+* **Ariadne Bootloader**
   * Arduino Ethernet/Ethernet Shield/W5100 bootloader: https://raw.githubusercontent.com/per1234/Ariadne-Bootloader/BM/package_codebendercc_ariadne-bootloader_index.json
+* **attiny**
+  * ATtiny45, ATtiny85, ATtiny44, & ATtiny84: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
 * **TKJ Electronics**
   * Balanduino: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
 * **Kristian Sloth Lauszus**
