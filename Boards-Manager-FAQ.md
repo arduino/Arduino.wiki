@@ -2,10 +2,9 @@
 
 Arduino maintains the list and updates it every time a new core or tool or board definition is updated.
 
-### Can I add my own url with my own boards list?
+### Can I add my own URL with my own boards list?
 
-At the moment, the IDE handles one URL only, and that's written into the code. This is a known limitation.
-However, if you know your way through the code, you can change that URL with another one.
+As of Arduino IDE version 1.6.4 you can add them at File > Preferences > Additional Boards Manager URLs. You can see examples of how this is done, find other 3rd party boards, and add yours to the list here: https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-support-urls
 
 ### I can't delete one of the cores!
 
