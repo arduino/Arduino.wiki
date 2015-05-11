@@ -6,7 +6,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * HUZZAH ESP8266 support
   * Leonardo & Micro USB MIDI support (arcore)
 * **Ariadne Bootloader**
-  * Arduino Ethernet/Ethernet Shield/W5100 bootloader: https://raw.githubusercontent.com/per1234/Ariadne-Bootloader/BM/package_codebendercc_ariadne-bootloader_index.json
+  * Arduino Ethernet/Ethernet Shield/W5100 bootloader: https://per1234.github.io/Ariadne-Bootloader/package_codebendercc_ariadne-bootloader_index.json
 * **TKJ Electronics**
   * Balanduino: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
 * **Kristian Sloth Lauszus**
