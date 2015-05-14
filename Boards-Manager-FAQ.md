@@ -1,6 +1,6 @@
 ### How is the boards list generated?
 
-Arduino maintains the list and updates it every time a new core or tool or board definition is updated.
+Arduino maintains the [list](http://downloads.arduino.cc/packages/package_index.json) and updates it every time a new core or tool or board definition is updated.
 
 ### Can I add my own URL with my own boards list?
 
