@@ -16,6 +16,8 @@ Built-in cores cannot be deleted: they are part of the minimum setup provided by
 * On Windows: `%APPDATA%\Arduino15\packages\`
 * On MacOSXes: `~/Library/Arduino15/packages/`
 
+On Windows if you create a folder named `portable` right inside the arduino main folder, all packages, libraries and sketches will be stored there, thus keeping everything in one place. Great if you have your arduino on a USB flash drive or in dropbox synced over multiple PC
+
 ### Where can I put platform.local.txt?
 
 `platform.local.txt` is a way to customize some of the parameters in platform.txt, without touching `platform.txt` (which is quite crowded with params, thus hard to compare with the original once it's modified).
