@@ -17,3 +17,5 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATtiny45 / ATtiny85 and ATtiny44 / ATtiny84 support: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
 * **Barebones ATmega Chips (no bootloader)**
   * ATmega168 / ATmega328p support: https://raw.githubusercontent.com/carlosefr/atmega/master/package_carlosefr_atmega_index.json
+* **FemtoCow**
+  * ATTiny84, ATTiny85, ATTiny861, ATTiny167, ATTiny2313, ATTiny88: https://dl.dropboxusercontent.com/u/2807353/femtoCore/package_femtocow_attiny_index.json
