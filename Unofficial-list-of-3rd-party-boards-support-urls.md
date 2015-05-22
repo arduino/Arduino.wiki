@@ -19,3 +19,5 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega168 / ATmega328p support: https://raw.githubusercontent.com/carlosefr/atmega/master/package_carlosefr_atmega_index.json
 * **FemtoCow**
   * ATTiny84, ATTiny85, ATTiny861, ATTiny167, ATTiny2313, ATTiny88: https://dl.dropboxusercontent.com/u/2807353/femtoCore/package_femtocow_attiny_index.json
+* **RiddleAndCode Atmega256RFR2 Xplained Pro**
+  * https://raw.githubusercontent.com/RiddleAndCode/RnCAtmega256RFR2/master/Board_Manager/package_rnc_index.json
