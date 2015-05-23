@@ -28,7 +28,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATTiny84, ATTiny85, ATTiny861, ATTiny167, ATTiny2313, ATTiny88
 
 * **Riddle&Code Ltd.**: https://raw.githubusercontent.com/RiddleAndCode/RnCAtmega256RFR2/master/Board_Manager/package_rnc_index.json
-  * ATmega256RFR2 Xplained Pro Evaluation Kit (Complete package including bootloader)
+  * ATmega256RFR2 Xplained Pro Evaluation Kit 
+    (Complete package including bootloader)
 
 * **ESP8266 Community**: http://arduino.esp8266.com/package_esp8266com_index.json
   * Generic ESP8266 Module
