@@ -31,5 +31,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega256RFR2 Xplained Pro Evaluation Kit (Complete package including bootloader)
 
 * **ESP8266 Community**: http://arduino.esp8266.com/package_esp8266com_index.json
-  * Generic ESP8266 Module
+  * Generic esp8266 modules (without auto-reset support)
+  * NodeMCU
+  * Olimex MOD-WIFI-ESP8266
 
