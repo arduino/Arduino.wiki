@@ -35,3 +35,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * NodeMCU
   * Olimex MOD-WIFI-ESP8266
 
+* **RFduino**: http://rfduino.com/package_rfduino_index.json
+  * RFduino
+
