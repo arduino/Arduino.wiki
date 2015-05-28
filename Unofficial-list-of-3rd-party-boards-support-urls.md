@@ -38,3 +38,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **RFduino**: http://rfduino.com/package_rfduino_index.json
   * RFduino
 
+* **Akafugu**: http://raw.githubusercontent.com/akafugu/akafugu_core/master/package_akafugu_index.json
+  * Akafugu Breadboard Adapter (Internal 8MHz Clock)
+  * Akafugu Breadboard Adapter (External 16MHz Clock)
+  * Akafuino L
+  * Akafugu Nixie Clock
