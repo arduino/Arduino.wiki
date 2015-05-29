@@ -1,0 +1,198 @@
+Starting from version 1.6.4 the Boards Manager of the Arduino IDE can be used to automatically install support for **3rd party hardware** by simply entering an URL in the preferences dialog. The URL must be provided by the 3rd party hardware producer and should point to a json file that contains an index of the boards available to install.
+
+### Naming of the json index file
+
+The first thing to clear is that the IDE may use many different index files coming from different vendors, so each vendor should name his own index file in a way that reasonably don't conflict with others. The file must be named as follow:
+
+`package_YOURNAME_PACKAGENAME_index.json`
+
+The prefix `package_` and the postfix `_index.json` are **mandatory** (otherwise the index file is not recognised by the IDE) while the choice of `YOURNAME_PACKAGENAME` is left to packager.
+We suggest to use a domain name owned by the packager for example:
+
+`package_arduino.cc_index.json`
+
+or 
+
+`package_example.com_avr_boards_index.json`
+
+The index URL is periodically checked for updates so expect a constant flow of downloads (proportional to the number of active users).
+
+## JSON Index file contents
+
+The root of package json is an array of `packages`:
+
+```json
+{
+  "packages": [
+      PACKAGE_XXXX
+   ]
+}
+```
+
+3rd party vendors should use a single `PACKAGE_XXXX` that is a dictionary map with the vendor's metadata, a list of `PLATFORMS` and a list of `TOOLS`. For example:
+
+```json
+{
+  "name": "arduino",
+  "maintainer": "Arduino LLC",
+  "websiteURL": "http://www.arduino.cc/",
+  "email": "packages@arduino.cc",
+
+  "platforms": [
+      PLATFORM_AVR,
+      PLATFORM_ARM,
+      PLATFORM_XXXXX,
+      PLATFORM_YYYYY,
+  ],
+
+  "tools": [
+      TOOLS_COMPILER_AVR,
+      TOOLS_UPLOADER_AVR,
+      TOOLS_COMPILER_ARM,
+      TOOLS_XXXXXXX,
+      TOOLS_YYYYYYY,
+   ],
+}
+```
+
+The metadata fields are:
+
+* `name`: the folder used for the installed cores. It must match the first level folder as explained on the [3rd party cores specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification#hardware-folders-structure) (it's called vendor folder)
+* `maintainer`: the extended name of the vendor that is displayed on the GUI of the Board Manager
+* `websiteURL`: the URL to the vendor's website
+* `email`: the email of the vendor/maintainer
+
+Now, before looking at `PLATFORMS`, let's explore first how `TOOLS` are made.
+
+### Tools definitions
+
+Each tool describes a binary distribution of a command line tool. A tool can be:
+
+* a compiler toolchain
+* an uploader
+* a file preprocessor
+* a debugger
+* a program that performs a firmware upgrade
+
+basically anything that can run on the user's host PC and do something useful.
+
+For example Arduino for his AVR boards uses two command line tools: avr-gcc (the compiler) and avrdude (the uploader).
+
+Tools are mapped as json in this way:
+
+```json
+        {
+          "name": "avr-gcc",
+          "version": "4.8.1-arduino5",
+          "systems": [
+            {
+              "host": "i386-apple-darwin11",
+              "url": "http://downloads.arduino.cc/tools/avr-gcc-4.8.1-arduino5-i386-apple-darwin11.tar.bz2",
+              "archiveFileName": "avr-gcc-4.8.1-arduino5-i386-apple-darwin11.tar.bz2",
+              "size": "24437400",
+              "checksum": "SHA-256:111b3ef00d737d069eb237a8933406cbb928e4698689e24663cffef07688a901"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "http://downloads.arduino.cc/tools/avr-gcc-4.8.1-arduino5-x86_64-pc-linux-gnu.tar.bz2",
+              "archiveFileName": "avr-gcc-4.8.1-arduino5-x86_64-pc-linux-gnu.tar.bz2",
+              "size": "27093036",
+              "checksum": "SHA-256:9054fcc174397a419ba56c4ce1bfcbcad275a6a080cc144905acc9b0351ee9cc"
+            },
+            {
+              "host": "i686-linux-gnu",
+              "url": "http://downloads.arduino.cc/tools/avr-gcc-4.8.1-arduino5-i686-pc-linux-gnu.tar.bz2",
+              "archiveFileName": "avr-gcc-4.8.1-arduino5-i686-pc-linux-gnu.tar.bz2",
+              "size": "25882375",
+              "checksum": "SHA-256:7648b7f549b37191da0b0be53bae791b652f82ac3cb4e7877f85075aaf32141f"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "http://downloads.arduino.cc/tools/avr-gcc-4.8.1-arduino5-i686-mingw32.zip",
+              "archiveFileName": "avr-gcc-4.8.1-arduino5-i686-mingw32.zip",
+              "size": "46044779",
+              "checksum": "SHA-256:d4303226a7b41d3c445d901b5aa5903458def3fc7b7ff4ffef37cabeb37d424d"
+            }
+          ]
+        },
+```
+
+The field `name` and `version` are respectively the name and version of the tool.
+Each tool is uniquely identified by the triple (`vendor`, `name`, `version`) and there can be many different versions of the same tool available at the same time, for example:
+
+* (`arduino`, `avr-gcc`, `4.8.1-arduino2`)
+* (`arduino`, `avr-gcc`, `4.8.1-arduino3`)
+* (`arduino`, `avr-gcc`, `4.8.1-arduino5`)
+* (`arduino`, `avrdude`, `5.11`)
+* (`arduino`, `avrdude`, `6.0`)
+* (`arduino`, `avrdude`, `6.1`)
+*  .....
+
+Each tool version may comes in different build flavours for different OS. Each flavour is listed under the `systems` array. In the example above `avr-gcc` comes with builds for:
+* Linux 64-bit (`x86_64-linux-gnu`),
+* Linux 32-bit (`i686-linux-gnu`),
+* Windows (`i686-mingw32`),
+* Mac (`i386-apple-darwin11`)
+
+The IDE will take care to choose the right flavour based on the `host` value, or fail if a needed flavour is missing.
+
+The other fields are:
+* `url`: the download URL of the tool's archive
+* `archiveFileName`: the name of the file saved to disk after the download (some web servers doesn't provide the filename through the HTTP request)
+* `size`: the size of the archive in bytes
+* `checksum`: the checksum of the archive, this is used to check if the file has been corrupted. The format is `ALGORITHM:CHECKSUM`, currently `MD5`, `SHA-1`,`SHA-256` algorithm are supported, we recommend `SHA-256`.  On *nix or MacOSX you may be able to use the command `shasum -a 256 filename` to generate SHA-256 checksums. There are many free options for Windows including md5deep, there are also online utilities for generating checksums.
+
+##### How a tool's path is determined in platform.txt?
+
+When the IDE needs a tool it downloads the corresponding archive file and unpack the content into
+a private folder that can be referenced from `platform.txt` using one of the following properties:
+
+* `{runtime.tools.TOOLNAME-VERSION.path}`
+* `{runtime.tools.TOOLNAME.path}`
+
+For example to obtain the avr-gcc 4.8.1 folder we can use `{runtime.tools.avr-gcc-4.8.1-arduino5.path}` or `{runtime.tools.avr-gcc.path}`.
+
+### Platforms definitions
+
+Let's see, finally, how `PLATFORMS` are made.
+
+```json
+        {
+          "name": "Arduino AVR Boards",
+          "architecture": "avr",
+          "version": "1.6.6",
+          "category": "Arduino",
+          "help": {
+            "online": "http://www.arduino.cc/en/Reference/HomePage"
+          },
+          "url": "http://downloads.arduino.cc/cores/avr-1.6.6.tar.bz2",
+          "archiveFileName": "avr-1.6.6.tar.bz2",
+          "checksum": "SHA-256:08ad5db4978ebea22344edc5d77dce0923d8a644da7a14dc8072e883c76058d8",
+          "size": "4876916",
+          "boards": [
+            {"name": "Arduino Yún"},
+            {"name": "Arduino Uno"},
+            {"name": "Arduino Diecimila"},
+            {"name": "Arduino Nano"},
+            {"name": "Arduino Mega"},
+            {"name": "Arduino MegaADK"},
+            {"name": "Arduino Leonardo"},
+          ],
+          "toolsDependencies": [
+            { "packager": "arduino", "name": "avr-gcc", "version": "4.8.1-arduino5" },
+            { "packager": "arduino", "name": "avrdude", "version": "6.0.1-arduino5" }
+          ]
+        },
+```
+
+Each PLATFORM describes a core for a specific architecture. The fields needed are:
+* `name`: the extended name of the platform that is displayed on the GUI
+* `architecture`: is the architecture of the plaftorm (avr, sam, etc...). It must match the architecture of the core as explained in the [3rd party cores specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification#hardware-folders-structure)
+* `version`: the version of the platform
+* `category`: this field is reserved, a 3rd party core must set it to `Contributed`
+* `help`/`online`: is a URL that is displayed on the Boards Manager as "Online Help"
+* `url`, `archiveName`, `size` and `checksum`: metadata of the core archive file. The meaning is the same as for the TOOLS
+* `boards`: the list of boards supported (note: just the names to display on the GUI! the real boards definitions are inside `boards.txt` inside the core archive file)
+* `toolsDependencies`: the tools needed by this core. Each tool is referenced by the triple (`package`, `name`, `version`) as previously said. Note that you can reference tools available in other packages as well.
+
+
