@@ -50,3 +50,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Seeeduino V4(Atmega328P)
   * Seeeduino Lotus
   * Seeeduino Lite
+
+* **NicoHood HID Project**: https://raw.githubusercontent.com/NicoHood/HID/master/package_NicoHood_HID_index.json
+ * Arduino Leonardo
+ * Arduino Micro
