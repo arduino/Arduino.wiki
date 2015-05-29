@@ -43,3 +43,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Akafugu Breadboard Adapter (External 16MHz Clock)
   * Akafuino L
   * Akafugu Nixie Clock
+
+* **Seeeduino(Seeed Studio)**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
+  * Seeeduino V3.0(Atmega328P)
+  * Seeeduino Mega 2560
+  * Seeeduino V4(Atmega328P)
+  * Seeeduino Lotus
+  * Seeeduino Lite
