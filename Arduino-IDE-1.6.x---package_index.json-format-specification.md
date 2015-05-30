@@ -1,8 +1,8 @@
-Starting from version 1.6.4 the Boards Manager of the Arduino IDE can be used to automatically install support for **3rd party hardware** by simply entering an URL in the preferences dialog. The URL must be provided by the 3rd party hardware producer and should point to a json file that contains an index of the boards available to install.
+Starting from version 1.6.4 the Boards Manager of the Arduino IDE can be used to automatically install support for **3rd party hardware** by simply entering an URL in the preferences dialog. The URL must be provided by the 3rd party hardware producer and should point to a JSON file that contains an index of the boards available to install. Boards Manager also allows easy updates of installed Boards when new versions are released.
 
-### Naming of the json index file
+### Naming of the JSON index file
 
-The first thing to clear is that the IDE may use many different index files coming from different vendors, so each vendor should name his own index file in a way that reasonably don't conflict with others. The file must be named as follow:
+The IDE may use many different index files coming from different vendors, so each vendor should name his own index file in a way that won't conflict with others. The file must be named as follow:
 
 `package_YOURNAME_PACKAGENAME_index.json`
 
@@ -19,7 +19,7 @@ The index URL is periodically checked for updates so expect a constant flow of d
 
 ## JSON Index file contents
 
-The root of package json is an array of `packages`:
+The root of the JSON index is an array of `packages`:
 
 ```json
 {
@@ -58,8 +58,8 @@ The root of package json is an array of `packages`:
 The metadata fields are:
 
 * `name`: the folder used for the installed cores. It must match the first level folder as explained on the [3rd party cores specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification#hardware-folders-structure) (it's called vendor folder)
-* `maintainer`: the extended name of the vendor that is displayed on the GUI of the Board Manager
-* `websiteURL`: the URL to the vendor's website
+* `maintainer`: the extended name of the vendor that is displayed on the GUI of the Boards Manager
+* `websiteURL`: the URL to the vendor's website, appears on the Boards Manager as a "More info" link
 * `email`: the email of the vendor/maintainer
 
 Now, before looking at `PLATFORMS`, let's explore first how `TOOLS` are made.
@@ -76,9 +76,9 @@ Each tool describes a binary distribution of a command line tool. A tool can be:
 
 basically anything that can run on the user's host PC and do something useful.
 
-For example Arduino for his AVR boards uses two command line tools: avr-gcc (the compiler) and avrdude (the uploader).
+For example Arduino uses two command line tools for the AVR boards: avr-gcc (the compiler) and avrdude (the uploader).
 
-Tools are mapped as json in this way:
+Tools are mapped as JSON in this way:
 
 ```json
         {
@@ -128,7 +128,7 @@ Each tool is uniquely identified by the triple (`vendor`, `name`, `version`) and
 * (`arduino`, `avrdude`, `6.1`)
 *  .....
 
-Each tool version may comes in different build flavours for different OS. Each flavour is listed under the `systems` array. In the example above `avr-gcc` comes with builds for:
+Each tool version may come in different build flavours for different OS. Each flavour is listed under the `systems` array. In the example above `avr-gcc` comes with builds for:
 * Linux 64-bit (`x86_64-linux-gnu`),
 * Linux 32-bit (`i686-linux-gnu`),
 * Windows (`i686-mingw32`),
@@ -144,7 +144,7 @@ The other fields are:
 
 ##### How a tool's path is determined in platform.txt?
 
-When the IDE needs a tool it downloads the corresponding archive file and unpack the content into
+When the IDE needs a tool it downloads the corresponding archive file and unpacks the content into
 a private folder that can be referenced from `platform.txt` using one of the following properties:
 
 * `{runtime.tools.TOOLNAME-VERSION.path}`
@@ -154,7 +154,7 @@ For example to obtain the avr-gcc 4.8.1 folder we can use `{runtime.tools.avr-gc
 
 ### Platforms definitions
 
-Let's see, finally, how `PLATFORMS` are made.
+Finally, let's see how `PLATFORMS` are made.
 
 ```json
         {
@@ -190,7 +190,7 @@ Each PLATFORM describes a core for a specific architecture. The fields needed ar
 * `architecture`: is the architecture of the plaftorm (avr, sam, etc...). It must match the architecture of the core as explained in the [3rd party cores specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification#hardware-folders-structure)
 * `version`: the version of the platform
 * `category`: this field is reserved, a 3rd party core must set it to `Contributed`
-* `help`/`online`: is a URL that is displayed on the Boards Manager as "Online Help"
+* `help`/`online`: is a URL that is displayed on the Boards Manager as an "Online Help" link
 * `url`, `archiveName`, `size` and `checksum`: metadata of the core archive file. The meaning is the same as for the TOOLS
 * `boards`: the list of boards supported (note: just the names to display on the GUI! the real boards definitions are inside `boards.txt` inside the core archive file)
 * `toolsDependencies`: the tools needed by this core. Each tool is referenced by the triple (`package`, `name`, `version`) as previously said. Note that you can reference tools available in other packages as well.
