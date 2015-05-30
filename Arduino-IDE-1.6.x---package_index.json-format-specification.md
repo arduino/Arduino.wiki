@@ -1,4 +1,4 @@
-Starting from version 1.6.4 the Boards Manager of the Arduino IDE can be used to automatically install support for **3rd party hardware** by simply entering an URL in the preferences dialog. The URL must be provided by the 3rd party hardware producer and should point to a JSON file that contains an index of the boards available to install. Boards Manager also allows easy updates of installed Boards when new versions are released.
+Starting from version 1.6.4 the Boards Manager of the Arduino IDE can be used to automatically install support for **3rd party hardware** by simply entering an URL in the preferences dialog. The URL must be provided by the 3rd party hardware producer and should point to a JSON file that contains an index of the boards available to install and the location of the installation archives. Boards Manager also allows easy updates of installed Boards when new versions are released.
 
 ### Naming of the JSON index file
 
@@ -279,4 +279,8 @@ Note: if no `TOOLS` are required then just leave that section blank as in the ex
 
 Here is the Boards Manager entry created by the sample JSON index:
 ![Boards Manager screenshot](https://per1234.github.io/misc/boards-manager-screenshot.gif)
+
+### Installation archive structure
+
+The installation archives contain the Board support files. Supported formats include .zip, .tar.bz2, and .tar.gz. The folder structure of the core archive is slightly different from the standard manually installed Arduino 1.5+ compatible hardware folder structure. You must remove the architecture folder(e.g., avr or arm), moving all the files and folders within the architecture folder up a level. 
 
