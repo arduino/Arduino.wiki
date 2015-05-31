@@ -54,3 +54,12 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **NicoHood HID Project**: https://raw.githubusercontent.com/NicoHood/HID/master/package_NicoHood_HID_index.json
  * Arduino Leonardo
  * Arduino Micro
+
+* **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
+ * 16u2
+ * 32u2
+ * 8u2
+ * at90usb162
+ * Original 16u2 DFU Firmware
+ * Arduino Uno HID-Bridge
+ * Arduino Mega 2560 HID-Bridge"
