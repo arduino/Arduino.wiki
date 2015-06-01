@@ -142,7 +142,7 @@ The other fields are:
 * `size`: the size of the archive in bytes
 * `checksum`: the checksum of the archive, this is used to check if the file has been corrupted. The format is `ALGORITHM:CHECKSUM`, currently `MD5`, `SHA-1`,`SHA-256` algorithm are supported, we recommend `SHA-256`.  On *nix or MacOSX you may be able to use the command `shasum -a 256 filename` to generate SHA-256 checksums. There are many free options for Windows including md5deep, there are also online utilities for generating checksums.
 
-##### How a tool's path is determined in platform.txt?
+##### How a tool's path is determined in platform.txt
 
 When the IDE needs a tool it downloads the corresponding archive file and unpacks the content into
 a private folder that can be referenced from `platform.txt` using one of the following properties:
@@ -275,12 +275,12 @@ Note: if you miss a bracket in the JSON index, then add the URL to your Preferen
   ]
 }
 ```
-Note: if no `TOOLS` are required then just leave that section blank as in the example above.
+In the example there is one `PACKAGE`, My Board. The package is compatible with the AVR architecture. There are two versions of the `PACKAGE`, 1.0.0 and 1.0.1. No `TOOLS` needed to be installed so that section was left blank.
 
-Here is the Boards Manager entry created by the sample JSON index:
+Here is the Boards Manager entry created by the example:
 ![Boards Manager screenshot](https://per1234.github.io/misc/boards-manager-screenshot.gif)
 
 ### Installation archive structure
 
-The installation archives contain the Board support files. Supported formats include .zip, .tar.bz2, and .tar.gz. The folder structure of the core archive is slightly different from the standard manually installed Arduino 1.5+ compatible hardware folder structure. You must remove the architecture folder(e.g., avr or arm), moving all the files and folders within the architecture folder up a level. 
+The installation archives contain the Board support files. Supported formats are .zip, .tar.bz2, and .tar.gz. The folder structure of the core archive is slightly different from the standard manually installed Arduino 1.5+ compatible hardware folder structure. You must remove the architecture folder(e.g., avr or arm), moving all the files and folders within the architecture folder up a level. 
 
