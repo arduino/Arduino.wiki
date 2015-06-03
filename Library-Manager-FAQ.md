@@ -20,6 +20,12 @@ The job runs every hour. If a new library has been released, you can expect it t
 Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag, or create a new release with github "releases".
 Our job will eventually fetch and publish your new release.
 
+### Sorry, I did something wrong! How can I change or unpublish an already published library?
+
+In order to change contents of an already published library version, you can recreate its related tag (or github "release").
+
+In order to **un**publish a library version, delete its related tag/release and wait until Sunday night: at Sundays, deleted library versions are removed by the list.
+
 ### How can I delete a library?
 
 Open your sketchbook "libraries" folder with your OS file explorer (win: explorer, mac: finder, linux: nautilus, kfiles...) and delete the folder containing your library.
