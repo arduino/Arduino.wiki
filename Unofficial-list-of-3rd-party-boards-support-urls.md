@@ -69,3 +69,30 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
  * Digispark Pro (16 MHz)
  * Digispark Pro (16 MHz) (32 byte buffer)
  * Digispark Pro (16 MHz) (64 byte buffer)
+
+* **Cosa**: https://raw.githubusercontent.com/mikaelpatel/Cosa/master/package_cosa_index.json
+ * AdaFruit ATmega32U4
+ * Anarduino MiniWireless
+ * Arduino Diecimila
+ * Arduino Duemilanove
+ * Arduino Leonardo
+ * Arduino Mega 1280
+ * Arduino Mega 2560
+ * Arduino Micro
+ * Arduino Nano
+ * Arduino Pro Micro
+ * Arduino Pro Mini
+ * Arduino Uno
+ * Breadboards: ATtinyX4, ATtinyX5, ATtinyX61, ATmega328, ATmega1284
+ * ITEAD Studio IBoard
+ * LilyPad Arduino
+ * LilyPad Arduino USB
+ * LowPowerLab Moteino
+ * LowPowerLab Moteino Mega
+ * Pinoccio Scout
+ * Microduino-Core
+ * Microduino-Core32u4
+ * Microduino-Core+
+ * PJRC Teensy 2.0
+ * PJRC Teensy++ 2.0
+ * Wicked Device WildFire V3
