@@ -1,6 +1,9 @@
 Have you added support for a non Arduino board to the Arduino IDE? Please let everyone know by publishing your package_**YOUR-NAME**_**PACKAGE-NAME**_index.json url.
 
 ### List of 3rd party boards support urls
+* **RedBearLab**: https://redbearlab.github.io/arduino/package_redbearlab_index.json
+  * RedBearLab AVR+BLE ([ATmega32U4](http://www.atmel.com/devices/atmega32u4.aspx) + [nRF8001](https://www.nordicsemi.com/eng/Products/Bluetooth-Smart-Bluetooth-low-energy/nRF8001)) Boards ([Blend](http://redbearlab.com/blend) and [Blend Micro](http://redbearlab.com/blendmicro)).
+
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
   * HUZZAH ESP8266 support
