@@ -24,7 +24,12 @@ And be sure to leave the option selected for 'unix line endings'
 
 Download and install ant. Add the apache-ant-xxx\bin directory to your path.
 
-Download and install a Java JDK and point the JAVA_HOME environment variable to its root directory. An error message that reads "Unable to locate tools.jar. Expected to find it in C:\Program Files\Java\jre6\lib\tools.jar" means you need to set JAVA_HOME to your JDK (not JRE) installation.
+Download and install a Java JDK.
+
+Point the JAVA_HOME environment variable to the JDK root directory. An error message that reads "Unable to locate tools.jar. Expected to find it in C:\Program Files\Java\jre6\lib\tools.jar" means you need to set JAVA_HOME to your JDK (not JRE) installation.
+
+When building on a 64 bit version of Windows, you must still use the 32 bit JDK. If you have both the 32 and 64 bit JDK's installed, ensure JAVA_HOME is set to the 32 bit version.
+
 
 ### Mac OS X
 On Mac OS X, install Apple's Developer Tools and git.
