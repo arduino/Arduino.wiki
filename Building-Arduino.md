@@ -60,13 +60,13 @@ Use the command line.
 \# each time you make a change, use ant to build the thing  
 \# and run to get it up and running.  
 Updating to the Latest Version  
-Each time you want to update to latest version from svn:  
+Each time you want to update to latest version from git:  
 
 **cd /path/to/arduino**  
 **git pull**  
 **git update**  
 
-If new folders have been added, or you're gettin odd errors, use:  
+If new folders have been added, or you're getting odd errors, use:  
 **ant clean** 
 
 ### Build for other platforms
