@@ -1,5 +1,7 @@
 The process the Arduino environment (1.0.x) uses to build a sketch.
 
+Please note that this page has been migrated from google code and has to be updated
+
 #Overview
 
 A number of things have to happen for your Arduino code to get onto the Arduino board.  (Note: this description applies to versions 1.0.x of the Arduino software.) First, the Arduino environment performs some small pre-processing to turn your sketch into a C++ program.  It then gets passed to a compiler (avr-gcc), which turns the human readable code into machine readable instructions (or object files).  Then, your code gets combined with (linked against), the standard Arduino libraries that provide basic functions like digitalWrite() or Serial.print().  The result is a single Intel hex file, which contains the specific bytes that need to be written to the program memory of the chip on the Arduino board.  This file is then uploaded to the board: transmitted over the USB or serial connection via the bootloader already on the chip or with external programming hardware.
