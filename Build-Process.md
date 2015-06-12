@@ -1,10 +1,10 @@
-#summary The process the Arduino environment (1.0.x) uses to build a sketch.
+The process the Arduino environment (1.0.x) uses to build a sketch.
 
-= Overview =
+#Overview
 
 A number of things have to happen for your Arduino code to get onto the Arduino board.  (Note: this description applies to versions 1.0.x of the Arduino software.) First, the Arduino environment performs some small pre-processing to turn your sketch into a C++ program.  It then gets passed to a compiler (avr-gcc), which turns the human readable code into machine readable instructions (or object files).  Then, your code gets combined with (linked against), the standard Arduino libraries that provide basic functions like digitalWrite() or Serial.print().  The result is a single Intel hex file, which contains the specific bytes that need to be written to the program memory of the chip on the Arduino board.  This file is then uploaded to the board: transmitted over the USB or serial connection via the bootloader already on the chip or with external programming hardware.
 
-= Pre-Processing =
+#Pre-Processing
 
 The Arduino environment performs a few transformations to your main sketch file (the concatenation of all the tabs in the sketch without extensions) before passing it to the avr-gcc compiler.  
 
@@ -14,7 +14,7 @@ The #include statement and function prototypes are inserted after any comments o
 
 No pre-processing is done to .c, .cpp, or .h files in a sketch.  Additionally, .h files in the sketch are not automatically #included from the main sketch file.  Further, if you want to call functions defined in a .c file from a .cpp file (like one generated from your sketch), you'll need to wrap its declarations in an 'extern "C" {}' block that is defined only inside of C++ files. 
 
-= Compilation =
+#Compilation
 
 Sketches are compiled by avr-gcc and avr-g++ according to the variables in the boards.txt file of the selected board's [Platforms platform].
 
@@ -34,7 +34,7 @@ The .hex file is the final output of the compilation which is then uploaded to t
 
 If verbose output during compilation is checked in the Preferences dialog, the complete command line of each external command executed as part of the build process will be printed in the editor console.
 
-= Uploading =
+#Uploading
 
 Sketches are uploaded by avrdude.  The upload process is also controlled by variables in the boards and main preferences files.  See the [Platforms platforms] page for details.
 
