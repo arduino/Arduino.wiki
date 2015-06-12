@@ -2,6 +2,7 @@
 
 Install git locally and create an account on github
 Check out Get Started with Git and Github
+
 http://help.github.com/
 
 For those with Subversion background there's a Crash Course:
@@ -9,12 +10,16 @@ http://git.or.cz/course/svn.html
 
 #To get started you’ll need to:
   1) Take a quick crash course on Git (http://gitref.org/)
+
   2) Install Git (http://help.github.com/git-installation-redirect)
+
   3) Generate a keypair (http://help.github.com/key-setup-redirect)
+
     - http://help.github.com/mac-key-setup/
     - http://help.github.com/linux-key-setup/
     - http://help.github.com/msysgit-key-setup/
     - *You need create this keypair to authorize your commits by machine, and your user account.
+
   4) [http://help.github.com/git-email-settings Set your user and email in git]
 
 {{{
