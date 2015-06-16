@@ -200,6 +200,38 @@ For AVR we have:
     recipe.size.pattern="{compiler.path}{compiler.size.cmd}" -A "{build.path}/{build.project_name}.hex"
     recipe.size.regex=Total\s+([0-9]+).*
 
+### Pre and post build hooks (since IDE 1.6.5)
+
+You can specify as many pre and post actions around each recipe: these are called "hooks". Here is the complete list of available hooks:
+* `recipe.hooks.sketch.prebuild.NUMBER.pattern` (called before sketch compilation)
+* `recipe.hooks.sketch.postbuild.NUMBER.pattern` (called after sketch compilation)
+* `recipe.hooks.libraries.prebuild.NUMBER.pattern` (called before libraries compilation)
+* `recipe.hooks.libraries.postbuild.NUMBER.pattern` (called after libraries compilation)
+* `recipe.hooks.core.prebuild.NUMBER.pattern` (called before core compilation)
+* `recipe.hooks.core.postbuild.NUMBER.pattern` (called after core compilation)
+* `recipe.hooks.linking.prebuild.NUMBER.pattern` (called before linking)
+* `recipe.hooks.linking.postbuild.NUMBER.pattern` (called after linking)
+* `recipe.hooks.objcopy.prebuild.NUMBER.pattern` (called before objcopy recipes execution)
+* `recipe.hooks.objcopy.postbuild.NUMBER.pattern` (called after objcopy recipes execution)
+* `recipe.hooks.savehex.prebuild.NUMBER.pattern` (called before savehex recipe execution)
+* `recipe.hooks.savehex.postbuild.NUMBER.pattern` (called after savehex recipe execution)
+
+Example: you want to execute 2 commands before sketch compilation and 1 after linking. You'll add to your platform.txt
+```
+recipe.hooks.sketch.prebuild.1.pattern=echo sketch compilation started at
+recipe.hooks.sketch.prebuild.2.pattern=date
+
+recipe.hooks.linking.postbuild.1.pattern=echo linking is complete
+```
+
+Warning: hooks recipes are sorted before execution. If you need to write more than 10 recipes for a single hook, pad the number with a zero, for example:
+```
+recipe.hooks.sketch.prebuild.01.pattern=echo 1
+recipe.hooks.sketch.prebuild.02.pattern=echo 2
+...
+recipe.hooks.sketch.prebuild.11.pattern=echo 11
+```
+
 # boards.txt
 
 This file contains definitions and meta-data for the boards supported. Every board must be referred through its short name, the board ID. The settings for a board are defined through a set of properties
