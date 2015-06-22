@@ -24,7 +24,7 @@ There are many ways to contribute to the Arduino development.  Please read the f
 
 #Reporting Bugs
 
-If you've found a bug in the Arduino software, please add it to the [http://code.google.com/p/arduino/issues/list issue tracker].  The more specific you can be about the steps that lead to the problem, the better.  If the bug occurs in an Arduino sketch, try to find a minimal, self-contained piece of code that demonstrates the problem (and attach it).  
+If you've found a bug in the Arduino software, please add it to the [issue tracker](https://github.com/arduino/Arduino/issues).  The more specific you can be about the steps that lead to the problem, the better.  If the bug occurs in an Arduino sketch, try to find a minimal, self-contained piece of code that demonstrates the problem (and attach it).  
 
 If a bug has been reported in the forums, feel free to copy it into the issue tracker.  Summarize the issue and link to the original forum posting.
 
@@ -51,10 +51,6 @@ The [http://github.com/arduino/Arduino Arduino source code] is stored in a Git r
 
 #Developers Mailing List
 The [http://mail.arduino.cc/mailman/listinfo/developers_arduino.cc developers mailing list] (on arduino.cc) hosts discussions on the design of the Arduino development environment and the API for the core Arduino libraries.  Changes to either of these can be entered into the issue tracker, but should be discussed on the mailing list.  The list archives then serve as a history of the rationale behind the design decisions embodied in the software.
-
-#Issue Tracking
-The https://github.com/arduino/Arduino/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue (hosted by GitHub) holds the list of individual items to be addressed in the Arduino software.  Straightforward tasks (e.g. bug fixes) can be entered in the issue tracker without separate discussion on the mailing list.  Design changes can be tracked there but should also be discussed on the developers mailing list.
-
 
 #Relationship with Processing
 
