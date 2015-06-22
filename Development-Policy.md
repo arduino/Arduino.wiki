@@ -44,13 +44,13 @@ Design changes (to the Arduino environment or core libraries) should be discusse
 
 #Writing Libraries
 
-Libraries are essential for extending the functionality of Arduino.  A few key libraries are maintained by the development team and included with the Arduino software distribution.  Many others are contributed by the community and listed on the [http://arduino.cc/en/Reference/Libraries libraries page].  Writing a library is a great way to contribute to Arduino.  See [http://arduino.cc/en/Hacking/LibraryTutorial this tutorial] for instructions.  If you've written a library, consider posting it to the developers mailing list for suggestions or possible inclusion in the list of contributed libraries.
+Libraries are essential for extending the functionality of Arduino.  A few key libraries are maintained by the development team and included with the Arduino software distribution.  Many others are contributed by the community and listed on the [libraries list](http://playground.arduino.cc/Main/LibraryList).  Writing a library is a great way to contribute to Arduino.  See [this tutorial](http://arduino.cc/en/Hacking/LibraryTutorial) for instructions.  If you've written a library, consider posting it to the developers mailing list for suggestions or possible inclusion in the list of contributed libraries.
 
 #Source Code
-The [http://github.com/arduino/Arduino Arduino source code] is stored in a Git repository hosted by !GitHub.  See Building Arduino for instructions for getting and building the source.
+The Arduino [source code](http://github.com/arduino/Arduino) is stored in a Git repository hosted by GitHub.  See [Building Arduino](https://github.com/arduino/Arduino/wiki/Building-Arduino) for instructions for getting and building the source.
 
 #Developers Mailing List
-The [http://mail.arduino.cc/mailman/listinfo/developers_arduino.cc developers mailing list] (on arduino.cc) hosts discussions on the design of the Arduino development environment and the API for the core Arduino libraries.  Changes to either of these can be entered into the issue tracker, but should be discussed on the mailing list.  The list archives then serve as a history of the rationale behind the design decisions embodied in the software.
+The [developers mailing list](https://groups.google.com/a/arduino.cc/forum/#!forum/developers) hosts discussions on the design of the Arduino development environment and the API for the core Arduino libraries.  Changes to either of these can be entered into the issue tracker, but should be discussed on the mailing list.  The list archives then serve as a history of the rationale behind the design decisions embodied in the software.
 
 #Relationship with Processing
 
