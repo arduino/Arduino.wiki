@@ -67,7 +67,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
  * Arduino Uno HID-Bridge
  * Arduino Mega 2560 HID-Bridge"
 
-* **Digistump (Official)**: https://digistump.com/package_digistump_index.json
+* **Digistump (Official)**: http://digistump.com/package_digistump_index.json
  * Digispark (16.5MHz)
  * Digispark Pro (16 MHz)
  * Digispark Pro (16 MHz) (32 byte buffer)
