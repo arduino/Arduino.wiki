@@ -6,7 +6,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
-  * HUZZAH ESP8266 support
   * Leonardo & Micro USB MIDI support (arcore)
 
 * **Ariadne Bootloader**: https://per1234.github.io/Ariadne-Bootloader/package_codebendercc_ariadne-bootloader_index.json
