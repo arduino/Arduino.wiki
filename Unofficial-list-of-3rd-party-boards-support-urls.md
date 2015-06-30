@@ -16,7 +16,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **panStamp**: http://panstamp.org/arduino/package_panstamp_index.json
   * [panStamp AVR](http://www.panstamp.com/product/panstamp-avr/) w/ Atmega328p
-  * [panStamp NRG](http://www.panstamp.com/product/197/) w CC430F5137
+  * [panStamp NRG](http://www.panstamp.com/product/197/) w/ CC430F5137
 
 * **TKJ Electronics**: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
   * Balanduino
