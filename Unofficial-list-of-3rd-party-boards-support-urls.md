@@ -14,6 +14,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **SparkFun**: https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
  * AVR Boards (ATmega128RFA1 Development Board, Digital Sandbox, Fio v3, MaKey MaKey, Mega Pro (Mini) 3.3V, ProMicro 3.3V & 5V, Serial 7-Segment Display)
 
+* **panStamp**: http://panstamp.org/arduino/package_panstamp_index.json
+  * [panStamp AVR](http://www.panstamp.com/product/panstamp-avr/) w/ Atmega328p
+  * [panStamp NRG](http://www.panstamp.com/product/197/) w CC430F5137
+
 * **TKJ Electronics**: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
   * Balanduino
 
