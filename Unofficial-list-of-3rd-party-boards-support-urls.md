@@ -113,3 +113,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
  * PJRC Teensy 2.0
  * PJRC Teensy++ 2.0
  * Wicked Device WildFire V3
+
+* **Cytron Cuteduino**: https://raw.githubusercontent.com/CytronTechnologies/Cytron-Arduino-URL/master/package_cytron_index.json
+ * Cuteduino
+ * CT UNO
