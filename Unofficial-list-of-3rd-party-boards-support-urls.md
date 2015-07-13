@@ -1,6 +1,9 @@
 Have you added support for a non Arduino board to the Arduino IDE? Please let everyone know by publishing your package_**YOUR-NAME**_**PACKAGE-NAME**_index.json url.
 
 ### List of 3rd party boards support urls
+* **Quirkbot**: https://raw.githubusercontent.com/Quirkbot/QuirkbotArduinoHardware/master/package_quirkbot.com_index.json
+  * [Quirkbot](http://quirkbot.com) support
+
 * **RedBearLab**: https://redbearlab.github.io/arduino/package_redbearlab_index.json
   * RedBearLab AVR+BLE ([ATmega32U4](http://www.atmel.com/devices/atmega32u4.aspx) + [nRF8001](https://www.nordicsemi.com/eng/Products/Bluetooth-Smart-Bluetooth-low-energy/nRF8001)) Boards ([Blend](http://redbearlab.com/blend) and [Blend Micro](http://redbearlab.com/blendmicro)).
 
