@@ -158,7 +158,7 @@ static const u8 _hidReportDescriptor[] PROGMEM = {
 
   }
 ```
-In the constructor call the following snippet
+In the constructor call add the following snippet
 
 ```C++
 Mouse_::Mouse_(void) 
