@@ -1,5 +1,10 @@
 Have you added support for a non Arduino board to the Arduino IDE? Please let everyone know by publishing your package_**YOUR-NAME**_**PACKAGE-NAME**_index.json url.
 
+**Note for core maintainers:**
+In IDE 1.6.6 or greater the folder structure is different so maintainers should update their platform.txt according to this fix made by **NicoHood**
+
+https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
+ 
 ### List of 3rd party boards support urls
 * **Quirkbot**: https://raw.githubusercontent.com/Quirkbot/QuirkbotArduinoHardware/master/package_quirkbot.com_index.json
   * [Quirkbot](http://quirkbot.com) support
