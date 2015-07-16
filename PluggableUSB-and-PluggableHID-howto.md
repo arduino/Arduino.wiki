@@ -1,3 +1,8 @@
+##An example is worth a thousand words
+
+[MIDIUSB] (https://github.com/arduino-libraries/MIDIUSB) or `HID` (bundled with AVR core) libraries are based on PluggableUSB.
+`Keyboard` and `Mouse` libraries are based on PluggableHID and are bundled with the IDE
+
 ##Writing a library as a PluggableUSB Module
 ####(AVR only at the moment)
 
