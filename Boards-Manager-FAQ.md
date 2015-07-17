@@ -4,7 +4,7 @@ Arduino maintains the [list](http://downloads.arduino.cc/packages/package_index.
 
 ### Can I add my own URL with my own boards list?
 
-As of Arduino IDE version 1.6.4 you can add them at File > Preferences > Additional Boards Manager URLs. You can see examples of how this is done, find other 3rd party boards, and add yours to the list here: https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-support-urls
+As of Arduino IDE version 1.6.4 you can add them at File > Preferences > Additional Boards Manager URLs. A list of 3rd party boards URLs is here: https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-support-urls.
 
 ### I can't delete one of the cores!
 
