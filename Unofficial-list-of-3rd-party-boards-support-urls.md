@@ -125,3 +125,6 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
 * **Cytron Technologies**: https://raw.githubusercontent.com/CytronTechnologies/Cytron-Arduino-URL/master/package_cytron_index.json
  * Cuteduino
  * CT UNO
+
+* **MattairTech LLC**: https://www.mattairtech.com/software/arduino/package_MattairTech_index.json
+ * MT-D21E
