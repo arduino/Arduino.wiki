@@ -111,7 +111,7 @@ Everything is configured, so calling `PUSB_AddFunction` will do all the magic.
 
 Your library will be plugged when the constructor is called, so you need to pre-instantiate a singleton for your class to make sure to be already plugged when `main()` is executed.
 
-Then you can then perform USB writes calling, for example, 
+Then you can perform USB writes calling, for example, 
 
 ``` C++
 USB_Send(HID_ENDPOINT_INT,data,len);
