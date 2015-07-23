@@ -44,7 +44,7 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
 * **Riddle&Code Ltd.**: https://raw.githubusercontent.com/RiddleAndCode/RnCAtmega256RFR2/master/Board_Manager/package_rnc_index.json
   * ATmega256RFR2 Xplained Pro Evaluation Kit (Complete package including bootloader)
 
-* **ESP8266 Community**: http://arduino.esp8266.com/package_esp8266com_index.json
+* **ESP8266 Community**: http://arduino.esp8266.com/stable/package_esp8266com_index.json
   * Generic esp8266 modules
   * NodeMCU
   * Olimex MOD-WIFI-ESP8266
