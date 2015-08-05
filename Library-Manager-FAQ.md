@@ -1,10 +1,11 @@
 ### How is the library list generated?
 
 From a list of public git repos, a job (a small program that runs regularly) fetches every tag, verifies library files and push the updated [list](http://downloads.arduino.cc/libraries/library_index.json) onto the Arduino download server.
-Only valid libraries and their tags are published. A library is not valid when:
+Only valid libraries and their tags are published. A library is **not valid** when:
 * it's not in [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) and in particular it misses a [library.properties](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#library-metadata) file
 * its version number is not [semver compliant](http://semver.org/)
-* it contains .exe files
+* it contains `.exe` files
+* it contains a `.development` file
 * our antivirus finds infected files
 
 The job runs every hour. If a new library has been released, you can expect it to be listed within the hour.
