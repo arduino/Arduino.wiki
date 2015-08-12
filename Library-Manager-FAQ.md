@@ -39,7 +39,7 @@ No, we don't have a delete button. Libraries managed by the Library Manager are 
 
 ### Is my git repo ok?
 
-Your repo is ok if its root folder contains file `libraries.properties` and the rest of the library source code. If your library is stored into a subfolder, your repo it's not ok and we can't include your library in the list.
+Your repo is ok if its root folder contains file `library.properties` and the rest of the library source code. If your library is stored into a subfolder, your repo it's not ok and we can't include your library in the list.
 
 ### Can I add my own url with my own library list?
 
