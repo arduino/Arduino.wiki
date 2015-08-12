@@ -3,7 +3,7 @@ This is the specification for 3rd party library format to be used in the Arduino
 * rev.1 has been implemented starting with version 1.5.3 (now suprseded by rev.2)
 * rev.2 will be implemented starting from version 1.5.6.
 
-This new library format is intended to be used in tandem with an automatic **Library Manager**, available since IDE 1.6.2. The Library Manager allows users to automatically download and install libraries needed in their projects, with an easy to use graphic interface. It doesn't yet take care of dependencies between libraries.
+This new library format is intended to be used in tandem with an automatic **Library Manager**, available since version 1.6.2. The Library Manager allows users to automatically download and install libraries needed in their projects, with an easy to use graphic interface. It doesn't yet take care of dependencies between libraries.
 More information about how Library Manager works are available [here](https://github.com/arduino/Arduino/wiki/Library-Manager-FAQ).
 
 Arduino 1.5.x supports multiple microcontroller architectures (e.g. AVR, SAM, etc), meaning that libraries may need to work on multiple architectures. The new 1.5.x library format doesn’t contain special support for cross-architecture libraries, but it does provide a pre-processor based mechanism for libraries to target sections of code to specific architectures.
