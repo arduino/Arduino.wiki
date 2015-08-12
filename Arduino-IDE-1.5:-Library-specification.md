@@ -1,13 +1,10 @@
-### The updated (rev. 2) 1.5.x library format is implemented from IDE 1.5.6. We don't expect to make any major changes but it may be tweaked while the 1.5.x releases remain in beta.
-### If you want to join the conversation subscribe to the Arduino developers list: https://groups.google.com/a/arduino.cc/forum/#!forum/developers
-
-This specification is a proposal for a new 3rd party library format to be used in the Arduino IDE 1.5.x series.
+This is the specification for 3rd party library format to be used in the Arduino IDE 1.5.x+ series.
 
 * rev.1 has been implemented starting with version 1.5.3 (now suprseded by rev.2)
 * rev.2 will be implemented starting from version 1.5.6.
 
-This new library format is intended to be used in tandem with an automatic **Library Manager**, that will be implemented in future versions of the Arduino IDE. The Library Manager will allow users to automatically download and install the libraries needed in their projects, taking care of dependencies between libraries, with an easy to use graphic interface.
-Eventually, there will be an online centralized repository, provided by Arduino, where contributed libraries will reside.
+This new library format is intended to be used in tandem with an automatic **Library Manager**, available since IDE 1.6.2. The Library Manager allows users to automatically download and install libraries needed in their projects, with an easy to use graphic interface. It doesn't yet take care of dependencies between libraries.
+More information about how Library Manager works are available [here](https://github.com/arduino/Arduino/wiki/Library-Manager-FAQ).
 
 Arduino 1.5.x supports multiple microcontroller architectures (e.g. AVR, SAM, etc), meaning that libraries may need to work on multiple architectures. The new 1.5.x library format doesn’t contain special support for cross-architecture libraries, but it does provide a pre-processor based mechanism for libraries to target sections of code to specific architectures.
 
