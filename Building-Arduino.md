@@ -43,6 +43,19 @@ On Linux, you need the Sun Java SDK, avr-gcc, avr-g++, avr-libc, make, ant, and 
 ***
 this grabs the code from GitHub as an anonymous user.  
 
+Make sure your git line ending setting `autocrlf` is set to `input` or `false`. With `true` building will fail.
+You can see/change this setting with:
+```
+git config --global --edit
+[user]
+        name = xxx
+        email = xxx@users.noreply.github.com
+[core]
+        autocrlf = input
+[push]
+        default = current
+```
+
 \# grab the code, it'll take a while  (maybe even a long while for you dialup and international folks)  
 **git clone git://github.com/arduino/Arduino.git**  
 
