@@ -129,3 +129,6 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
 * **MattairTech LLC**: https://www.mattairtech.com/software/arduino/package_MattairTech_index.json
  * MT-D21E (ATSAMD21ExxA)
  * MT-D11 (ATSAMD11D14AM)
+
+* **wemos.cc**: http://www.wemos.cc/tools/wemos_boards/package_wemos.cc_index.json
+ * D1 WiFi(ESP8266)
