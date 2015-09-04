@@ -130,5 +130,6 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
  * MT-D21E (ATSAMD21ExxA)
  * MT-D11 (ATSAMD11D14AM)
 
-* **wemos.cc**: http://www.wemos.cc/tools/wemos_boards/package_wemos.cc_index.json
+* **wemos.cc**: https://github.com/wemos/WeMos_Boards/raw/master/package_wemos.cc_index.json
  * [D1](http://wemos.cc/d1/) (ESP8266) -- a wifi board based on the ESP8266EX.
+ * [nodemcu(V3)]
