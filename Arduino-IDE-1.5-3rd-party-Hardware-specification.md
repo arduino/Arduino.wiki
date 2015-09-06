@@ -491,7 +491,7 @@ Inside the boards.txt we can define a board that use a core provided by another 
 
     [....]
     myboard.name=My Wonderful Arduino Compatible board
-    myboard.core=arduino:arduino
+    myboard.build.core=arduino:arduino
     [....]
 
 note that we don't need to specify any architeture since the same architecture of "myboard" is used, so we just say "arduino:arduino" instead of "arduino:avr:arduino".      
@@ -501,7 +501,7 @@ The platform.txt settings are inherited from the referenced platform, thus there
 In the same way we can use variants and tools defined on another platform:
 
     [....]
-    myboard.variant=arduino:standard
+    myboard.build.variant=arduino:standard
     myboard.upload.tool=arduino:avrdude
     myboard.bootloader.tool=arduino:avrdude
     [....]
