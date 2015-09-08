@@ -5,9 +5,9 @@ It is also possible to add new 3rd party boards by providing just one configurat
 # Hardware Folders structure
 
 The new hardware folders have a hierarchical structure organized in two levels:
-  - the first level is the vendor/mantainer
+  - the first level is the vendor/maintainer
   - the second level is the supported architecture
-A vendor/mantainer can have multiple supported architecures.
+A vendor/maintainer can have multiple supported architectures.
 
 For example, below we have three hardware vendors called "arduino", "yyyyy" and "xxxxx":
 
@@ -16,7 +16,7 @@ For example, below we have three hardware vendors called "arduino", "yyyyy" and 
     hardware/yyyyy/avr/...       - Yyy - AVR
     hardware/xxxxx/avr/...       - Xxx - AVR
 
-the vendor "arduino" has two supported architecures (AVR and SAM), while "xxxxx" and "yyyyy" have only AVR.
+the vendor "arduino" has two supported architectures (AVR and SAM), while "xxxxx" and "yyyyy" have only AVR.
 
 # Architecture configurations
 
@@ -28,7 +28,7 @@ Each architecture must be configured through a set of configuration files:
 
 ## Configuration files format
 
-A configuration file is a list of "key=value" properties. The **value** of a property can be expressed using the value of another property by putting his name inside brackets "{" "}". For example:
+A configuration file is a list of "key=value" properties. The **value** of a property can be expressed using the value of another property by putting its name inside brackets "{" "}". For example:
 
     compiler.path=/tools/g++_arm_none_eabi/bin/
     compiler.c.cmd=arm-none-eabi-gcc
@@ -67,7 +67,7 @@ The Arduino IDE sets the following properties that can be used globally in all c
 
 # platform.txt
 
-The platform.txt file contains information about platform's specific aspects (compilers
+The platform.txt file contains information about a platform's specific aspects (compilers
 command line flags, paths, system libraries, etc.).     
 
 The following meta-data must be defined:
@@ -76,7 +76,7 @@ The following meta-data must be defined:
     version=1.5.3
 
 The **name** will be shown in the Boards menu of the Arduino IDE.      
-The **version** is currently unused, it is reserved for future use (probably together with the libraries manager to handle dependences on cores).
+The **version** is currently unused, it is reserved for future use (probably together with the libraries manager to handle dependencies on cores).
 
 ## Build process
 
@@ -122,7 +122,7 @@ For example the following is used for AVR:
     ## Compile c files
     recipe.c.o.pattern="{compiler.path}{compiler.c.cmd}" {compiler.c.flags} -mmcu={build.mcu} -DF_CPU={build.f_cpu} -DARDUINO={runtime.ide.version} -DARDUINO_{build.board} -DARDUINO_ARCH_{build.arch} {build.extra_flags} {includes} "{source_file}" -o "{object_file}"
 
-Note that some properties, like **{build.mcu}** for example, are taken from the **boards.txt** file, we will look how later.
+Note that some properties, like **{build.mcu}** for example, are taken from the **boards.txt** file which is documented later in this specification.
 
 ### Recipes to build the core.a archive file
 
@@ -164,7 +164,7 @@ For example the following is used for AVR:
     ## Combine gc-sections, archives, and objects
     recipe.c.combine.pattern="{compiler.path}{compiler.c.elf.cmd}" {compiler.c.elf.flags} -mmcu={build.mcu} -o "{build.path}/{build.project_name}.elf" {object_files} "{build.path}/{archive_file}" "-L{build.path}" -lm
 
-### Recipers for extraction of executable files and other binary data
+### Recipes for extraction of executable files and other binary data
 
 An arbitrary number of extra steps can be performed by the IDE at the end of objects linking.
 These steps can be used to extract binary data used for upload and they are defined by a set of recipes with the following format:
@@ -278,7 +278,7 @@ Cores are placed inside the **cores** subfolder. Many different cores can be pro
 
     hardware/arduino/avr/cores/         - Cores folder for "avr" architecture, package "arduino"
     hardware/arduino/avr/cores/arduino  - the Arduino Core
-    hardware/arduino/avr/cores/rtos     - an hypotetical RTOS Core
+    hardware/arduino/avr/cores/rtos     - an hypothetical RTOS Core
 
 The board's property **build.core** is used by the Arduino IDE to find the core that must be compiled and linked when the board is selected. For example if a board needs the Arduino core the **build.core** variable should be set to:
 
@@ -379,7 +379,7 @@ if the user didn't enable verbose mode, the **{upload.params.quiet}** is used in
 
 The Upload action is triggered when the user clicks on the "upload" button on the IDE toolbar.
 The Arduino IDE selects the tool to be used for upload by looking at the **upload.tool** property.
-A specific **upload.tool** property should be defined for every board in boards.txt file:
+A specific **upload.tool** property should be defined for every board in boards.txt:
 
     [......]
     uno.upload.tool=avrdude
@@ -423,10 +423,10 @@ The Arduino IDE auto-detects all available serial ports on the running system an
 
 # Custom board menus
 
-The Arduino IDE allows adding extra menus items under the Tools menu. With these sub-menus the user can select different configurations for a specific board (for example a board could be provided in two or more variants with different CPUs, or may have different crystal speed based on the board model, and so on...).
+The Arduino IDE allows adding extra menu items under the Tools menu. With these sub-menus the user can select different configurations for a specific board (for example a board could be provided in two or more variants with different CPUs, or may have different crystal speed based on the board model, and so on...).
 
 Let's see an example of how a custom menu is implemented.    
-The board used in the example is the Arduino Duemilanove: this board was produced in two models one with an Atmega168 CPU and another with an Atmega328.    
+The board used in the example is the Arduino Duemilanove: this board was produced in two models one with an ATmega168 CPU and another with an ATmega328.    
 We are going then to define a custom menu "Processor" that allows the user to choose between the two
 different microcontrollers.
 
@@ -475,7 +475,7 @@ Finally, the specific configuration for every option:
     duemilanove.menu.cpu.atmega168.build.mcu=atmega168
     [.....]
 
-Note that when the user selects and option, all the "sub properties" of that option are copied in the global configuration. For example when the user selects "ATmega168" from the "Processor" menu the Arduino IDE makes the configuration under atmega168 available globally:
+Note that when the user selects an option, all the "sub properties" of that option are copied in the global configuration. For example when the user selects "ATmega168" from the "Processor" menu the Arduino IDE makes the configuration under atmega168 available globally:
 
     duemilanove.menu.cpu.atmega168.upload.maximum_size     =>   upload.maximum_size
     duemilanove.menu.cpu.atmega168.upload.speed            =>   upload.speed
@@ -494,9 +494,9 @@ Inside the boards.txt we can define a board that use a core provided by another 
     myboard.build.core=arduino:arduino
     [....]
 
-note that we don't need to specify any architeture since the same architecture of "myboard" is used, so we just say "arduino:arduino" instead of "arduino:avr:arduino".      
+note that we don't need to specify any architecture since the same architecture of "myboard" is used, so we just say "arduino:arduino" instead of "arduino:avr:arduino".      
 
-The platform.txt settings are inherited from the referenced platform, thus there is no need to provide a platform.txt unless there are some specific properties that needs to be overridden.
+The platform.txt settings are inherited from the referenced platform, thus there is no need to provide a platform.txt unless there are some specific properties that need to be overridden.
 
 In the same way we can use variants and tools defined on another platform:
 
