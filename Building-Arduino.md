@@ -63,7 +63,9 @@ git config --global --edit
 Use the command line.  
 
 **cd /path/to/arduino/build**  
-**ant**  
+**ant dist**  
+
+This will prompt you to enter a version number (the JDK version to use). Enter 1.6.6 to start the build.
 
 \# if everything went well, you'll have no errors. (feel free to make  
 \# suggestions for things to include here for common problems)  
