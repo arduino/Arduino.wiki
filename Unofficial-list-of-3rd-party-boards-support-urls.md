@@ -134,3 +134,7 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
  * [D1](http://wemos.cc/d1/) -- a wifi board based on the ESP8266EX.
  * nodemcu(V3)
  * LGT mini
+
+* **EMF camp TiLDA MKe (unofficial)**: http://www.dan-nixon.com/ArduinoTiLDAHardware/package_tilda_index.json
+ * TiLDA MKe v0.2
+ * TiLDA MKe v0.333 (the version actually given out at the event)
