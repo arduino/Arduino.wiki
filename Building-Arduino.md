@@ -32,7 +32,16 @@ When building on a 64 bit version of Windows, you must still use the 32 bit JDK.
 
 
 ### Mac OS X
-On Mac OS X, install Apple's Developer Tools and git.
+On Mac OS X (using [Homebrew](http://brew.sh/), first `brew update`), install:
+* Apple's Developer Tools
+* git (`brew install git`)
+* JDK 8 
+```
+brew tap caskroom/cask
+brew install brew-cask
+brew cask install java
+```
+* ant (`brew install ant`)
 
 ### Linux
 On Linux, you need the Sun Java SDK, avr-gcc, avr-g++, avr-libc, make, ant, and git.
@@ -93,4 +102,3 @@ You can do the build for other platforms using:
 **ant clean dist -Dplatform=macosx**
 
 **ant clean dist -Dplatform=macosx-java-latest**
-
