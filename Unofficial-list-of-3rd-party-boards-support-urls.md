@@ -35,6 +35,10 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
 * **ATtiny**: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
   * ATtiny45 / ATtiny85 and ATtiny44 / ATtiny84 support
 
+* **ATtiny**: http://drazzy.com/package_drazzy.com_index.json
+  * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
+  * ATtiny441/841, 1634, 828 (optiboot support on 841/1634/828)
+
 * **Barebones ATmega Chips (no bootloader)**: https://raw.githubusercontent.com/carlosefr/atmega/master/package_carlosefr_atmega_index.json
   * ATmega168 / ATmega328p support
 
