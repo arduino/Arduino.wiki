@@ -78,8 +78,8 @@ This will prompt you to enter a version number (the JDK version to use). Enter 1
 
 \# if everything went well, you'll have no errors. (feel free to make  
 \# suggestions for things to include here for common problems)  
-\# then to run it   
-**ant run**  
+\# then to run it. (ant run will call `build` and `start`)
+**ant run**
 
 \# each time you make a change, use ant to build the thing  
 \# and run to get it up and running.  
@@ -92,6 +92,13 @@ Each time you want to update to latest version from git:
 
 If new folders have been added, or you're getting odd errors, use:  
 **ant clean** 
+
+The best way to use it is to just make a clean build every time:
+
+**ant clean build start** 
+
+If you want to debug the avr core you can put a symlink from your sketchbook to your git folder. This way you can directly commit the changes without copying back and forth.
+`ln -s ~/Documents/Arduino/Arduino/hardware/arduino/avr/ ~/Documents/Arduino/sketchbook/hardware/arduino/avr`
 
 ### Build for other platforms
 
