@@ -99,6 +99,11 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
  * Digispark Pro (16 MHz) (32 byte buffer)
  * Digispark Pro (16 MHz) (64 byte buffer)
 
+* **OLIMEX**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/package_olimex_index.json
+  * OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32u4, OLIMEXINO-NANO, etc)
+  * OLIMEX AVR Digispark-like boards (OLIMEXINO-85, OLIMEXINO-85S, OLIMEXINO-85BC, FOSDEM-85, etc)
+  * Includes libraries for various OLIMEX shields (MOD-LCD1x9, SHIELD-LCD16x2, MOD-IO2, etc)
+
 * **Cosa**: https://raw.githubusercontent.com/mikaelpatel/Cosa/master/package_cosa_index.json
  * AdaFruit ATmega32U4
  * Anarduino MiniWireless
