@@ -151,3 +151,6 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
 * **EMF camp TiLDA MKe (unofficial)**: http://www.dan-nixon.com/ArduinoTiLDAHardware/package_tilda_index.json
  * TiLDA MKe v0.2
  * TiLDA MKe v0.333 (the version actually given out at the event)
+
+* **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
+ * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
