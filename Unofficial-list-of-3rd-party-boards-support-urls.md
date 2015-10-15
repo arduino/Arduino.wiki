@@ -73,6 +73,9 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
   * Seeeduino Lotus
   * Seeeduino Lite
 
+* **LinkIt ONE (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_index.json
+  * MediaTek v1.0 
+
 * **NicoHood HID Project**: https://raw.githubusercontent.com/NicoHood/HID/master/package_NicoHood_HID_index.json
  * Arduino Leonardo
  * Arduino Micro
