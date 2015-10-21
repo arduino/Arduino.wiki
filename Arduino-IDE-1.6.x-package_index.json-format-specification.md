@@ -188,12 +188,18 @@ Finally, let's see how `PLATFORMS` are made.
 Each PLATFORM describes a core for a specific architecture. The fields needed are:
 * `name`: the extended name of the platform that is displayed on the GUI
 * `architecture`: is the architecture of the plaftorm (avr, sam, etc...). It must match the architecture of the core as explained in the [3rd party cores specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification#hardware-folders-structure)
-* `version`: the version of the platform
+* `version`: the version of the platform.
 * `category`: this field is reserved, a 3rd party core must set it to `Contributed`
 * `help`/`online`: is a URL that is displayed on the Boards Manager as an "Online Help" link
 * `url`, `archiveName`, `size` and `checksum`: metadata of the core archive file. The meaning is the same as for the TOOLS
 * `boards`: the list of boards supported (note: just the names to display on the GUI! the real boards definitions are inside `boards.txt` inside the core archive file)
 * `toolsDependencies`: the tools needed by this core. Each tool is referenced by the triple (`package`, `name`, `version`) as previously said. Note that you can reference tools available in other packages as well.
+
+The `version` field is validated by both Arduino IDE and [JSemVer](https://github.com/zafarkhaja/jsemver). Here are the rules Arduino IDE follows for parsing versions ([source](https://github.com/arduino/Arduino/blob/master/arduino-core/src/cc/arduino/contributions/VersionHelper.java)):
+
+* If there are no dots (`.`), parse `version` as an integer and form a Version from that integer using `Version.forIntegers`
+* If there is one dot, split `version` into two, parse each part as an integer, and form a Version from those integers using `Version.forIntegers`
+* Otherwise, simply parse `version` into a Version using `Version.valueOf`
 
 Note: if you miss a bracket in the JSON index, then add the URL to your Preferences, and open Boards Manager it can cause the Arduino IDE to no longer load until you have deleted the file from your arduino15 folder.
 
