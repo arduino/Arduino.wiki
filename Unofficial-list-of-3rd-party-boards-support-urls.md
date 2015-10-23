@@ -162,3 +162,8 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
 
 * **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
  * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
+
+* **SODAQ**: http://downloads.sodaq.net/package_sodaq_index.json
+ * SODAQ Autonomo
+ * SODAQ Mbili
+ * SODAQ Tatu
