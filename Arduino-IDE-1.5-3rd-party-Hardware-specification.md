@@ -209,19 +209,19 @@ You can specify as many pre and post actions around each recipe: these are calle
 * `recipe.hooks.libraries.postbuild.NUMBER.pattern` (called after libraries compilation)
 * `recipe.hooks.core.prebuild.NUMBER.pattern` (called before core compilation)
 * `recipe.hooks.core.postbuild.NUMBER.pattern` (called after core compilation)
-* `recipe.hooks.linking.prebuild.NUMBER.pattern` (called before linking)
-* `recipe.hooks.linking.postbuild.NUMBER.pattern` (called after linking)
-* `recipe.hooks.objcopy.prebuild.NUMBER.pattern` (called before objcopy recipes execution)
-* `recipe.hooks.objcopy.postbuild.NUMBER.pattern` (called after objcopy recipes execution)
-* `recipe.hooks.savehex.prebuild.NUMBER.pattern` (called before savehex recipe execution)
-* `recipe.hooks.savehex.postbuild.NUMBER.pattern` (called after savehex recipe execution)
+* `recipe.hooks.linking.prelink.NUMBER.pattern` (called before linking)
+* `recipe.hooks.linking.postlink.NUMBER.pattern` (called after linking)
+* `recipe.hooks.objcopy.preobjcopy.NUMBER.pattern` (called before objcopy recipes execution)
+* `recipe.hooks.objcopy.postobjcopy.NUMBER.pattern` (called after objcopy recipes execution)
+* `recipe.hooks.savehex.presavehex.NUMBER.pattern` (called before savehex recipe execution)
+* `recipe.hooks.savehex.postsavehex.NUMBER.pattern` (called after savehex recipe execution)
 
 Example: you want to execute 2 commands before sketch compilation and 1 after linking. You'll add to your platform.txt
 ```
 recipe.hooks.sketch.prebuild.1.pattern=echo sketch compilation started at
 recipe.hooks.sketch.prebuild.2.pattern=date
 
-recipe.hooks.linking.postbuild.1.pattern=echo linking is complete
+recipe.hooks.linking.postlink.1.pattern=echo linking is complete
 ```
 
 Warning: hooks recipes are sorted before execution. If you need to write more than 10 recipes for a single hook, pad the number with a zero, for example:
