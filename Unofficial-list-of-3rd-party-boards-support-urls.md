@@ -7,8 +7,9 @@ https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
  
 ### List of 3rd party boards support urls
 
-* **Elektor**, IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
-* **Elektor**, IDE 1.6.5: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.5_index.json
+* **Elektor**: 
+ * IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
+ * IDE 1.6.5: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.5_index.json
  * Elektor.Labs [support](http://www.elektor-labs.com), [main site](http://www.elektor.com)
   * Platino Universal AVR Board (supports 28-pin and 40-pin devices)], [project page](http://www.elektor-labs.com/platino)
   * eRIC Nitro (with on-board LPRS radio module), [project page](http://www.elektor-labs.com/eric-nitro)
