@@ -2,11 +2,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 **If you are using Arduino IDE 1.6.6 then you may need to open Boards Manager twice before the entry for a newly added Boards Manager URL will appear**[(issue #3795)](https://github.com/arduino/Arduino/issues/3795)**.**
 
-**Note for core maintainers:**
-In IDE 1.6.6 or greater the folder structure is different so maintainers should update their platform.txt according to this fix made by **NicoHood**
-
-https://github.com/NicoHood/HID/commit/6c8cb0a08bee0d643c0c90cffb0dfafdb47a4446
- 
 ### List of 3rd party boards support urls
 
 * **Elektor**: 
