@@ -166,3 +166,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
  * SODAQ Autonomo
  * SODAQ Mbili
  * SODAQ Tatu
+
+* **avr_boot**: https://zevero.github.io/avr_boot/package_zevero_avr_boot_index.json
+  * SD card bootloader for ATmega processors:
+    * ATmega328P
+    * ATmega32U4
+    * ATmega1284P
