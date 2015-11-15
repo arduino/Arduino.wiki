@@ -7,16 +7,15 @@ It is also possible to add new 3rd party boards by providing just one configurat
 The new hardware folders have a hierarchical structure organized in two levels:
   - the first level is the vendor/maintainer
   - the second level is the supported architecture
-A vendor/maintainer can have multiple supported architectures.
 
-For example, below we have three hardware vendors called "arduino", "yyyyy" and "xxxxx":
+A vendor/maintainer can have multiple supported architectures. For example, below we have three hardware vendors called "arduino", "yyyyy" and "xxxxx":
 
     hardware/arduino/avr/...     - Arduino - AVR Boards
     hardware/arduino/sam/...     - Arduino - SAM (32bit ARM) Boards
     hardware/yyyyy/avr/...       - Yyy - AVR
     hardware/xxxxx/avr/...       - Xxx - AVR
 
-the vendor "arduino" has two supported architectures (AVR and SAM), while "xxxxx" and "yyyyy" have only AVR.
+The vendor "arduino" has two supported architectures (AVR and SAM), while "xxxxx" and "yyyyy" have only AVR.
 
 # Architecture configurations
 
@@ -35,11 +34,11 @@ A configuration file is a list of "key=value" properties. The **value** of a pro
     [....]
     recipe.c.o.pattern={compiler.path}{compiler.c.cmd}
 
-in this example the property **recipe.c.o.pattern** will be set to **/tools/g++_arm_none_eabi/bin/arm-none-eabi-gcc** that is the composition of the two properties **compiler.path** and **compiler.c.cmd**.
+In this example the property **recipe.c.o.pattern** will be set to **/tools/g++_arm_none_eabi/bin/arm-none-eabi-gcc** that is the composition of the two properties **compiler.path** and **compiler.c.cmd**.
 
 ### Comments
 
-Lines starting with *#* are treated as comments and will be ignored
+Lines starting with **#** are treated as comments and will be ignored.
 
     # Like in this example
     # --------------------
@@ -52,7 +51,7 @@ We can specify an OS-specific value for a property. For example the following fi
     tools.bossac.cmd=bossac
     tools.bossac.cmd.windows=bossac.exe
 
-will set the property **tools.bossac.cmd** to the value **bossac** on linux and macos and **bossac.exe** on windows.
+will set the property **tools.bossac.cmd** to the value **bossac** on Linux and Mac OS and **bossac.exe** on Windows.
 
 ### Global Predefined properties
 
@@ -82,7 +81,7 @@ The **version** is currently unused, it is reserved for future use (probably tog
 
 The platform.txt file is used to configure the build process performed by the Arduino IDE. This is done through a list of **recipes**. Each recipe is a command line expression that explains how to call the compiler (or other tools) for every build step and which parameter should be passed.
 
-The Arduino IDE, before starting the build, determine the list of files to compile. The list is composed by:
+The Arduino IDE, before starting the build, determines the list of files to compile. The list is composed by:
 - the user's Sketch
 - source code in the selected board's Core
 - source code in the Libraries used in the sketch
@@ -97,13 +96,13 @@ There are some other **{build.xxx}** properties available, that are explained in
 
 ### Recipes to compile source code
 
-We said that the Arduino IDE determine a list of files to compile. Each file can be source code written in C (.c files), C++ (.cpp files) or Assembly (.S files). Every language is compiled using its respective **recipe**
+We said that the Arduino IDE determines a list of files to compile. Each file can be source code written in C (.c files), C++ (.cpp files) or Assembly (.S files). Every language is compiled using its respective **recipe**:
 
     recipe.c.o.pattern       - for C files
     recipe.cpp.o.pattern     - for CPP files
     recipe.S.o.pattern       - for Assembly files
 
-the recipes can be built concatenating other properties set by the IDE (for each file compiled):
+The recipes can be built concatenating other properties set by the IDE (for each file compiled):
 
     {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {includes}                 - the list of include paths in the format "-I/include/path -I/another/path...."
@@ -146,7 +145,7 @@ For example, Arduino provides the following for AVR:
 
 ### Recipes for linking
 
-All the artifacts produced by the previous steps (sketch object files, libraries object files and core.a archive) are linked together using the **recipe.c.combine.pattern** 
+All the artifacts produced by the previous steps (sketch object files, libraries object files and core.a archive) are linked together using the **recipe.c.combine.pattern**.
 
 The recipe can be built concatenating the following properties set by the IDE:
 
@@ -202,7 +201,7 @@ For AVR we have:
 
 ### Pre and post build hooks (since IDE 1.6.5)
 
-You can specify as many pre and post actions around each recipe: these are called "hooks". Here is the complete list of available hooks:
+You can specify pre and post actions around each recipe. These are called "hooks". Here is the complete list of available hooks:
 * `recipe.hooks.sketch.prebuild.NUMBER.pattern` (called before sketch compilation)
 * `recipe.hooks.sketch.postbuild.NUMBER.pattern` (called after sketch compilation)
 * `recipe.hooks.libraries.prebuild.NUMBER.pattern` (called before libraries compilation)
@@ -237,7 +236,7 @@ recipe.hooks.sketch.prebuild.11.pattern=echo 11
 This file contains definitions and meta-data for the boards supported. Every board must be referred through its short name, the board ID. The settings for a board are defined through a set of properties
 with keys having the board ID as prefix.
 
-For example the board ID chosen for the Arduino Uno board is "uno". An extract of the Uno board configuration (in boards.txt file) looks like:
+For example the board ID chosen for the Arduino Uno board is "uno". An extract of the Uno board configuration in boards.txt looks like:
 
     [......]
     uno.name=Arduino Uno
@@ -250,9 +249,9 @@ For example the board ID chosen for the Arduino Uno board is "uno". An extract o
 
 Note that all the relevant keys start with the board ID **uno.xxxxx**.       
 
-The **uno.name** property contains the name of the board shown in the Boards menu of the Arduino IDE.
+The **uno.name** property contains the name of the board shown in the Board menu of the Arduino IDE.
 
-The **uno.build.board** property is used to set a compile-time variable **ARDUINO_{build.board}** to allow use of conditional code between #ifdefs. The Arduino IDE automatically generate a **build.board** value if not defined. In this case the variable defined at compile time will be ARDUINO_AVR_UNO.
+The **uno.build.board** property is used to set a compile-time variable **ARDUINO_{build.board}** to allow use of conditional code between #ifdefs. The Arduino IDE automatically generates a **build.board** value if not defined. In this case the variable defined at compile time will be ARDUINO_AVR_UNO.
 
 The other properties will override the corresponding global properties of the IDE when the user selects the board. These properties will be globally available, in other configuration files too, without the board ID prefix:
 
@@ -262,7 +261,7 @@ The other properties will override the corresponding global properties of the ID
     uno.build.core          =>   build.core
     uno.build.variant       =>   build.variant
 
-this explains the presence of **{build.mcu}** or **{build.board}** in the platform.txt recipes: their value is overwritten respectively by **{uno.build.mcu}** and **{uno.build.board}** when the Uno board is selected!
+This explains the presence of **{build.mcu}** or **{build.board}** in the platform.txt recipes: their value is overwritten respectively by **{uno.build.mcu}** and **{uno.build.board}** when the Uno board is selected!
 Moreover the IDE automatically provides the following properties:
 
     {build.core.path}         - The path to the selected board's core folder     
@@ -303,7 +302,7 @@ For example Arduino AVR uses:
     hardware/arduino/avr/variant/standard    - mega328 based variants
     hardware/arduino/avr/variant/leonardo    - mega32u4 based variants
 
-in this example, the Arduino Uno board needs the *standard* variant so the **build.variant** property is set to *standard*:
+In this example, the Arduino Uno board needs the *standard* variant so the **build.variant** property is set to *standard*:
 
     [.....]
     uno.build.core=arduino
@@ -347,7 +346,7 @@ Each action has its own recipe and its configuration is done through a set of pr
     [.....]
 
 A tool may have some actions not defined (it's not mandatory to define all four actions).      
-Let's look how the **upload** action is defined for avrdude:
+Let's look at how the **upload** action is defined for avrdude:
 
     tools.avrdude.cmd.path={runtime.ide.path}/hardware/tools/avr/bin/avrdude
     tools.avrdude.config.path={runtime.ide.path}/hardware/tools/avr/etc/avrdude.conf
@@ -356,22 +355,22 @@ Let's look how the **upload** action is defined for avrdude:
     
     tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
 
-The Arduino IDE makes the tool configuration properties available globally without the prefix, for example, the **tools.avrdude.cmd.path** property can be used as **{cmd.path}** inside the recipe, and the same happens for all the other avrdude configuration variables.
+The Arduino IDE makes the tool configuration properties available globally without the prefix. For example, the **tools.avrdude.cmd.path** property can be used as **{cmd.path}** inside the recipe, and the same happens for all the other avrdude configuration variables.
 
 ### Verbose parameter
 
-It is possible for the user to enable verbosity from Arduino IDE preferences panel. This preference is transferred into to the command line by the IDE using the **ACTION.verbose** property (where ACTION is the action we are considering).     
-When the verbose mode is enabled the **tools.TOOL_ID.ACTION.params.verbose** property is copied into **ACTION.verbose**. When the verbose is disabled, the **tools.TOOL_ID.ACTION.params.quiet** property is copied into **ACTION.verbose**. Confused? Maybe an example will clear things:
+It is possible for the user to enable verbosity from Arduino IDE preferences panel. This preference is transferred to the command line by the IDE using the **ACTION.verbose** property (where ACTION is the action we are considering).     
+When the verbose mode is enabled the **tools.TOOL_ID.ACTION.params.verbose** property is copied into **ACTION.verbose**. When the verbose mode is disabled, the **tools.TOOL_ID.ACTION.params.quiet** property is copied into **ACTION.verbose**. Confused? Maybe an example will clear things:
 
     tools.avrdude.upload.params.verbose=-v -v -v -v
     tools.avrdude.upload.params.quiet=-q -q
     tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" {upload.verbose} -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
 
-in this example if the user enables verbose mode, then **{upload.params.verbose}** is used in **{upload.verbose}**:
+In this example if the user enables verbose mode, then **{upload.params.verbose}** is used in **{upload.verbose}**:
 
     tools.avrdude.upload.params.verbose    =>    upload.verbose
 
-if the user didn't enable verbose mode, the **{upload.params.quiet}** is used in **{upload.verbose}**:
+If the user didn't enable verbose mode, the **{upload.params.quiet}** is used in **{upload.verbose}**:
 
     tools.avrdude.upload.params.quiet      =>    upload.verbose
 
@@ -411,16 +410,16 @@ The **{upload.XXXX}** variables are used later in the avrdude upload recipe in p
 
 ## Serial port
 
-The Arduino IDE auto-detects all available serial ports on the running system and lets the user choose one from the GUI. The selected port is available as a configuration property **{serial.port}**
+The Arduino IDE auto-detects all available serial ports on the running system and lets the user choose one from the GUI. The selected port is available as a configuration property **{serial.port}**.
 
 ## Upload using an external programmer
 
-**TODO...**
+**TODO...**  
 The platform.txt associated with the selected programmer will be used.
 
 ## Burn Bootloader
 
-**TODO...**
+**TODO...**  
 The platform.txt associated with the selected board will be used.
 
 # Custom board menus
@@ -428,7 +427,7 @@ The platform.txt associated with the selected board will be used.
 The Arduino IDE allows adding extra menu items under the Tools menu. With these sub-menus the user can select different configurations for a specific board (for example a board could be provided in two or more variants with different CPUs, or may have different crystal speed based on the board model, and so on...).
 
 Let's see an example of how a custom menu is implemented.    
-The board used in the example is the Arduino Duemilanove: this board was produced in two models one with an ATmega168 CPU and another with an ATmega328.    
+The board used in the example is the Arduino Duemilanove. This board was produced in two models, one with an ATmega168 CPU and another with an ATmega328.    
 We are going then to define a custom menu "Processor" that allows the user to choose between the two
 different microcontrollers.
 
@@ -489,14 +488,14 @@ There is no limit to the number of custom menus that can be defined.
 
 # Referencing another core, variant or tool
 
-Inside the boards.txt we can define a board that use a core provided by another vendor/mantainer using the syntax **VENDOR_ID:CORE_ID**. For example, if we want to define a board that uses the "arduino" core from the "arduino" vendor we should write:
+Inside the boards.txt we can define a board that uses a core provided by another vendor/mantainer using the syntax **VENDOR_ID:CORE_ID**. For example, if we want to define a board that uses the "arduino" core from the "arduino" vendor we should write:
 
     [....]
     myboard.name=My Wonderful Arduino Compatible board
     myboard.build.core=arduino:arduino
     [....]
 
-note that we don't need to specify any architecture since the same architecture of "myboard" is used, so we just say "arduino:arduino" instead of "arduino:avr:arduino".      
+Note that we don't need to specify any architecture since the same architecture of "myboard" is used, so we just say "arduino:arduino" instead of "arduino:avr:arduino".      
 
 The platform.txt settings are inherited from the referenced platform, thus there is no need to provide a platform.txt unless there are some specific properties that need to be overridden.
 
@@ -508,4 +507,4 @@ In the same way we can use variants and tools defined on another platform:
     myboard.bootloader.tool=arduino:avrdude
     [....]
 
-Using this syntax allow us to reduce the minimum set of files needed to define a new "hardware" to just the boards.txt file.
+Using this syntax allows us to reduce the minimum set of files needed to define a new "hardware" to just the boards.txt file.
