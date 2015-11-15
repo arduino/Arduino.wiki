@@ -411,15 +411,17 @@ The **{upload.XXXX}** variables are used later in the avrdude upload recipe in p
 
 ## Serial port
 
-The Arduino IDE auto-detects all available serial ports on the running system and lets the user choose one from the GUI. The selected port is available as a configuration property **{serial.port}***
+The Arduino IDE auto-detects all available serial ports on the running system and lets the user choose one from the GUI. The selected port is available as a configuration property **{serial.port}**
 
 ## Upload using an external programmer
 
 **TODO...**
+The platform.txt associated with the selected programmer will be used.
 
 ## Burn Bootloader
 
 **TODO...**
+The platform.txt associated with the selected board will be used.
 
 # Custom board menus
 
