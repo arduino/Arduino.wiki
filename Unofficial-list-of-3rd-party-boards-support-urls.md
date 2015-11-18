@@ -4,6 +4,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 ### List of 3rd party boards support urls
 
+* **OpenTracker**: https://cdn.rawgit.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
+ * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
+
 * **Elektor**: 
  * IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
  * IDE 1.6.5: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.5_index.json
