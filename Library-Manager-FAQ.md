@@ -2,7 +2,7 @@
 
 From a list of public git repos, a job (a small program that runs regularly) fetches every tag, verifies library files and push the updated [list](http://downloads.arduino.cc/libraries/library_index.json) onto the Arduino download server.
 Only valid libraries and their tags are published. A library is **not valid** when:
-* it's not in [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) and in particular it misses a [library.properties](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#library-metadata) file
+* it's not in [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) and in particular it misses a [library.properties](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#library-metadata) file(1.5 format folder layout is not required)
 * its version number is not [semver compliant](http://semver.org/)
 * it contains `.exe` files
 * it contains a `.development` file
@@ -12,7 +12,7 @@ The job runs every hour. If a new library has been released, you can expect it t
 
 ### How can I add my library to Library Manager?
 
-* Ensure your library is complaint with [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification)
+* Ensure your library is complaint with [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification)(1.5 format folder layout is not required)
 * Tag it and push the tag, or create a release with github "releases"
 * Open an issue on [Arduino's github](https://github.com/arduino/Arduino/issues), specifying the git repo (or github url) from where to download your library
 
