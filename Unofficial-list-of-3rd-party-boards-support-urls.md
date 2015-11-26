@@ -118,6 +118,11 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
  * Examples for OLIMEX AVR Digispark-like boards (OLIMEXINO-85, OLIMEXINO-85S, OLIMEXINO-85BC, FOSDEM-85, etc)
  * Libraries and examples for various OLIMEX shields and UEXT extension boards (MOD-LCD1x9, SHIELD-LCD16x2, MOD-IO2, etc)
 
+* **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
+  * Navspark-GL - Arduino Compatible Development Board with GPS/GLONASS
+  * NavSpark : Arduino Compatible Development Board with GPS
+
+
 * **Cosa**: https://raw.githubusercontent.com/mikaelpatel/Cosa/master/package_cosa_index.json
  * AdaFruit ATmega32U4
  * Anarduino MiniWireless
