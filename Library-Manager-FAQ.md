@@ -12,6 +12,7 @@ The job runs every hour. If a new library has been released, you can expect it t
 
 ### How can I add my library to Library Manager?
 
+* Your library repository must be hosted on GitHub
 * Ensure your library is complaint with [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification)(1.5 format folder layout is not required)
 * Tag it and push the tag, or create a release with github "releases"
 * Open an issue on [Arduino's github](https://github.com/arduino/Arduino/issues), specifying the git repo (or github url) from where to download your library
