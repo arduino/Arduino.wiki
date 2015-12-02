@@ -83,10 +83,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **LinkIt ONE (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_index.json
   * MediaTek v1.0 
 
-* **NicoHood HID Project**: https://raw.githubusercontent.com/NicoHood/HID/master/package_NicoHood_HID_index.json
- * Arduino Leonardo
- * Arduino Micro
-
 * **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
  * 16u2
  * 32u2
