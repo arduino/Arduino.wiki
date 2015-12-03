@@ -176,3 +176,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * ATmega328P
     * ATmega32U4
     * ATmega1284P
+
+* **Laika**: https://raw.githubusercontent.com/eightdog/laika_arduino/master/IDE_Board_Manager/package_project_laika.com_index.json
+  * Laika Explorer:
+    * ATmega88PA
