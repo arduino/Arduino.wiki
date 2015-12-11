@@ -60,9 +60,15 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega256RFR2 Xplained Pro Evaluation Kit (Complete package including bootloader)
 
 * **ESP8266 Community**: http://arduino.esp8266.com/stable/package_esp8266com_index.json
-  * Generic esp8266 modules
-  * NodeMCU
+  * Generic ESP8266 modules
   * Olimex MOD-WIFI-ESP8266
+  * NodeMCU 0.9 (ESP-12)
+  * NodeMCU 1.0 (ESP-12E)
+  * Adafruit HUZZAH ESP8266 (ESP-12)
+  * SparkFun Thing
+  * SweetPea ESP-210
+  * WeMos D1
+  * WeMos D1 mini
 
 * **RFduino**: http://rfduino.com/package_rfduino_index.json
   * RFduino
