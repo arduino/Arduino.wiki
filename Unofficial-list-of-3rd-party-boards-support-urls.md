@@ -25,7 +25,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
-  * Leonardo & Micro USB MIDI support (arcore)
+  * Adafruit SAMD Boards (Feather M0)
+  * [TeeOnArdu](https://github.com/adafruit/TeeOnArdu/tree/1.6.x) USB MIDI support for Leonardo & Micro
+  * arcore USB MIDI support for Leonardo & Micro
 
 * **Ariadne Bootloader**: https://per1234.github.io/Ariadne-Bootloader/package_codebendercc_ariadne-bootloader_index.json
   * Arduino Ethernet/Ethernet Shield/W5100 bootloader
