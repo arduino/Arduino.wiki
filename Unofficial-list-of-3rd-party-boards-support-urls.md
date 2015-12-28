@@ -188,3 +188,12 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Laika**: https://raw.githubusercontent.com/eightdog/laika_arduino/master/IDE_Board_Manager/package_project_laika.com_index.json
   * Laika Explorer:
     * ATmega88PA
+
+* **MightyCore**: https://mcudude.github.io/MightyCore/package_MCUdude_MightyCore_index.json
+  * ATmega1284P
+  * ATmega644P
+  * ATmega324P
+  * ATmega164P
+  * ATmega32
+  * ATmega16
+  * ATmega8535
