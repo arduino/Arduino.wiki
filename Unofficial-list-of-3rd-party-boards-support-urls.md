@@ -197,3 +197,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega32
   * ATmega16
   * ATmega8535
+
+* **LowPowerLab (Official)**: https://lowpowerlab.github.io/MoteinoCore/package_LowPowerLab_index.json
+ * Moteino (16MHz)
+ * MoteinoMEGA (16 MHz)
+ * [All about Moteino](http://lowpowerlab.com/moteino)
