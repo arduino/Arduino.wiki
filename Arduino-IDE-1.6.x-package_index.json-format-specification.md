@@ -191,7 +191,7 @@ Each PLATFORM describes a core for a specific architecture. The fields needed ar
 * `version`: the version of the platform.
 * `category`: this field is reserved, a 3rd party core must set it to `Contributed`
 * `help`/`online`: is a URL that is displayed on the Boards Manager as an "Online Help" link
-* `url`, `archiveName`, `size` and `checksum`: metadata of the core archive file. The meaning is the same as for the TOOLS
+* `url`, `archiveFileName`, `size` and `checksum`: metadata of the core archive file. The meaning is the same as for the TOOLS
 * `boards`: the list of boards supported (note: just the names to display on the GUI! the real boards definitions are inside `boards.txt` inside the core archive file)
 * `toolsDependencies`: the tools needed by this core. Each tool is referenced by the triple (`package`, `name`, `version`) as previously said. Note that you can reference tools available in other packages as well.
 
