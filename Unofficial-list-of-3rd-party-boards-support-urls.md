@@ -4,6 +4,12 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 ### List of 3rd party boards support urls
 
+* **chipKIT**: https://github.com/chipKIT32/chipKIT-core/raw/master/package_chipkit_index.json
+  * Microchip PIC32 based boards
+  * All supported chipKIT boards including UNO32, MAX32, uC32, Fubarino SD, Fubarino Mini, WF32, WiFire, etc.
+  * Main chipKIT.net site http://chipkit.net/
+  * chipKIT forums http://chipkit.net/forum
+
 * **OpenTracker**: https://cdn.rawgit.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
  * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
 
