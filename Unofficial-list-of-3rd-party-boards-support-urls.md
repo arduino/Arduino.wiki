@@ -97,6 +97,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **LinkIt ONE (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_index.json
   * MediaTek v1.0 
 
+* **LinkIt Smart 7688 Duo (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_index.json
+  * LinkIt Smart 7688 Duo(Atmega32U4)(3.3V)(8MHz)
+
 * **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
  * 16u2
  * 32u2
