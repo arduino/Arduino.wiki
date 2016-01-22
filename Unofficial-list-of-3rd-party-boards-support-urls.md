@@ -221,8 +221,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * TL7788 Kit v1.0.3 
 
 * **Konekt Dash/DashPro (Official)**: http://downloads.konekt.io/arduino/package_konekt_index.json
-  * Cortex M4-based global cellular dev kits, support for all board variants
+  * Cortex M4-based global cellular dev kits, support for all board variants, support for USB and over-the-air programming straight from within Arduino IDE
   * Main Konekt site: https://konekt.io
   * Konekt forums: https://community.konekt.io
   * Konekt Github: https://github.com/konektlabs
+  * Tutorial: https://content.konekt.io/tutorials/hardware/konekt-dash/getting-started/
 
