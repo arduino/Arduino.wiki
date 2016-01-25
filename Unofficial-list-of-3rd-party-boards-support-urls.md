@@ -227,3 +227,5 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Konekt Github: https://github.com/konektlabs
   * Tutorial: https://content.konekt.io/tutorials/hardware/konekt-dash/getting-started/
 
+* **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
+  * ATmega328p (8mhz internal)
