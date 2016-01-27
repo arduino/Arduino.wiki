@@ -229,3 +229,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
   * ATmega328p (8mhz internal)
+
+* **Goldilocks 1284p**: https://raw.githubusercontent.com/feilipu/feilipu.github.io/master/package_goldilocks_index.json
+  * Goldilocks 20MHz
+  * Goldilocks 22.1184MHz
+  * Goldilocks Analogue (24.576MHz, integrated MCP4822 DAC & Headphone Amp, Mic Amp for ADC, SPI SRAM & EEPROM)
