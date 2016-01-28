@@ -8,7 +8,7 @@ Only valid libraries and their tags are published. A library is **not valid** wh
 * it contains a `.development` file
 * our antivirus finds infected files
 
-The job runs every hour. If a new library has been released, you can expect it to be listed within the hour.
+**The job runs every hour. If a new library has been released, you can expect it to be listed within the hour**.
 
 ### How can I add my library to Library Manager?
 
