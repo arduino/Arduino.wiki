@@ -87,6 +87,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Akafuino L
   * Akafugu Nixie Clock
 
+* **Ameba**: https://github.com/Ameba8195/Arduino/raw/master/release/package_realtek.com_ameba_index.json
+  * Ameba (RTL8195AM, RTL8711AM, RTL8711AF)
+
 * **Seeeduino(Seeed Studio)**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
   * Seeeduino V3.0(Atmega328P)
   * Seeeduino Mega 2560
