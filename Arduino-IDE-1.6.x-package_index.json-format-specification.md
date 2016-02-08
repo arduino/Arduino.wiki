@@ -138,7 +138,7 @@ The IDE will take care to choose the right flavour based on the `host` value, or
 
 The other fields are:
 * `url`: the download URL of the tool's archive
-* `archiveFileName`: the name of the file saved to disk after the download (some web servers doesn't provide the filename through the HTTP request)
+* `archiveFileName`: the name of the file saved to disk after the download (some web servers don't provide the filename through the HTTP request)
 * `size`: the size of the archive in bytes
 * `checksum`: the checksum of the archive, this is used to check if the file has been corrupted. The format is `ALGORITHM:CHECKSUM`, currently `MD5`, `SHA-1`,`SHA-256` algorithm are supported, we recommend `SHA-256`.  On *nix or MacOSX you may be able to use the command `shasum -a 256 filename` to generate SHA-256 checksums. There are many free options for Windows including md5deep, there are also online utilities for generating checksums.
 
