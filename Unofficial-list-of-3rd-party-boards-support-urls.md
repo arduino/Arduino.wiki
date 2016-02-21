@@ -238,3 +238,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Goldilocks 20MHz
   * Goldilocks 22.1184MHz
   * Goldilocks Analogue (24.576MHz, integrated MCP4822 DAC & Headphone Amp, Mic Amp for ADC, SPI SRAM & EEPROM)
+
+* **Atmega & Attiny cores**: http://www.leonardomiliani.com/repository/package_leonardomiliani.com_index.json
+  * ATmega644/644P & ATmega1284P core (w/bootloader)
+  * ATmega168P/328P core (for standalone MCUs)
+  * ATtiny24/44/84, ATtiny25/45/85, and ATtiny2313/4313 core (I2C & SoftSerial)
