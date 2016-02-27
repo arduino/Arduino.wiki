@@ -247,3 +247,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **ATmegaCAN**: https://thomasonw.github.io/ATmegaCAN/package_thomasonw_ATmegaCAN_index.json
   * ATmega32M1
   * ATmega64M1
+
+* **HidnSeek**: http://hidnseek.github.io/hidnseek/package_hidnseek_boot_index.json
+  * Main HidnSeek site: https://hidnseek.fr
+  * an ATmega328p core in low power mode with GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link for IoT (w/USB boot loader)
