@@ -250,4 +250,4 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **HidnSeek**: http://hidnseek.github.io/hidnseek/package_hidnseek_boot_index.json
   * Main HidnSeek site: https://hidnseek.fr
-  * an ATmega328p core in low power mode with GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link for IoT (w/USB boot loader)
+  * an ATmega328p for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
