@@ -18,7 +18,7 @@ No pre-processing is done to .c, .cpp, or .h files in a sketch.  Additionally, .
 
 #Compilation
 
-Sketches are compiled by avr-gcc and avr-g++ according to the variables in the boards.txt file of the selected board's [Platforms platform].
+Sketches are compiled by avr-gcc and avr-g++ according to the variables in the boards.txt file of the selected board's [platform](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification).
 
 The include path includes the sketch's directory, the board's variant folder (a sub-directory of hardware/arduino/variants specified in boards.txt), the core folder (e.g. the hardware/arduino/core/arduino/ sub-folder of the Arduino application) and the avr include directory (hardware/tools/avr/avr/include/), as well as any library directories (in hardware/libraries/ and the libraries/ sub-directory of your sketchbook) which contain a header file which is included by the main sketch file.
 
@@ -38,6 +38,6 @@ If verbose output during compilation is checked in the Preferences dialog, the c
 
 #Uploading
 
-Sketches are uploaded by avrdude.  The upload process is also controlled by variables in the boards and main preferences files.  See the [Platforms platforms] page for details.
+Sketches are uploaded by avrdude.  The upload process is also controlled by variables in the boards and main preferences files.  See the [Arduino IDE 1.5 3rd party Hardware specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification) page for details.
 
 If verbose output during upload is checked in the Preferences dialog, debugging information will be output to the editor console, including avrdude command lines and verbose output.
