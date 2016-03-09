@@ -247,9 +247,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega168P/328P core (for standalone MCUs)
   * ATtiny24/44/84, ATtiny25/45/85, and ATtiny2313/4313 core (I2C & SoftSerial)
 
-* **ATmegaCAN**: https://thomasonw.github.io/ATmegaCAN/package_thomasonw_ATmegaCAN_index.json
+* **ATmegaxxM1-C1**: https://thomasonw.github.io/ATmegaxxM1-C1/package_thomasonw_ATmegaCAN_index.json
   * ATmega32M1
   * ATmega64M1
+  * Others to come. . 
 
 * **HidnSeek**: http://hidnseek.github.io/hidnseek/package_hidnseek_boot_index.json
   * Main HidnSeek site: https://hidnseek.fr
