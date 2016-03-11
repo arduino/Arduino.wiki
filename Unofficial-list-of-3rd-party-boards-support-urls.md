@@ -255,3 +255,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **HidnSeek**: http://hidnseek.github.io/hidnseek/package_hidnseek_boot_index.json
   * Main HidnSeek site: https://hidnseek.fr
   * an ATmega328p for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
+
+* **clkdiv8**: http://clkdiv8.com/download/package_clkdiv8_index.json
+  * Sparrow V4 Board: [http://clkdiv8.com](https://clkdiv8.com/wiki/doku.php)
