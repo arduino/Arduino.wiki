@@ -258,3 +258,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **clkdiv8**: http://clkdiv8.com/download/package_clkdiv8_index.json
   * Sparrow V4 Board: [http://clkdiv8.com](https://clkdiv8.com/wiki/doku.php)
+
+* **MegaCore**: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
+  * ATmega128/L/A
+  * ATmega64/L/A
