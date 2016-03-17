@@ -262,3 +262,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **MegaCore**: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
   * ATmega128/L/A
   * ATmega64/L/A
+
+* **SenseMe**: https://github.com/CodeMe-io/SenseMe-Arduino-extension/package_codeme.io_index.json
+  * ATmega32u4
