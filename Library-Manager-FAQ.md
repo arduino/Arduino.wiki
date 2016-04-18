@@ -26,7 +26,7 @@ Our job will eventually fetch and publish your new release.
 
 In order to change contents of an already published library version, you can recreate its related tag (or github "release").
 
-In order to **un**publish a library version, delete its related tag/release and wait until Sunday night: at Sundays, deleted library versions are removed by the list.
+In order to **un**publish a library version, delete its related tag/release. Deleted library versions are removed from the list every Sunday.
 
 ### How can I delete a library?
 
