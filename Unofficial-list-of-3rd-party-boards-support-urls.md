@@ -4,6 +4,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 ### List of 3rd party boards support urls
 
+* **OMC**: https://raw.githubusercontent.com/ThamesValleyReprapUserGroup/Beta-TVRRUG-Mendel90/master/Added-Documents/OMC/package_omc_index.json
+  * [OMC](http://www.tvrrug.org.uk/): Open Motion Controller
+
 * **Alorium**: https://raw.githubusercontent.com/AloriumTechnology/Arduino_Boards/master/package_aloriumtech_index.json
   * [XLR8](http://www.aloriumtech.com/): FPGA accelerated AVR compatible Boards
 
