@@ -269,3 +269,5 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega128/L/A
   * ATmega64/L/A
 
+* **Arduboy**: https://arduboy.github.io/board-support/package_arduboy_index.json
+  * [Arduboy](https://www.arduboy.com/) miniature game system and developer kit
