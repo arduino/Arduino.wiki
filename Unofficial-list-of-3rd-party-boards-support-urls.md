@@ -271,3 +271,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **Arduboy**: https://arduboy.github.io/board-support/package_arduboy_index.json
   * [Arduboy](https://www.arduboy.com/) miniature game system and developer kit
+
+* **Windows 10 IoT Core**: https://github.com/ms-iot/iot-utilities/raw/master/IotCoreAppDeployment/ArduinoIde/package_iotcore_ide-1.6.6_index.json
+  * [Windows 10 IoT Core](http://www.windowsondevices.com/)
+    * Raspberry Pi 2 & 3
+    * Minnowboard MAX
+
