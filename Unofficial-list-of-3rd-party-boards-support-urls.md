@@ -16,7 +16,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Main chipKIT.net site http://chipkit.net/
   * chipKIT forums http://chipkit.net/forum
 
-* **OpenTracker**: https://cdn.rawgit.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
+* **OpenTracker**: https://raw.githubusercontent.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
  * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
 
 * **Elektor**: 
