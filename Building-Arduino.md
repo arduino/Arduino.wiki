@@ -47,7 +47,11 @@ brew cask install java
 On Linux, you need the Sun Java SDK, avr-gcc, avr-g++, avr-libc, make, ant, and git.
 
 ```bash
+# Ubuntu/Debian
 sudo apt-get install git make gcc ant openjdk-8-jdk
+
+# Arch Linux
+sudo pacman -S jdk8-openjdk jre8-openjdk apache-ant git base-devel
 ```
 
 ## 2. Build from Source
