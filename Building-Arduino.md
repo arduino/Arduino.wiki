@@ -50,6 +50,9 @@ On Linux, you need the Sun Java SDK, avr-gcc, avr-g++, avr-libc, make, ant, and 
 # Ubuntu/Debian
 sudo apt-get install git make gcc ant openjdk-8-jdk
 
+if your linux version is ubuntu 14.04 and later, you can use the above command line
+if your one is not, you cannot use the above cmd, then you can use the info http://ubuntuhandbook.org/index.php/2015/01/install-openjdk-8-ubuntu-14-04-12-04-lts/
+
 # Arch Linux
 sudo pacman -S jdk8-openjdk jre8-openjdk apache-ant git base-devel
 ```
