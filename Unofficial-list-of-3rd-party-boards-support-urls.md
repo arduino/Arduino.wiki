@@ -35,6 +35,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **RedBearLab**: https://redbearlab.github.io/arduino/package_redbearlab_index.json
   * RedBearLab AVR+BLE ([ATmega32U4](http://www.atmel.com/devices/atmega32u4.aspx) + [nRF8001](https://www.nordicsemi.com/eng/Products/Bluetooth-Smart-Bluetooth-low-energy/nRF8001)) Boards ([Blend](http://redbearlab.com/blend) and [Blend Micro](http://redbearlab.com/blendmicro)).
 
+* **RedBear**: https://redbearlab.github.io/arduino/package_redbear_index.json
+  * RedBear Duo (Cortex-M3, WiFi + BLE)
+  * [RedBear discussion forum](http://discuss.redbear.cc/)
+
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
   * Adafruit SAMD Boards (Feather M0)
