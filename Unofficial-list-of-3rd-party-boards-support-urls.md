@@ -281,10 +281,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * Raspberry Pi 2 & 3
     * Minnowboard MAX
 
-* **Simba AVR**: https://raw.githubusercontent.com/eerimoq/simba/master/make/arduino/avr/package_simba_avr_index.json
+* **Simba AVR**: https://raw.githubusercontent.com/eerimoq/simba-arduino/master/avr/package_simba_avr_index.json
     * Arduino Mega
     * Arduino Nano
     * Arduino Uno
 
-* **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba/master/make/arduino/sam/package_simba_sam_index.json
+* **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-arduino/master/sam/package_simba_sam_index.json
     * Arduino Due
