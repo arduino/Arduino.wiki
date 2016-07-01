@@ -35,6 +35,7 @@ The library.properties file is a key=value properties list. Every field in this 
  * **category** - if present, one of these: "Display", "Communication", "Signal Input/Output", "Sensors", "Device Control", "Timing", "Data Storage", "Data Processing", "Other"     
  * **url** - the URL of the library project, for a person to visit. Can be a github or similar page as well     
  * **architectures** - a comma separated list of architectures supported by the library. If the library doesn’t contain architecture specific code use “*” to match all architectures
+ * **includes** - **(available from IDE 1.6.10)** a comma separated list of files to be added to the sketch as `#include <...>` lines. This property is used with the "Include library" command in the IDE. If the property is undefined all the headers files (.h) on the root source folder are included.
 
 Example:
 
@@ -47,6 +48,7 @@ Example:
     category=Communication
     url=http://example.com/
     architectures=avr
+    includes=WebServer.h
 
 ## Layout of folders and files
 
