@@ -219,10 +219,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * ATmega88PA
 
 * **MightyCore**: https://mcudude.github.io/MightyCore/package_MCUdude_MightyCore_index.json
-  * ATmega1284P
-  * ATmega644P
-  * ATmega324P
-  * ATmega164P
+  * ATmega1284/P
+  * ATmega644/P/PA/A
+  * ATmega324P/PA/A
+  * ATmega164P/PA/A
   * ATmega32
   * ATmega16
   * ATmega8535
