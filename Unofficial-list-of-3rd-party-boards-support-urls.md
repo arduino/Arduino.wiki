@@ -288,3 +288,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-arduino/master/sam/package_simba_sam_index.json
     * Arduino Due
+
+* **MiniCore**: https://mcudude.github.io/MiniCore/package_MCUdude_MiniCore_index.json
+  * ATmega328/P/PA/A
+  * ATmega168/P/PA/A
+  * ATmega88/P/PA/A
+  * ATmega48/P/PA/A
+  * ATmega8
