@@ -293,6 +293,10 @@ THIS IS A BETA VERSION!
 * **Simba SAM**: https://sourceforge.net/projects/simba-arduino/files/sam/package_simba_sam_index.json
     * Arduino Due
 
+* **Simba ESP**: https://sourceforge.net/projects/simba-arduino/files/esp/package_simba_esp_index.json
+    * ESP-01
+    * ESP-12E
+
 * **MiniCore**: https://mcudude.github.io/MiniCore/package_MCUdude_MiniCore_index.json
   * ATmega328/P/PA/A
   * ATmega168/P/PA/A
