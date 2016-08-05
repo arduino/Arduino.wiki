@@ -304,6 +304,6 @@ THIS IS A BETA VERSION!
   * ATmega48/P/PA/A
   * ATmega8
 * **DFRobot**: https://github.com/DFRobot/DFRobotDuinoBoard/blob/master/package_NucDuino_index.json
-  * blunoM0 (Nuc123LD4AN0)  * NUC123LD4AN0/P/PA/A
+  * Bluno M0 MainBoard(Nuc123LD4AN0)  * NUC123LD4AN0/P/PA/A
   * DFRduino M0 MainBoard(Nuc123LD4AN0) * NUC123LD4AN0/P/PA/A
-  * blunoM3(STM32) STM32/P/PA/A
+  * Bluno M3 MainBoard(STM32) STM32/P/PA/A
