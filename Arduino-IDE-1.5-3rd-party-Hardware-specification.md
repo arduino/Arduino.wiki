@@ -348,10 +348,9 @@ Each action has its own recipe and its configuration is done through a set of pr
 A tool may have some actions not defined (it's not mandatory to define all four actions).      
 Let's look at how the **upload** action is defined for avrdude:
 
-    tools.avrdude.cmd.path={runtime.ide.path}/hardware/tools/avr/bin/avrdude
-    tools.avrdude.config.path={runtime.ide.path}/hardware/tools/avr/etc/avrdude.conf
-    tools.avrdude.cmd.path.linux={runtime.ide.path}/hardware/tools/avrdude
-    tools.avrdude.config.path.linux={runtime.ide.path}/hardware/tools/avrdude.conf
+    tools.avrdude.path={runtime.tools.avrdude.path}
+    tools.avrdude.cmd.path={path}/bin/avrdude
+    tools.avrdude.config.path={path}/etc/avrdude.conf
     
     tools.avrdude.upload.pattern="{cmd.path}" "-C{config.path}" -p{build.mcu} -c{upload.protocol} -P{serial.port} -b{upload.speed} -D "-Uflash:w:{build.path}/{build.project_name}.hex:i"
 
