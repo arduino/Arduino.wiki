@@ -3,6 +3,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 **If you are using Arduino IDE 1.6.6 then you may need to open Boards Manager twice before the entry for a newly added Boards Manager URL will appear**[(issue #3795)](https://github.com/arduino/Arduino/issues/3795)**.**
 
 ### List of 3rd party boards support urls
+* **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
+  * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
 
 * **OMC**: https://raw.githubusercontent.com/ThamesValleyReprapUserGroup/Beta-TVRRUG-Mendel90/master/Added-Documents/OMC/package_omc_index.json
   * [OMC](http://www.tvrrug.org.uk/): Open Motion Controller
