@@ -143,6 +143,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
  **OLIMEX (PIC32 BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/package_olimex_pic_index.json
  * Examples for PIC32-PINGUINO, PIC32-PINGUINO-OTG
  * Library and examples for OLIMEX UEXT extension board (MOD-GPS)
+
   **Note: Since the tools (compiler, uploader, drivers) are from chipKIT's package you have to add their *.json file (https://raw.githubusercontent.com/chipKIT32/chipKIT-core/master/package_chipkit_index.json) in the list of "Additional Boards Managers URLs" (installation of chipKIT's package is not required).**
 
  **OLIMEX (STM32 BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/package_olimex_stm_index.json
