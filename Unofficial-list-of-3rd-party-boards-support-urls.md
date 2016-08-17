@@ -193,11 +193,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
  * MT-DB-U4 (ATMEGA32U4)
  * MT-DB-U6 (AT90USB646/AT90USB1286)
 
-* **wemos.cc**: https://raw.githubusercontent.com/wemos/WeMos_Boards/master/package_wemos.cc_index.json
- * [D1](http://wemos.cc/d1/) -- a wifi board based on the ESP8266EX.
- * nodemcu(V3)
- * LGT mini
-
 * **EMF camp TiLDA MKe (unofficial)**: http://www.dan-nixon.com/ArduinoTiLDAHardware/package_tilda_index.json
  * TiLDA MKe v0.2
  * TiLDA MKe v0.333 (the version actually given out at the event)
