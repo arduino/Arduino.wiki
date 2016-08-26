@@ -193,10 +193,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
  * MT-DB-U4 (ATMEGA32U4)
  * MT-DB-U6 (AT90USB646/AT90USB1286)
 
-* **EMF camp TiLDA MKe (unofficial)**: http://www.dan-nixon.com/ArduinoTiLDAHardware/package_tilda_index.json
- * TiLDA MKe v0.2
- * TiLDA MKe v0.333 (the version actually given out at the event)
-
 * **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
  * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
 
