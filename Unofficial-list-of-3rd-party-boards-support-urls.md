@@ -1,8 +1,8 @@
-Have you added support for a non Arduino board to the Arduino IDE? Please let everyone know by publishing your package_**YOUR-NAME**_**PACKAGE-NAME**_index.json url.
+Have you added support for a non Arduino board to the Arduino IDE? Please let everyone know by publishing your package_**YOUR-NAME**_**PACKAGE-NAME**_index.json URL.
 
 **If you are using Arduino IDE 1.6.6 then you may need to open Boards Manager twice before the entry for a newly added Boards Manager URL will appear**[(issue #3795)](https://github.com/arduino/Arduino/issues/3795)**.**
 
-### List of 3rd party boards support urls
+### List of 3rd party boards support URLs
 * **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
   * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
 
@@ -154,7 +154,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Navspark-GL - Arduino Compatible Development Board with GPS/GLONASS
   * NavSpark : Arduino Compatible Development Board with GPS
 
-
 * **Cosa**: https://raw.githubusercontent.com/mikaelpatel/Cosa/master/package_cosa_index.json
  * AdaFruit ATmega32U4
  * Anarduino MiniWireless
@@ -225,7 +224,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
  * MoteinoMEGA (16 MHz)
  * [All about Moteino](http://lowpowerlab.com/moteino)
 
-
 * **TL7788 Kit **: https://rawgit.com/hunianhang/nufront_arduino_json/master/package_tl7788_index.json
   * TL7788 Kit v1.0.3 
 
@@ -233,11 +231,11 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Cortex M4-based global cellular dev kits, support for all board variants, support for USB and over-the-air programming straight from within Arduino IDE
   * Main Konekt site: https://konekt.io
   * Konekt forums: https://community.konekt.io
-  * Konekt Github: https://github.com/konektlabs
+  * Konekt GitHub: https://github.com/konektlabs
   * Tutorial: https://content.konekt.io/tutorials/hardware/konekt-dash/getting-started/
 
 * **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
-  * [Github - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
+  * [GitHub - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
   * ATmega328p (8mhz internal)
 
 * **Goldilocks 1284p**: https://raw.githubusercontent.com/feilipu/feilipu.github.io/master/package_goldilocks_index.json
@@ -293,6 +291,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega88/P/PA/A
   * ATmega48/P/PA/A
   * ATmega8
+
 * **DFRobot**: https://raw.githubusercontent.com/DFRobot/DFRobotDuinoBoard/master/package_dfrobot_index.json
   * Bluno M0 MainBoard(Nuc123LD4AN0)  * NUC123LD4AN0/P/PA/A
   * DFRduino M0 MainBoard(Nuc123LD4AN0) * NUC123LD4AN0/P/PA/A
