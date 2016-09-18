@@ -204,10 +204,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **avr_boot**: https://zevero.github.io/avr_boot/package_zevero_avr_boot_index.json
   * SD card bootloader for ATmega processors:
-    * ATmega328/P
-    * ATmega32U4
-    * ATmega1284/P
-    * ATmega644/P/A/PA
+    * [List of supported microcontrollers](https://github.com/zevero/avr_boot/tree/gh-pages#supported-microcontrollers)
+    * [List of supported boards](https://github.com/zevero/avr_boot/tree/gh-pages#supported-boards)
 
 * **Laika**: https://raw.githubusercontent.com/eightdog/laika_arduino/master/IDE_Board_Manager/package_project_laika.com_index.json
   * Laika Explorer:
