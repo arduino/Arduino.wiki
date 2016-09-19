@@ -76,7 +76,7 @@ git config --global --edit
 ```
 
 \# grab the code, it'll take a while  (maybe even a long while for you dialup and international folks)  
-**git clone git://github.com/arduino/Arduino.git**  
+**git clone https://github.com/arduino/Arduino.git**  
 
 ### Build It  
 Use the command line.  
