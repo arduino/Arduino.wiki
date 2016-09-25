@@ -296,3 +296,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Bluno M0 MainBoard(Nuc123LD4AN0)  * NUC123LD4AN0/P/PA/A
   * DFRduino M0 MainBoard(Nuc123LD4AN0) * NUC123LD4AN0/P/PA/A
   * Bluno M3 MainBoard(STM32) STM32/P/PA/A
+
+* **IntoRobot**: https://github.com/IntoRobot/IntoRobotPackages-ArduinoIDE/releases/download/1.0.0/package_intorobot_index.json
+  * IntoRobot Neutron (STM32F411) 
+  * IntoRobot Nut (ESP8266) 
