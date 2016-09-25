@@ -509,3 +509,7 @@ In the same way we can use variants and tools defined on another platform:
     [....]
 
 Using this syntax allows us to reduce the minimum set of files needed to define a new "hardware" to just the boards.txt file.
+
+# keywords.txt
+
+As of Arduino IDE 1.6.6 per-platform keywords can be defined by adding a keywords.txt file to the platform's architecture folder. These keywords are only highlighted when one of the boards of that platform are selected. This file follows the same conventions as the keywords.txt used in libraries. Each keyword must be separated from the keyword identifier by a tab.
