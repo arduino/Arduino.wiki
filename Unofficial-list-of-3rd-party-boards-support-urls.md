@@ -292,6 +292,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega48/P/PA/A
   * ATmega8
 
+* **MicroCore**: https://mcudude.github.io/MicroCore/package_MCUdude_MicroCore_index.json
+  * ATtiny13
+
 * **DFRobot**: https://raw.githubusercontent.com/DFRobot/DFRobotDuinoBoard/master/package_dfrobot_index.json
   * Bluno M0 MainBoard(Nuc123LD4AN0)  * NUC123LD4AN0/P/PA/A
   * DFRduino M0 MainBoard(Nuc123LD4AN0) * NUC123LD4AN0/P/PA/A
