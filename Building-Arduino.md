@@ -38,7 +38,6 @@ On Mac OS X (using [Homebrew](http://brew.sh/), first `brew update`), install:
 * JDK 8 
 ```
 brew tap caskroom/cask
-brew install brew-cask
 brew cask install java
 ```
 * ant (`brew install ant`)
