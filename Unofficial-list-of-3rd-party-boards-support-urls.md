@@ -303,3 +303,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **IntoRobot**: https://github.com/IntoRobot/IntoRobotPackages-ArduinoIDE/releases/download/1.0.0/package_intorobot_index.json
   * IntoRobot Neutron (STM32F411) 
   * IntoRobot Nut (ESP8266) 
+
+* **STM32 Nucleo (official)**: https://raw.githubusercontent.com/stm32duino/BoardManagerFiles/master/STM32/package_stm_index.json
+  * Nucleo STM32F103RB
+  * Nucleo STM32L476
