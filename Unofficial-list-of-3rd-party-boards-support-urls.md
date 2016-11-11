@@ -307,4 +307,3 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * IntoRobot-Nut (ESP8266) 
   * IntoRobot-Fig (ESP32)
 
-*
