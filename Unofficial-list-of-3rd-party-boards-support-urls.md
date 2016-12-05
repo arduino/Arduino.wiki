@@ -8,6 +8,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **OMC**: https://raw.githubusercontent.com/ThamesValleyReprapUserGroup/Beta-TVRRUG-Mendel90/master/Added-Documents/OMC/package_omc_index.json
   * [OMC](http://www.tvrrug.org.uk/): Open Motion Controller
+* **avdweb**: https://raw.githubusercontent.com/avandalen/SAM15x15/master/package_avdweb_nl_index.json
+  * [avdweb](http://www.avdweb.nl/arduino/samd21/sam-15x15.html): SAM 15x15 Arduino Zero compatible board
 
 * **Alorium**: https://raw.githubusercontent.com/AloriumTechnology/Arduino_Boards/master/package_aloriumtech_index.json
   * [XLR8](http://www.aloriumtech.com/): FPGA accelerated AVR compatible Boards
