@@ -313,3 +313,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **STM32 Nucleo (official)**: https://raw.githubusercontent.com/stm32duino/BoardManagerFiles/master/STM32/package_stm_index.json
   * Nucleo STM32F103RB
   * Nucleo STM32L476
+
+* **UDOO** https://udooboard.github.io/arduino-board-package/package_udoo_index.json
+  * UDOO Quad/Dual
+  * UDOO Neo
