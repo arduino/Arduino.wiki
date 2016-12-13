@@ -107,7 +107,9 @@ The best way to use it is to just make a clean build every time:
 **ant clean build start** 
 
 If you want to debug the avr core you can put a symlink from your sketchbook to your git folder. This way you can directly commit the changes without copying back and forth.
-`ln -s ~/Documents/Arduino/Arduino/hardware/arduino/avr/ ~/Documents/Arduino/sketchbook/hardware/arduino/avr`
+```
+ln -s ~/Documents/Arduino/Arduino/hardware/arduino/avr/ ~/Documents/Arduino/sketchbook/hardware/arduino/avr
+```
 
 ### Build for other platforms
 
