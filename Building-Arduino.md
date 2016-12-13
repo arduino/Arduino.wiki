@@ -98,7 +98,6 @@ Each time you want to update to latest version from git:
 
 **cd /path/to/arduino**  
 **git pull**  
-**git update**  
 
 If new folders have been added, or you're getting odd errors, use:  
 **ant clean** 
