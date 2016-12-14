@@ -275,16 +275,16 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * Raspberry Pi 2 & 3
     * Minnowboard MAX
 
-* **Simba AVR**: https://sourceforge.net/projects/simba-arduino/files/avr/package_simba_avr_index.json
+* **Simba AVR**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/avr/package_simba_avr_index.json
     * Arduino Mega
     * Arduino Nano
     * Arduino Pro Micro
     * Arduino Uno
 
-* **Simba SAM**: https://sourceforge.net/projects/simba-arduino/files/sam/package_simba_sam_index.json
+* **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/sam/package_simba_sam_index.json
     * Arduino Due
 
-* **Simba ESP**: https://sourceforge.net/projects/simba-arduino/files/esp/package_simba_esp_index.json
+* **Simba ESP**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/esp/package_simba_esp_index.json
     * ESP-01
     * ESP-12E
 
