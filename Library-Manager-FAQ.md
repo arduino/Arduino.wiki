@@ -1,8 +1,8 @@
 ### How is the library list generated?
 
-From a list of public git repos, a job (a small program that runs regularly) fetches every tag, verifies library files and push the updated [list](http://downloads.arduino.cc/libraries/library_index.json) onto the Arduino download server.
+From a list of public Git repos, a job (a small program that runs regularly) fetches every tag, verifies library files and pushes the updated [list](http://downloads.arduino.cc/libraries/library_index.json) onto the Arduino download server.
 Only valid libraries and their tags are published. A library is **not valid** when:
-* it's not in [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) and in particular it misses a [library.properties](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#library-metadata) file(1.5 format folder layout is not required)
+* it's not in [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) and in particular it misses a [library.properties](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#library-metadata) file (1.5 format folder layout is not required)
 * its version number is not [semver compliant](http://semver.org/)
 * it contains `.exe` files
 * it contains a `.development` file
@@ -13,24 +13,24 @@ Only valid libraries and their tags are published. A library is **not valid** wh
 ### How can I add my library to Library Manager?
 
 * Your library repository must be hosted on GitHub
-* Ensure your library is complaint with [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification)(1.5 format folder layout is not required)
-* Tag it and push the tag, or create a release with github "releases"
-* Open an issue on [Arduino's github](https://github.com/arduino/Arduino/issues), specifying the git repo (or github url) from where to download your library
+* Ensure your library is compliant with [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) (1.5 format folder layout is not required)
+* Tag it and push the tag, or create a release with GitHub "releases"
+* Open an issue on [Arduino's GitHub](https://github.com/arduino/Arduino/issues), specifying the Git repo (or GitHub URL) from where to download your library
 
 ### How can I publish a new release once my library is in the list?
 
-Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag, or create a new release with github "releases".
+Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag, or create a new release with GitHub "releases".
 Our job will eventually fetch and publish your new release.
 
 ### Sorry, I did something wrong! How can I change or unpublish an already published library?
 
-In order to change contents of an already published library version, you can recreate its related tag (or github "release").
+In order to change contents of an already published library version, you can recreate its related tag (or GitHub "release").
 
 In order to **un**publish a library version, delete its related tag/release. Deleted library versions are removed from the list every Sunday.
 
 ### How can I delete a library?
 
-Open your sketchbook "libraries" folder with your OS file explorer (win: explorer, mac: finder, linux: nautilus, kfiles...) and delete the folder containing your library.
+Open your sketchbook "libraries" folder with your OS file explorer (Windows: Explorer, Mac: Finder, Linux: Nautilus, kfiles...) and delete the folder containing your library.
 
 ##### Rationale
 
@@ -38,11 +38,11 @@ No, we don't have a delete button. Libraries managed by the Library Manager are 
 
 ## Limitations
 
-### Is my git repo ok?
+### Is my Git repo OK?
 
-Your repo is ok if its root folder contains file `library.properties` and the rest of the library source code. If your library is stored into a subfolder, your repo it's not ok and we can't include your library in the list.
+Your repo is OK if its root folder contains file `library.properties` and the rest of the library source code. If your library is stored in a subfolder, your repo is not OK and we can't include your library in the list.
 
-### Can I add my own url with my own library list?
+### Can I add my own URL with my own library list?
 
 At the moment, the IDE handles one URL only, and that's written into the code (dev jargon: it's hardcoded). This is a known limitation.
 However, if you know your way through the code, you can change that URL with another one.
