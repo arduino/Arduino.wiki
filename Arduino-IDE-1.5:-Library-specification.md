@@ -94,6 +94,36 @@ The list of highlighted keywords must be placed in a file called *keywords.txt*.
 
     Servo/keywords.txt
 
+The keywords file is used to define what keywords the Arduino IDE should highlight when the library is included in a project file.
+
+An example keywords file:
+```
+#######################################
+# Syntax Coloring Map For ExampleLibrary
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+Test	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+doSomething	KEYWORD2
+
+#######################################
+# Instances (KEYWORD2)
+#######################################
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+```
+This keywords file would cause the Arduino IDE to highlight `Test` as a DataType, and `doSomething` as a method / function.  Multiple entries can be added to each section.  A tab should be used to separate each name from the `KEYWORD1`/`Keyword2`/`Literal1` identifier.
+
 ### A complete example
 
 A hypothetical library named "Servo" that adheres to the specification follows:
