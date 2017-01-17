@@ -317,3 +317,21 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **UDOO** https://udooboard.github.io/arduino-board-package/package_udoo_index.json
   * UDOO Quad/Dual
   * UDOO Neo
+
+* **XMegaForArduino project**:
+https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.json
+  * Github project:  http://github.com/XMegaForArduino
+  * Support for several XMega processors (some may require compiler patches), more to come
+  * Basic 'pins_arduino.h' files for 'standard' layouts, described in the file
+  * Intended to be the basis for your own custom xmega-based board
+  * Supports dedicated pins for hardware serial flow control
+  * Implements a low-current 'wait' state for delay and wait for interrupt
+  * bootloaders for 'arduino' and 'wiring' protocol.
+  * USB support 'under development' (for xmega128a1u, others)
+  * Provides new libraries for SPI, SD, 2-wire so you can start using these right away
+  * Includes patch files for compilers and tools (source patch), and instructions on how to modify earlier IDE versions
+  * Leverages XMega's internal 32mhz clock in the startup code (no external crystal or resonator required)
+  * Advanced interrupt handling support (basically ANY pin can be an interrupt).
+  * Advanced pin settings include pull up, pull down, on both input and output
+  * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
+
