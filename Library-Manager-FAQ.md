@@ -12,21 +12,23 @@ Only valid libraries and their tags are published. A library is **not valid** wh
 
 ### How can I add my library to Library Manager?
 
-* Your library repository must be hosted on GitHub
+* Your library repository must be hosted on a major git-hosting website like GitHub, BitBucket or GitLab (other hosting site may be considered on request).
 * Ensure your library is compliant with [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) (1.5 format folder layout is not required)
-* Tag it and push the tag, or create a release with GitHub "releases"
-* Open an issue on [Arduino's GitHub](https://github.com/arduino/Arduino/issues), specifying the Git repo (or GitHub URL) from where to download your library
+* Tag it and push the tag (or create a release if you web hosting offers a way to do it, for example with GitHub "releases")
+* Open an issue on [Arduino's GitHub](https://github.com/arduino/Arduino/issues), specifying the URL of the repository from where to download your library
 
 ### How can I publish a new release once my library is in the list?
 
-Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag, or create a new release with GitHub "releases".
-Our job will eventually fetch and publish your new release.
+Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag (or create a release if your web hosting offers a way to do it, for example with GitHub "releases").
+Our indexer checks for new releases every hour and will eventually fetch and publish your new release.
 
 ### Sorry, I did something wrong! How can I change or unpublish an already published library?
 
-In order to change contents of an already published library version, you can recreate its related tag (or GitHub "release").
+In order to change contents of an already published library version, you can recreate its related tag.
 
-In order to **un**publish a library version, delete its related tag/release. Deleted library versions are removed from the list every Sunday.
+In order to **un**publish a library version, delete its related tag/release.
+
+Modified or Deleted library versions are processed every Sunday.
 
 ### How can I delete a library?
 
@@ -40,11 +42,11 @@ No, we don't have a delete button. Libraries managed by the Library Manager are 
 
 ### Is my Git repo OK?
 
-Your repo is OK if its root folder contains file `library.properties` and the rest of the library source code. If your library is stored in a subfolder, your repo is not OK and we can't include your library in the list.
+Your repo is OK if its root folder contains the file `library.properties` and the rest of the library source code. If your library is stored in a subfolder, your repo is not OK and we can't include your library in the list.
 
 ### Can I add my own URL with my own library list?
 
-At the moment, the IDE handles one URL only, and that's written into the code (dev jargon: it's hardcoded). This is a known limitation.
+No. At the moment, the IDE handles one URL only, and that's written into the code (dev jargon: it's hardcoded), this is a known limitation.
 However, if you know your way through the code, you can change that URL with another one.
 
 ### When I install a library that I know depends on another library, will this other library be installed as well?
