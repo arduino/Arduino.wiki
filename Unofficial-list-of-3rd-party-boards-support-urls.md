@@ -335,3 +335,6 @@ https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.
   * Advanced pin settings include pull up, pull down, on both input and output
   * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
 
+* **Open Panzer**: 
+https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.json
+  * [TCB (Tank Control Board)](https://github.com/OpenPanzerProject/TCB) with ATmega2560 processor
