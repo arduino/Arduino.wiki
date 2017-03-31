@@ -3,6 +3,13 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 **If you are using Arduino IDE 1.6.6 then you may need to open Boards Manager twice before the entry for a newly added Boards Manager URL will appear**[(issue #3795)](https://github.com/arduino/Arduino/issues/3795)**.**
 
 ### List of 3rd party boards support URLs
+* **Infineon Technologies:** https://github.com/Infineon/Assets/releases/download/current/package_infineon_index.json
+  * GitHub Project: https://github.com/Infineon/XMC-for-Arduino
+  * Supported Boards:
+    * [XMC 2Go](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC_2GO_XMC1100_V1/productType.html?productType=db3a304443537c4e01436ccecb5d154f)
+    * [XMC1100 Boot Kit](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC11_BOOT_001/productType.html?productType=db3a30443b360d0e013b8f5163c46f62#ispnTab1)
+    * [XMC4700 Relax Kit](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC47_RELAX_LITE_V1/productType.html?productType=5546d46250cc1fdf0150f6a2788e6e89)
+
 * **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
   * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
 
