@@ -3,6 +3,28 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 **If you are using Arduino IDE 1.6.6 then you may need to open Boards Manager twice before the entry for a newly added Boards Manager URL will appear**[(issue #3795)](https://github.com/arduino/Arduino/issues/3795)**.**
 
 ### List of 3rd party boards support URLs
+* **Nordic Semiconductor nRF5 based boards:** 
+  * GitHub Project: https://github.com/sandeepmistry/arduino-nRF5
+  * Plain nRF52 MCU Supported Boards:
+    * Nordic Semiconductor nRF52 DK
+      * Shenzhen Taida Century Technology nRF52 low cost development board
+      * RedBear Blend 2
+      * RedBear Nano 2
+    * nRF51 Supported Boards:
+      * Plain nRF51 MCU
+      * BBC micro:bit
+      * Bluz DK
+      * Nordic Semiconductor nRF51822 Development Kit + nRF51422 Development Kit
+      * PCA10000
+      * PCA10001, PCA10002, PCA10003, PCA10004 via nRF6310(nRFgo)
+      * Nordic Semiconductor NRF51 Dongle
+      * OSHChip
+      * RedBearLab BLE Nano
+      * RedBearLab nRF51822
+      * Waveshare BLE400
+      * ng-beacon
+      * Seeedstudio Tinyble
+
 * **Infineon Technologies:** https://github.com/Infineon/Assets/releases/download/current/package_infineon_index.json
   * GitHub Project: https://github.com/Infineon/XMC-for-Arduino
   * Supported Boards:
