@@ -3,7 +3,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 **If you are using Arduino IDE 1.6.6 then you may need to open Boards Manager twice before the entry for a newly added Boards Manager URL will appear**[(issue #3795)](https://github.com/arduino/Arduino/issues/3795)**.**
 
 ### List of 3rd party boards support URLs
-* **Nordic Semiconductor nRF5 based boards:** 
+* **Nordic Semiconductor nRF5 based boards:** https://sandeepmistry.github.io/arduino-nRF5/package_nRF5_boards_index.json
   * GitHub Project: https://github.com/sandeepmistry/arduino-nRF5
   * Plain nRF52 MCU Supported Boards:
     * Nordic Semiconductor nRF52 DK
