@@ -51,17 +51,17 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * chipKIT forums http://chipkit.net/forum
 
 * **OpenTracker**: https://raw.githubusercontent.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
- * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
+  * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
 
 * **Elektor**: 
- * IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
- * IDE 1.6.5: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.5_index.json
- * Elektor.Labs [support](http://www.elektor-labs.com), [main site](http://www.elektor.com)
+  * IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
+  * IDE 1.6.5: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.5_index.json
+  * Elektor.Labs [support](http://www.elektor-labs.com), [main site](http://www.elektor.com)
   * Platino Universal AVR Board (supports 28-pin and 40-pin devices)], [project page](http://www.elektor-labs.com/platino)
   * eRIC Nitro (with on-board LPRS radio module), [project page](http://www.elektor-labs.com/eric-nitro)
 
 * **Ardhat**: https://ardhat.github.io/ardhat-board-support/arduino/package_ardhat_index.json
- * [Ardhat forums](http://forums.ardhat.com)
+  * [Ardhat forums](http://forums.ardhat.com)
 
 * **Quirkbot**: https://s3.amazonaws.com/quirkbot-downloads-production/downloads/package_quirkbot.com_index.json
   * [Quirkbot](http://quirkbot.com) support
@@ -83,7 +83,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Arduino Ethernet/Ethernet Shield/W5100 bootloader
 
 * **SparkFun**: https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
- * AVR Boards (ATmega128RFA1 Development Board, Digital Sandbox, Fio v3, MaKey MaKey, Mega Pro (Mini) 3.3V, ProMicro 3.3V & 5V, Serial 7-Segment Display)
+  * AVR Boards (ATmega128RFA1 Development Board, Digital Sandbox, Fio v3, MaKey MaKey, Mega Pro (Mini) 3.3V, ProMicro 3.3V & 5V, Serial 7-Segment Display)
 
 * **panStamp**: http://panstamp.org/arduino/package_panstamp_index.json
   * [panStamp AVR](http://www.panstamp.com/product/panstamp-avr/) w/ Atmega328p
@@ -148,90 +148,89 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * LinkIt Smart 7688 Duo(Atmega32U4)(3.3V)(8MHz)
 
 * **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
- * 16u2
- * 32u2
- * 8u2
- * at90usb162
- * Original 16u2 DFU Firmware
- * Arduino Uno HID-Bridge
- * Arduino Mega 2560 HID-Bridge"
+  * 16u2
+  * 32u2
+  * 8u2
+  * at90usb162
+  * Original 16u2 DFU Firmware
+  * Arduino Uno HID-Bridge
+  * Arduino Mega 2560 HID-Bridge
 
 * **Digistump (Official)**: http://digistump.com/package_digistump_index.json
- * Digispark (16.5MHz)
- * Digispark Pro (16 MHz)
- * Digispark Pro (16 MHz) (32 byte buffer)
- * Digispark Pro (16 MHz) (64 byte buffer)
- * Digispark (16mhz - No USB)
- * Digispark (8mhz - No USB)
- * Digispark (1mhz - No USB)
- * Digistump DigiX
- * Note: Includes driver installer for Windows installs
+  * Digispark (16.5MHz)
+  * Digispark Pro (16 MHz)
+  * Digispark Pro (16 MHz) (32 byte buffer)
+  * Digispark Pro (16 MHz) (64 byte buffer)
+  * Digispark (16mhz - No USB)
+  * Digispark (8mhz - No USB)
+  * Digispark (1mhz - No USB)
+  * Digistump DigiX
+  * Note: Includes driver installer for Windows installs
 
 * **OLIMEX**:  
- **OLIMEX (AVR BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/AVR/package_olimex_avr_index.json
- * Examples for OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32u4, OLIMEXINO-NANO, etc)
- * Examples for OLIMEX AVR Digispark-like boards (OLIMEXINO-85, OLIMEXINO-85S, OLIMEXINO-85BC, FOSDEM-85, etc)
- * Libraries and examples for various OLIMEX shields and UEXT extension boards (MOD-LCD1x9, SHIELD-LCD16x2, MOD-IO2, etc)
+  * **OLIMEX (AVR BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/AVR/package_olimex_avr_index.json
+    * Examples for OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32u4, OLIMEXINO-NANO, etc)
+    * Examples for OLIMEX AVR Digispark-like boards (OLIMEXINO-85, OLIMEXINO-85S, OLIMEXINO-85BC, FOSDEM-85, etc)
+    * Libraries and examples for various OLIMEX shields and UEXT extension boards (MOD-LCD1x9, SHIELD-LCD16x2, MOD-IO2, etc)
 
- **OLIMEX (PIC BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/PIC/package_olimex_pic_index.json
- * Examples for PIC32-PINGUINO, PIC32-PINGUINO-OTG
- * Library and examples for OLIMEX UEXT extension board (MOD-GPS)  
+  * **OLIMEX (PIC BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/PIC/package_olimex_pic_index.json
+    * Examples for PIC32-PINGUINO, PIC32-PINGUINO-OTG
+    * Library and examples for OLIMEX UEXT extension board (MOD-GPS)  
+    * Note: Since the tools (compiler, uploader, drivers) are from chipKIT's package you have to add their *.json file (https://github.com/chipKIT32/chipKIT-core/raw/master/package_chipkit_index.json) in the list of "Additional Boards Managers URLs" (installation of chipKIT's package is not required).
 
-  Note: Since the tools (compiler, uploader, drivers) are from chipKIT's package you have to add their *.json file (https://github.com/chipKIT32/chipKIT-core/raw/master/package_chipkit_index.json) in the list of "Additional Boards Managers URLs" (installation of chipKIT's package is not required).
-
- **OLIMEX (STM BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/STM/package_olimex_stm_index.json
- * Examples for OLIMEX STM32-E407
+  * **OLIMEX (STM BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/STM/package_olimex_stm_index.json
+    * Examples for OLIMEX STM32-E407
 
 * **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
   * Navspark-GL - Arduino Compatible Development Board with GPS/GLONASS
   * NavSpark : Arduino Compatible Development Board with GPS
 
 * **Cosa**: https://raw.githubusercontent.com/mikaelpatel/Cosa/master/package_cosa_index.json
- * AdaFruit ATmega32U4
- * Anarduino MiniWireless
- * Arduino Diecimila
- * Arduino Duemilanove
- * Arduino Leonardo
- * Arduino Mega 1280
- * Arduino Mega 2560
- * Arduino Micro
- * Arduino Nano
- * Arduino Pro Micro
- * Arduino Pro Mini
- * Arduino Uno
- * Breadboards: ATtinyX4, ATtinyX5, ATtinyX61, ATmega328, ATmega1284
- * ITEAD Studio IBoard
- * LilyPad Arduino
- * LilyPad Arduino USB
- * LowPowerLab Moteino
- * LowPowerLab Moteino Mega
- * Pinoccio Scout
- * Microduino-Core
- * Microduino-Core32u4
- * Microduino-Core+
- * PJRC Teensy 2.0
- * PJRC Teensy++ 2.0
- * Wicked Device WildFire V3
+  * AdaFruit ATmega32U4
+  * Anarduino MiniWireless
+  * Arduino Diecimila
+  * Arduino Duemilanove
+  * Arduino Leonardo
+  * Arduino Mega 1280
+  * Arduino Mega 2560
+  * Arduino Micro
+  * Arduino Nano
+  * Arduino Pro Micro
+  * Arduino Pro Mini
+  * Arduino Uno
+  * Breadboards: ATtinyX4, ATtinyX5, ATtinyX61, ATmega328, ATmega1284
+  * ITEAD Studio IBoard
+  * LilyPad Arduino
+  * LilyPad Arduino USB
+  * LowPowerLab Moteino
+  * LowPowerLab Moteino Mega
+  * Pinoccio Scout
+  * Microduino-Core
+  * Microduino-Core32u4
+  * Microduino-Core+
+  * PJRC Teensy 2.0
+  * PJRC Teensy++ 2.0
+  * Wicked Device WildFire V3
 
 * **Cytron Technologies**: https://raw.githubusercontent.com/CytronTechnologies/Cytron-Arduino-URL/master/package_cytron_index.json
- * Cuteduino
- * CT UNO
+  * Cuteduino
+  * CT UNO
 
 * **MattairTech LLC**: https://www.mattairtech.com/software/arduino/package_MattairTech_index.json
- * MT-D21E (ATSAMD21ExxA)
- * MT-D11 (ATSAMD11D14AM)
- * MT-DB-U1 (AT90USB162)
- * MT-DB-U2 (ATMEGA32U2)
- * MT-DB-U4 (ATMEGA32U4)
- * MT-DB-U6 (AT90USB646/AT90USB1286)
+  * MT-D21E (ATSAMD21ExxA)
+  * MT-D11 (ATSAMD11D14AM)
+  * MT-DB-U1 (AT90USB162)
+  * MT-DB-U2 (ATMEGA32U2)
+  * MT-DB-U4 (ATMEGA32U4)
+  * MT-DB-U6 (AT90USB646/AT90USB1286)
 
 * **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
- * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
+  * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
 
 * **SODAQ**: http://downloads.sodaq.net/package_sodaq_index.json
- * SODAQ Autonomo
- * SODAQ Mbili
- * SODAQ Tatu
+  * SODAQ Autonomo
+  * SODAQ Mbili
+  * SODAQ Tatu
 
 * **avr_boot**: https://zevero.github.io/avr_boot/package_zevero_avr_boot_index.json
   * SD card bootloader for ATmega processors:
@@ -252,9 +251,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega8535
 
 * **LowPowerLab (Official)**: https://lowpowerlab.github.io/MoteinoCore/package_LowPowerLab_index.json
- * Moteino (16MHz)
- * MoteinoMEGA (16 MHz)
- * [All about Moteino](http://lowpowerlab.com/moteino)
+  * Moteino (16MHz)
+  * MoteinoMEGA (16 MHz)
+  * [All about Moteino](http://lowpowerlab.com/moteino)
 
 * **TL7788 Kit **: https://rawgit.com/hunianhang/nufront_arduino_json/master/package_tl7788_index.json
   * TL7788 Kit v1.0.3 
