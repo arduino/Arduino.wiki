@@ -83,7 +83,7 @@ Use the command line.
 **cd /path/to/arduino/build**  
 **ant dist**  
 
-This will prompt you to enter a version number (the JDK version to use). Enter 1.6.6 to start the build.
+This will prompt you to enter an Arduino version to build (the latest development version will be listed in the prompt, i.e. 1.8.3) before it starts the build.
 
 \# if everything went well, you'll have no errors. (feel free to make  
 \# suggestions for things to include here for common problems)  
