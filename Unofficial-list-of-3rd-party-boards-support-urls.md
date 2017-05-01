@@ -227,10 +227,14 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
   * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
 
-* **SODAQ**: http://downloads.sodaq.net/package_sodaq_index.json
-  * SODAQ Autonomo
+* **SODAQ AVR**: http://downloads.sodaq.net/package_sodaq_index.json
   * SODAQ Mbili
   * SODAQ Tatu
+
+* **SODAQ SAMD**: http://downloads.sodaq.net/package_samd_sodaq_index.json
+  * SODAQ Autonomo
+  * SODAQ ONE
+  * SODAQ ExpLoRer
 
 * **avr_boot**: https://zevero.github.io/avr_boot/package_zevero_avr_boot_index.json
   * SD card bootloader for ATmega processors:
