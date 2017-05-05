@@ -370,3 +370,12 @@ https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.
 * **Open Panzer**: 
 https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.json
   * [TCB (Tank Control Board)](https://github.com/OpenPanzerProject/TCB) with ATmega2560 processor
+
+* **Lattuino**
+http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json 
+  * Lattuino is an Arduino implementation using an iCE40 FPGA
+  * Is compatible with Arduino UNO, but with less memory
+  * Web page: http://fpgalibre.sourceforge.net/Lattuino_en/index.html
+  * FPGA board used: http://fpgalibre.sourceforge.net/Kefir_en/index.html
+  * Lattuino IP and API: https://github.com/INTI-CMNB/Lattuino_IP_Core
+  * Support IP cores: https://github.com/FPGALibre/fpgacores
