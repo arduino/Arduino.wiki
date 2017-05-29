@@ -500,6 +500,8 @@ Note that we don't need to specify any architecture since the same architecture 
 
 The platform.txt settings are inherited from the referenced platform, thus there is no need to provide a platform.txt unless there are some specific properties that need to be overridden.
 
+The libraries from the referenced platform are used, thus there is no need to provide a libraries. If libraries are provided the list of available libraries are the sum of the 2 libraries where the referencing platform has priority over the referenced platform.
+
 In the same way we can use variants and tools defined on another platform:
 
     [....]
