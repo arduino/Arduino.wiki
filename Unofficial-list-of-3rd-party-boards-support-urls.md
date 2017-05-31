@@ -379,3 +379,6 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * FPGA board used: http://fpgalibre.sourceforge.net/Kefir_en/index.html
   * Lattuino IP and API: https://github.com/INTI-CMNB/Lattuino_IP_Core
   * Support IP cores: https://github.com/FPGALibre/fpgacores
+
+* **RIG by REKA**: http://rig.reka.com.my/rigcelllite.json
+  * [RIG Cell Lite](https://reka.com.my/metier/artifact/rig/) Cellular Based IoT Board
