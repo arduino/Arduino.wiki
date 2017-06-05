@@ -342,9 +342,14 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * IntoRobot-Nut (ESP8266) 
   * IntoRobot-Fig (ESP32)
 
-* **STM32 Nucleo (official)**: https://raw.githubusercontent.com/stm32duino/BoardManagerFiles/master/STM32/package_stm_index.json
-  * Nucleo STM32F103RB
-  * Nucleo STM32L476
+* **STM32 core (official)**: https://raw.githubusercontent.com/stm32duino/BoardManagerFiles/master/STM32/package_stm_index.json
+  * Nucleo F091RC
+  * Nucleo F303RE
+  * Nucleo F429ZI
+  * STM32F407G-DISC1
+  * STM32F746G-DISCOVERY
+  * Nucleo L053R8
+  * Nucleo L476RG
 
 * **UDOO** https://udooboard.github.io/arduino-board-package/package_udoo_index.json
   * UDOO Quad/Dual
