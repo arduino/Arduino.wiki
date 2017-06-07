@@ -1,10 +1,10 @@
-##An example is worth a thousand words
+## An example is worth a thousand words
 
-[MIDIUSB] (https://github.com/arduino-libraries/MIDIUSB) or [HID] (https://github.com/arduino/Arduino/tree/master/hardware/arduino/avr/libraries/HID) libraries are based on PluggableUSB.
+[MIDIUSB](https://github.com/arduino-libraries/MIDIUSB) or [HID](https://github.com/arduino/Arduino/tree/master/hardware/arduino/avr/libraries/HID) libraries are based on PluggableUSB.
 
-[Keyboard] (https://github.com/arduino/Arduino/tree/master/libraries/Keyboard) and [Mouse] (https://github.com/arduino/Arduino/tree/master/libraries/Mouse) libraries are based on PluggableHID and are bundled with the IDE
+[Keyboard](https://github.com/arduino/Arduino/tree/master/libraries/Keyboard) and [Mouse](https://github.com/arduino/Arduino/tree/master/libraries/Mouse) libraries are based on PluggableHID and are bundled with the IDE
 
-##Writing a library as a PluggableUSB Module
+## Writing a library as a PluggableUSB Module
 
 If you wish to write a library that exposes low-level USB functionality 
 like `MIDI` or `Mass Storage` you can take advantage of the new `PluggableUSB`
