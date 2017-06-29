@@ -387,3 +387,15 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
 
 * **RIG by REKA**: http://rig.reka.com.my/package_RIG_index.json
   * [RIG Cell Lite](https://reka.com.my/metier/artifact/rig/) Cellular Based IoT Board
+
+* **In-Circuit**: http://library.radino.cc/Arduino_1_8/package_radino_radino32_index.json
+  * radino32 DW1000
+  * radino32 SX1272
+  * radino32 CC1101
+  * radino32 WiFi
+  * radino32 nRF8001
+  * radino CC1101
+  * radino WiFi
+  * radino nRF8001
+  * radino RF69
+  * radino RF233
