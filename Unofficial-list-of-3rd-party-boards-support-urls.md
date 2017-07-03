@@ -259,7 +259,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * MoteinoMEGA (16 MHz)
   * [All about Moteino](http://lowpowerlab.com/moteino)
 
-* **TL7788 Kit **: https://rawgit.com/hunianhang/nufront_arduino_json/master/package_tl7788_index.json
+* **TL7788 Kit**: https://rawgit.com/hunianhang/nufront_arduino_json/master/package_tl7788_index.json
   * TL7788 Kit v1.0.3 
 
 * **Konekt Dash/DashPro (Official)**: http://downloads.konekt.io/arduino/package_konekt_index.json
