@@ -399,3 +399,12 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * radino nRF8001
   * radino RF69
   * radino RF233
+
+* **Iteaduino Lite**
+https://raw.githubusercontent.com/udif/ITEADSW_Iteaduino-Lite-HSP/master/package/package_iteaduino_lite_index.json
+  * Iteaduino Lite is a cheap Arduino clone, but it is based on an ATMega88 chip clone called LGt8F88A.
+  * Is compatible with Arduino UNO, but with less memory
+  * This package is fork of the original Itead github repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
+
+
+
