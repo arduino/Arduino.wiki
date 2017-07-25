@@ -101,6 +101,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATtiny85
   * ATmega328P
   * All can be programmed with e.g. an UNO and the integrated Tiny Safe Boot (TSB) bootloader or integrated ISP programming
+  * More on [the ATFlash website](https://mesom.de/atflash/tinysafeboot/)
 
 * **ATtiny**: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
   * ATtiny45 / ATtiny85 and ATtiny44 / ATtiny84 support
