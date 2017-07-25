@@ -95,13 +95,13 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
   * Sanguino
 
-* **ATflash**: https://mesom.de/atflash/package_atflash_index.json
-  * Engage the following controllers with 8 MHz and 9600 Baud standalone (without _anything_ ! on breadboard):
+* **ATFlash**: https://mesom.de/atflash/package_atflash_index.json
+  * Engage the following controllers with 8 MHz (and 9600 Baud) standalone on breadboard (without _anything_ else!):
   * ATtiny84A
   * ATtiny85
   * ATmega328P
-  * All can be programmed with e.g. an UNO and the integrated Tiny Safe Boot (TSB) bootloader or integrated ISP programming
-  * More on [the ATFlash website](https://mesom.de/atflash/tinysafeboot/)
+  * All can be programmed via an UNO and the integrated Tiny Safe Boot (TSB) bootloader or the integrated ISP programming
+  * More on [the ATFlash website](https://mesom.de/atflash/index_english.html)
 
 * **ATtiny**: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
   * ATtiny45 / ATtiny85 and ATtiny44 / ATtiny84 support
