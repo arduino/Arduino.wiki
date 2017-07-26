@@ -57,18 +57,19 @@ On Linux, you need the Sun Java SDK, avr-gcc, avr-g++, avr-libc, make, ant, and 
 # CentOS 7 Linux
 ## Check if present thus:
 
-    [userid@hostname ~]$ rpm -qa --qf "%{name}\n" git make gcc ant \*openjdk\* | sort
+    [userid@hostname ~]$ rpm -qa --qf "%{name}\n" git make gcc xz-lzma-compat ant \*openjdk\* | sort
     ant
     gcc
     git
     java-1.8.0-openjdk
     java-1.8.0-openjdk-devel
     java-1.8.0-openjdk-headless
+    xz-lzma-compat
     make
 
 ## and install any packages needed, thus:
 
-    sudo yum -y install make gcc ant  java-1.8.0-openjdk
+    sudo yum -y install make gcc ant xz-lzma-compat java-1.8.0-openjdk
 
 N.B.: 'ant' pulls in the '-devel' version of 'java-1.8.0-openjdk' which is expected
 
