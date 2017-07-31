@@ -41,41 +41,47 @@ On Mac OS X (using [Homebrew](http://brew.sh/), first `brew update`), install:
 * ant (`brew install ant`)
 
 ### Linux
-On Linux, you need the Sun Java SDK, avr-gcc, avr-g++, avr-libc, make, ant, and git.
+On Linux, you need the Java SDK, avr-gcc, avr-g++, avr-libc, make, ant, and git.
+
+#### Ubuntu/Debian/Mint
 
 ```bash
-
-# Ubuntu/Debian
-
-    sudo apt-get install git make gcc ant openjdk-8-jdk
-
-
-# Arch Linux
-
-    sudo pacman -S jdk8-openjdk jre8-openjdk apache-ant git base-devel
-
-# CentOS 7 Linux
-## Check if present thus:
-
-    [userid@hostname ~]$ rpm -qa --qf "%{name}\n" git make gcc xz-lzma-compat ant \*openjdk\* | sort
-    ant
-    gcc
-    git
-    java-1.8.0-openjdk
-    java-1.8.0-openjdk-devel
-    java-1.8.0-openjdk-headless
-    xz-lzma-compat
-    make
-
-## and install any packages needed, thus:
-
-    sudo yum -y install make gcc ant xz-lzma-compat java-1.8.0-openjdk
-
-N.B.: 'ant' pulls in the '-devel' version of 'java-1.8.0-openjdk' which is expected
-
+sudo apt-get install git make gcc ant openjdk-8-jdk
 ```
+
 If your Linux version is Ubuntu 14.04 and later, you can use the above command line.
 If not, use the info at http://ubuntuhandbook.org/index.php/2015/01/install-openjdk-8-ubuntu-14-04-12-04-lts/
+
+#### Arch Linux
+
+```bash
+sudo pacman -S jdk8-openjdk jre8-openjdk apache-ant git base-devel
+```
+
+#### CentOS 7 Linux
+##### Check if present thus:
+
+```bash
+rpm -qa --qf "%{name}\n" git make gcc xz-lzma-compat ant \*openjdk\* | sort
+```
+```
+ant
+gcc
+git
+java-1.8.0-openjdk
+java-1.8.0-openjdk-devel
+java-1.8.0-openjdk-headless
+xz-lzma-compat
+make
+```
+
+##### and install any packages needed, thus:
+
+```bash
+sudo yum -y install make gcc ant xz-lzma-compat java-1.8.0-openjdk
+```
+
+N.B.: 'ant' pulls in the '-devel' version of 'java-1.8.0-openjdk' which is expected
 
 ## 2. Build from Source
 
