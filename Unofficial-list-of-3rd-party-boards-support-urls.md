@@ -419,5 +419,16 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * [Iteaduino Lite](https://www.itead.cc/wiki/Iteaduino_Lite) is a cheap Arduino clone (no longer sold), which is based on an ATMega88 chip clone called LGT8F88A.
   * This package is fork of the original Itead github repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
 
+* **Engimusing**: https://engimusing.github.io/arduinoIDE/package_engimusing_modules_index.json
+  * Engimusing has a variety of small boards which are centered around the Silicon Labs Gecko microprocessors.
+  * More information can be found at https://www.engimusing.com.
+  * EFM32G232
+  * EFM32TG110
+  * EFM32TG222
+  * EFM32WG840
+  * EFM32ZG108
+  * EFM32ZG222
+  * EFM32ZGUSB
+
 
 
