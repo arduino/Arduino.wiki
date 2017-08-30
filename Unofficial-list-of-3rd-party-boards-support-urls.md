@@ -1,77 +1,10 @@
 Have you added support for a non Arduino board to the Arduino IDE? Please let everyone know by publishing your package_**YOUR-NAME**_**PACKAGE-NAME**_index.json URL.
 
-**If you are using Arduino IDE 1.6.6 then you may need to open Boards Manager twice before the entry for a newly added Boards Manager URL will appear**[(issue #3795)](https://github.com/arduino/Arduino/issues/3795)**.**
+**If you are using Arduino IDE 1.6.6 then you may need to open Boards Manager twice before the entry for a newly added Boards Manager URL will appear** [(issue #3795)](https://github.com/arduino/Arduino/issues/3795)**.**
 
 ### List of 3rd party boards support URLs
-* **Nordic Semiconductor nRF5 based boards:** https://sandeepmistry.github.io/arduino-nRF5/package_nRF5_boards_index.json
-  * GitHub Project: https://github.com/sandeepmistry/arduino-nRF5
-  * Plain nRF52 MCU Supported Boards:
-    * Nordic Semiconductor nRF52 DK
-      * Shenzhen Taida Century Technology nRF52 low cost development board
-      * RedBear Blend 2
-      * RedBear Nano 2
-    * nRF51 Supported Boards:
-      * Plain nRF51 MCU
-      * BBC micro:bit
-      * Bluz DK
-      * Nordic Semiconductor nRF51822 Development Kit + nRF51422 Development Kit
-      * PCA10000
-      * PCA10001, PCA10002, PCA10003, PCA10004 via nRF6310(nRFgo)
-      * Nordic Semiconductor NRF51 Dongle
-      * OSHChip
-      * RedBearLab BLE Nano
-      * RedBearLab nRF51822
-      * Waveshare BLE400
-      * ng-beacon
-      * Seeedstudio Tinyble
 
-* **Infineon Technologies:** https://github.com/Infineon/Assets/releases/download/current/package_infineon_index.json
-  * GitHub Project: https://github.com/Infineon/XMC-for-Arduino
-  * Supported Boards:
-    * [XMC 2Go](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC_2GO_XMC1100_V1/productType.html?productType=db3a304443537c4e01436ccecb5d154f)
-    * [XMC1100 Boot Kit](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC11_BOOT_001/productType.html?productType=db3a30443b360d0e013b8f5163c46f62#ispnTab1)
-    * [XMC4700 Relax Kit](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC47_RELAX_LITE_V1/productType.html?productType=5546d46250cc1fdf0150f6a2788e6e89)
-
-* **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
-  * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
-
-* **OMC**: https://raw.githubusercontent.com/ThamesValleyReprapUserGroup/Beta-TVRRUG-Mendel90/master/Added-Documents/OMC/package_omc_index.json
-  * [OMC](http://www.tvrrug.org.uk/): Open Motion Controller
-
-* **avdweb**: https://raw.githubusercontent.com/avandalen/SAM15x15/master/package_avdweb_nl_index.json
-  * [SAM 15x15](http://www.avdweb.nl/arduino/samd21/sam-15x15.html): Arduino Zero compatible board
-
-* **Alorium**: https://raw.githubusercontent.com/AloriumTechnology/Arduino_Boards/master/package_aloriumtech_index.json
-  * [XLR8](http://www.aloriumtech.com/): FPGA accelerated AVR compatible Boards
-
-* **chipKIT**: https://github.com/chipKIT32/chipKIT-core/raw/master/package_chipkit_index.json
-  * Microchip PIC32 based boards
-  * All supported chipKIT boards including UNO32, MAX32, uC32, Fubarino SD, Fubarino Mini, WF32, WiFire, etc.
-  * Main chipKIT.net site http://chipkit.net/
-  * chipKIT forums http://chipkit.net/forum
-
-* **OpenTracker**: https://raw.githubusercontent.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
-  * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
-
-* **Elektor**: 
-  * IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
-  * IDE 1.6.5: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.5_index.json
-  * Elektor.Labs [support](http://www.elektor-labs.com), [main site](http://www.elektor.com)
-  * Platino Universal AVR Board (supports 28-pin and 40-pin devices)], [project page](http://www.elektor-labs.com/platino)
-  * eRIC Nitro (with on-board LPRS radio module), [project page](http://www.elektor-labs.com/eric-nitro)
-
-* **Ardhat**: https://ardhat.github.io/ardhat-board-support/arduino/package_ardhat_index.json
-  * [Ardhat forums](http://forums.ardhat.com)
-
-* **Quirkbot**: https://s3.amazonaws.com/quirkbot-downloads-production/downloads/package_quirkbot.com_index.json
-  * [Quirkbot](http://quirkbot.com) support
-
-* **RedBearLab**: https://redbearlab.github.io/arduino/package_redbearlab_index.json
-  * RedBearLab AVR+BLE ([ATmega32U4](http://www.atmel.com/devices/atmega32u4.aspx) + [nRF8001](https://www.nordicsemi.com/eng/Products/Bluetooth-Smart-Bluetooth-low-energy/nRF8001)) Boards ([Blend](http://redbearlab.com/blend) and [Blend Micro](http://redbearlab.com/blendmicro)).
-
-* **RedBear**: https://redbearlab.github.io/arduino/package_redbear_index.json
-  * RedBear Duo (Cortex-M3, WiFi + BLE)
-  * [RedBear discussion forum](http://discuss.redbear.cc/)
+<!-- Please add your entry in alphabetical order -->
 
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
@@ -79,21 +12,26 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * [TeeOnArdu](https://github.com/adafruit/TeeOnArdu/tree/1.6.x) USB MIDI support for Leonardo & Micro
   * arcore USB MIDI support for Leonardo & Micro
 
+* **Akafugu**: https://raw.githubusercontent.com/akafugu/akafugu_core/master/package_akafugu_index.json
+  * Akafugu Breadboard Adapter (Internal 8MHz Clock)
+  * Akafugu Breadboard Adapter (External 16MHz Clock)
+  * Akafuino L
+  * Akafugu Nixie Clock
+
+* **Alorium**: https://raw.githubusercontent.com/AloriumTechnology/Arduino_Boards/master/package_aloriumtech_index.json
+  * [XLR8](http://www.aloriumtech.com/): FPGA accelerated AVR compatible Boards
+
+* **Ameba**: https://github.com/Ameba8195/Arduino/raw/master/release/package_realtek.com_ameba_index.json
+  * Ameba (RTL8195AM, RTL8711AM, RTL8711AF)
+
+* **Ardhat**: https://ardhat.github.io/ardhat-board-support/arduino/package_ardhat_index.json
+  * [Ardhat forums](http://forums.ardhat.com)
+
+* **Arduboy**: https://arduboy.github.io/board-support/package_arduboy_index.json
+  * [Arduboy](https://www.arduboy.com/) miniature game system and developer kit
+
 * **Ariadne Bootloader**: https://per1234.github.io/Ariadne-Bootloader/package_codebendercc_ariadne-bootloader_index.json
   * Arduino Ethernet/Ethernet Shield/W5100 bootloader
-
-* **SparkFun**: https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
-  * AVR Boards (ATmega128RFA1 Development Board, Digital Sandbox, Fio v3, MaKey MaKey, Mega Pro (Mini) 3.3V, ProMicro 3.3V & 5V, Serial 7-Segment Display)
-
-* **panStamp**: http://panstamp.org/arduino/package_panstamp_index.json
-  * [panStamp AVR](http://www.panstamp.com/product/panstamp-avr/) w/ Atmega328p
-  * [panStamp NRG](http://www.panstamp.com/product/197/) w/ CC430F5137
-
-* **TKJ Electronics**: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
-  * Balanduino
-
-* **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
-  * Sanguino
 
 * **ATFlash**: https://mesom.de/atflash/package_atflash_index.json
   * Engage the following controllers with 8 MHz (and 9600 Baud) standalone on breadboard (without _anything_ else!):
@@ -103,6 +41,16 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * All can be programmed via an UNO and the integrated Tiny Safe Boot (TSB) bootloader or the integrated ISP programming
   * More on [the ATFlash website](https://mesom.de/atflash/index_english.html)
 
+* **Atmega & Attiny cores**: http://www.leonardomiliani.com/repository/package_leonardomiliani.com_index.json
+  * ATmega644/644P & ATmega1284P core (w/bootloader)
+  * ATmega168P/328P core (for standalone MCUs)
+  * ATtiny24/44/84, ATtiny25/45/85, and ATtiny2313/4313 core (I2C & SoftSerial)
+
+* **ATmegaxxM1-C1**: https://thomasonw.github.io/ATmegaxxM1-C1/package_thomasonw_ATmegaxxM1-C1_index.json
+  * ATmega32M1
+  * ATmega64M1
+  * Others to come.
+
 * **ATtiny**: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
   * ATtiny45 / ATtiny85 and ATtiny44 / ATtiny84 support
 
@@ -110,88 +58,29 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
   * ATtiny441/841, 1634, 828 (optiboot support on 841/1634/828)
 
+* **avdweb**: https://raw.githubusercontent.com/avandalen/SAM15x15/master/package_avdweb_nl_index.json
+  * [SAM 15x15](http://www.avdweb.nl/arduino/samd21/sam-15x15.html): Arduino Zero compatible board
+
+* **avr_boot**: https://zevero.github.io/avr_boot/package_zevero_avr_boot_index.json
+  * SD card bootloader for ATmega processors:
+    * [List of supported microcontrollers](https://github.com/zevero/avr_boot/tree/gh-pages#supported-microcontrollers)
+    * [List of supported boards](https://github.com/zevero/avr_boot/tree/gh-pages#supported-boards)
+
 * **Barebones ATmega Chips (no bootloader)**: https://raw.githubusercontent.com/carlosefr/atmega/master/package_carlosefr_atmega_index.json
   * ATmega168 / ATmega328p support
 
-* **FemtoCow**: https://raw.githubusercontent.com/FemtoCow/ATTinyCore/master/Downloads/package_femtocow_attiny_index.json
-  * ATTiny84, ATTiny85, ATTiny861, ATTiny167, ATTiny2313, ATTiny88
+* **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
+  * [GitHub - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
+  * ATmega328p (8mhz internal)
 
-* **Riddle&Code Ltd.**: https://raw.githubusercontent.com/RiddleAndCode/RnCAtmega256RFR2/master/Board_Manager/package_rnc_index.json
-  * ATmega256RFR2 Xplained Pro Evaluation Kit (Complete package including bootloader)
+* **chipKIT**: https://github.com/chipKIT32/chipKIT-core/raw/master/package_chipkit_index.json
+  * Microchip PIC32 based boards
+  * All supported chipKIT boards including UNO32, MAX32, uC32, Fubarino SD, Fubarino Mini, WF32, WiFire, etc.
+  * Main chipKIT.net site http://chipkit.net/
+  * chipKIT forums http://chipkit.net/forum
 
-* **ESP8266 Community**: http://arduino.esp8266.com/stable/package_esp8266com_index.json
-  * Generic ESP8266 modules
-  * Olimex MOD-WIFI-ESP8266
-  * NodeMCU 0.9 (ESP-12)
-  * NodeMCU 1.0 (ESP-12E)
-  * Adafruit HUZZAH ESP8266 (ESP-12)
-  * SparkFun Thing
-  * SweetPea ESP-210
-  * WeMos D1
-  * WeMos D1 mini
-
-* **RFduino**: http://rfduino.com/package_rfduino_index.json
-  * RFduino
-
-* **Akafugu**: https://raw.githubusercontent.com/akafugu/akafugu_core/master/package_akafugu_index.json
-  * Akafugu Breadboard Adapter (Internal 8MHz Clock)
-  * Akafugu Breadboard Adapter (External 16MHz Clock)
-  * Akafuino L
-  * Akafugu Nixie Clock
-
-* **Ameba**: https://github.com/Ameba8195/Arduino/raw/master/release/package_realtek.com_ameba_index.json
-  * Ameba (RTL8195AM, RTL8711AM, RTL8711AF)
-
-* **Seeeduino(Seeed Studio)**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
-  * Seeeduino V3.0(Atmega328P)
-  * Seeeduino Mega 2560
-  * Seeeduino V4(Atmega328P)
-  * Seeeduino Lotus
-  * Seeeduino Lite
-
-* **LinkIt ONE (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_index.json
-  * MediaTek v1.0 
-
-* **LinkIt Smart 7688 Duo (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_index.json
-  * LinkIt Smart 7688 Duo(Atmega32U4)(3.3V)(8MHz)
-
-* **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
-  * 16u2
-  * 32u2
-  * 8u2
-  * at90usb162
-  * Original 16u2 DFU Firmware
-  * Arduino Uno HID-Bridge
-  * Arduino Mega 2560 HID-Bridge
-
-* **Digistump (Official)**: http://digistump.com/package_digistump_index.json
-  * Digispark (16.5MHz)
-  * Digispark Pro (16 MHz)
-  * Digispark Pro (16 MHz) (32 byte buffer)
-  * Digispark Pro (16 MHz) (64 byte buffer)
-  * Digispark (16mhz - No USB)
-  * Digispark (8mhz - No USB)
-  * Digispark (1mhz - No USB)
-  * Digistump DigiX
-  * Note: Includes driver installer for Windows installs
-
-* **OLIMEX**:  
-  * **OLIMEX (AVR BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/AVR/package_olimex_avr_index.json
-    * Examples for OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32u4, OLIMEXINO-NANO, etc)
-    * Examples for OLIMEX AVR Digispark-like boards (OLIMEXINO-85, OLIMEXINO-85S, OLIMEXINO-85BC, FOSDEM-85, etc)
-    * Libraries and examples for various OLIMEX shields and UEXT extension boards (MOD-LCD1x9, SHIELD-LCD16x2, MOD-IO2, etc)
-
-  * **OLIMEX (PIC BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/PIC/package_olimex_pic_index.json
-    * Examples for PIC32-PINGUINO, PIC32-PINGUINO-OTG
-    * Library and examples for OLIMEX UEXT extension board (MOD-GPS)  
-    * Note: Since the tools (compiler, uploader, drivers) are from chipKIT's package you have to add their *.json file (https://github.com/chipKIT32/chipKIT-core/raw/master/package_chipkit_index.json) in the list of "Additional Boards Managers URLs" (installation of chipKIT's package is not required).
-
-  * **OLIMEX (STM BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/STM/package_olimex_stm_index.json
-    * Examples for OLIMEX STM32-E407
-
-* **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
-  * Navspark-GL - Arduino Compatible Development Board with GPS/GLONASS
-  * NavSpark : Arduino Compatible Development Board with GPS
+* **clkdiv8**: http://clkdiv8.com/download/package_clkdiv8_index.json
+  * Sparrow V4 Board: [http://clkdiv8.com](https://clkdiv8.com/wiki/doku.php)
 
 * **Cosa**: https://raw.githubusercontent.com/mikaelpatel/Cosa/master/package_cosa_index.json
   * AdaFruit ATmega32U4
@@ -224,6 +113,132 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Cuteduino
   * CT UNO
 
+* **DFRobot**: https://raw.githubusercontent.com/DFRobot/DFRobotDuinoBoard/master/package_dfrobot_index.json
+  * Bluno M0 MainBoard(Nuc123LD4AN0)  * NUC123LD4AN0/P/PA/A
+  * DFRduino M0 MainBoard(Nuc123LD4AN0) * NUC123LD4AN0/P/PA/A
+  * Bluno M3 MainBoard(STM32) STM32/P/PA/A
+
+* **DFRobotIot**: https://raw.githubusercontent.com/DFRobot/DFRobotDuinoBoard/master/package_dfrobot_iot_mainboard.json
+  * DFRobot 8266 Iot Mainboard (ESP8266)
+
+* **Digistump (Official)**: http://digistump.com/package_digistump_index.json
+  * Digispark (16.5MHz)
+  * Digispark Pro (16 MHz)
+  * Digispark Pro (16 MHz) (32 byte buffer)
+  * Digispark Pro (16 MHz) (64 byte buffer)
+  * Digispark (16mhz - No USB)
+  * Digispark (8mhz - No USB)
+  * Digispark (1mhz - No USB)
+  * Digistump DigiX
+  * Note: Includes driver installer for Windows installs
+
+* **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
+  * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
+
+* **Elektor**: 
+  * IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
+  * IDE 1.6.5: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.5_index.json
+  * Elektor.Labs [support](http://www.elektor-labs.com), [main site](http://www.elektor.com)
+  * Platino Universal AVR Board (supports 28-pin and 40-pin devices)], [project page](http://www.elektor-labs.com/platino)
+  * eRIC Nitro (with on-board LPRS radio module), [project page](http://www.elektor-labs.com/eric-nitro)
+
+* **Engimusing**: https://engimusing.github.io/arduinoIDE/package_engimusing_modules_index.json
+  * Engimusing has a variety of small boards which are centered around the Silicon Labs Gecko microprocessors.
+  * More information can be found at https://www.engimusing.com.
+  * EFM32G232
+  * EFM32TG110
+  * EFM32TG222
+  * EFM32WG840
+  * EFM32ZG108
+  * EFM32ZG222
+  * EFM32ZGUSB
+
+* **ESP8266 Community**: http://arduino.esp8266.com/stable/package_esp8266com_index.json
+  * Generic ESP8266 modules
+  * Olimex MOD-WIFI-ESP8266
+  * NodeMCU 0.9 (ESP-12)
+  * NodeMCU 1.0 (ESP-12E)
+  * Adafruit HUZZAH ESP8266 (ESP-12)
+  * SparkFun Thing
+  * SweetPea ESP-210
+  * WeMos D1
+  * WeMos D1 mini
+
+* **FemtoCow**: https://raw.githubusercontent.com/FemtoCow/ATTinyCore/master/Downloads/package_femtocow_attiny_index.json
+  * ATTiny84, ATTiny85, ATTiny861, ATTiny167, ATTiny2313, ATTiny88
+
+* **Goldilocks 1284p**: https://raw.githubusercontent.com/feilipu/feilipu.github.io/master/package_goldilocks_index.json
+  * Goldilocks 20MHz
+  * Goldilocks 22.1184MHz
+  * Goldilocks Analogue (24.576MHz, integrated MCP4822 DAC & Headphone Amp, Mic Amp for ADC, SPI SRAM & EEPROM)
+
+* **HidnSeek**: http://hidnseek.github.io/hidnseek/package_hidnseek_boot_index.json
+  * Main HidnSeek site: https://hidnseek.fr
+  * an ATmega328p for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
+
+* **Iteaduino Lite**: https://raw.githubusercontent.com/udif/ITEADSW_Iteaduino-Lite-HSP/master/package/package_iteaduino_lite_index.json
+  * [Iteaduino Lite](https://www.itead.cc/wiki/Iteaduino_Lite) is a cheap Arduino clone (no longer sold), which is based on an ATMega88 chip clone called LGT8F88A.
+  * This package is fork of the original Itead github repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
+
+* **In-Circuit**: http://library.radino.cc/Arduino_1_8/package_radino_radino32_index.json
+  * radino32 DW1000
+  * radino32 SX1272
+  * radino32 CC1101
+  * radino32 WiFi
+  * radino32 nRF8001
+  * radino CC1101
+  * radino WiFi
+  * radino nRF8001
+  * radino RF69
+  * radino RF233
+
+* **Infineon Technologies:** https://github.com/Infineon/Assets/releases/download/current/package_infineon_index.json
+  * GitHub Project: https://github.com/Infineon/XMC-for-Arduino
+  * Supported Boards:
+    * [XMC 2Go](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC_2GO_XMC1100_V1/productType.html?productType=db3a304443537c4e01436ccecb5d154f)
+    * [XMC1100 Boot Kit](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC11_BOOT_001/productType.html?productType=db3a30443b360d0e013b8f5163c46f62#ispnTab1)
+    * [XMC4700 Relax Kit](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC47_RELAX_LITE_V1/productType.html?productType=5546d46250cc1fdf0150f6a2788e6e89)
+
+* **IntoRobot**: https://github.com/IntoRobot/IntoRobotPackages-ArduinoIDE/releases/download/1.0.0/package_intorobot_index.json
+  * IntoRobot-Atom (STM32F103)
+  * IntoRobot-Neutron (STM32F411) 
+  * IntoRobot-Nut (ESP8266) 
+  * IntoRobot-Fig (ESP32)
+
+* **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
+  * Sanguino
+
+* **Konekt Dash/DashPro (Official)**: http://downloads.konekt.io/arduino/package_konekt_index.json
+  * Cortex M4-based global cellular dev kits, support for all board variants, support for USB and over-the-air programming straight from within Arduino IDE
+  * Main Konekt site: https://konekt.io
+  * Konekt forums: https://community.konekt.io
+  * Konekt GitHub: https://github.com/konektlabs
+  * Tutorial: https://content.konekt.io/tutorials/hardware/konekt-dash/getting-started/
+
+* **LinkIt ONE (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_index.json
+  * MediaTek v1.0 
+
+* **Laika**: https://raw.githubusercontent.com/eightdog/laika_arduino/master/IDE_Board_Manager/package_project_laika.com_index.json
+  * Laika Explorer:
+    * ATmega88PA
+
+* **Lattuino**
+http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json 
+  * Lattuino is an Arduino implementation using an iCE40 FPGA
+  * Is compatible with Arduino UNO, but with less memory
+  * Web page: http://fpgalibre.sourceforge.net/Lattuino_en/index.html
+  * FPGA board used: http://fpgalibre.sourceforge.net/Kefir_en/index.html
+  * Lattuino IP and API: https://github.com/INTI-CMNB/Lattuino_IP_Core
+  * Support IP cores: https://github.com/FPGALibre/fpgacores
+
+* **LinkIt Smart 7688 Duo (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_index.json
+  * LinkIt Smart 7688 Duo(Atmega32U4)(3.3V)(8MHz)
+
+* **LowPowerLab (Official)**: https://lowpowerlab.github.io/MoteinoCore/package_LowPowerLab_index.json
+  * Moteino (16MHz)
+  * MoteinoMEGA (16 MHz)
+  * [All about Moteino](http://lowpowerlab.com/moteino)
+
 * **MattairTech LLC**: https://www.mattairtech.com/software/arduino/package_MattairTech_index.json
   * MT-D21E (ATSAMD21ExxA)
   * MT-D11 (ATSAMD11D14AM)
@@ -232,26 +247,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * MT-DB-U4 (ATMEGA32U4)
   * MT-DB-U6 (AT90USB646/AT90USB1286)
 
-* **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
-  * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
-
-* **SODAQ AVR**: http://downloads.sodaq.net/package_sodaq_index.json
-  * SODAQ Mbili
-  * SODAQ Tatu
-
-* **SODAQ SAMD**: http://downloads.sodaq.net/package_samd_sodaq_index.json
-  * SODAQ Autonomo
-  * SODAQ ONE
-  * SODAQ ExpLoRer
-
-* **avr_boot**: https://zevero.github.io/avr_boot/package_zevero_avr_boot_index.json
-  * SD card bootloader for ATmega processors:
-    * [List of supported microcontrollers](https://github.com/zevero/avr_boot/tree/gh-pages#supported-microcontrollers)
-    * [List of supported boards](https://github.com/zevero/avr_boot/tree/gh-pages#supported-boards)
-
-* **Laika**: https://raw.githubusercontent.com/eightdog/laika_arduino/master/IDE_Board_Manager/package_project_laika.com_index.json
-  * Laika Explorer:
-    * ATmega88PA
+* **MicroCore**: https://mcudude.github.io/MicroCore/package_MCUdude_MicroCore_index.json
+  * ATtiny13
 
 * **MightyCore**: https://mcudude.github.io/MightyCore/package_MCUdude_MightyCore_index.json
   * ATmega1284/P
@@ -262,72 +259,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega16
   * ATmega8535
 
-* **LowPowerLab (Official)**: https://lowpowerlab.github.io/MoteinoCore/package_LowPowerLab_index.json
-  * Moteino (16MHz)
-  * MoteinoMEGA (16 MHz)
-  * [All about Moteino](http://lowpowerlab.com/moteino)
-
-* **TL7788 Kit**: https://rawgit.com/hunianhang/nufront_arduino_json/master/package_tl7788_index.json
-  * TL7788 Kit v1.0.3 
-
-* **Konekt Dash/DashPro (Official)**: http://downloads.konekt.io/arduino/package_konekt_index.json
-  * Cortex M4-based global cellular dev kits, support for all board variants, support for USB and over-the-air programming straight from within Arduino IDE
-  * Main Konekt site: https://konekt.io
-  * Konekt forums: https://community.konekt.io
-  * Konekt GitHub: https://github.com/konektlabs
-  * Tutorial: https://content.konekt.io/tutorials/hardware/konekt-dash/getting-started/
-
-* **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
-  * [GitHub - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
-  * ATmega328p (8mhz internal)
-
-* **Goldilocks 1284p**: https://raw.githubusercontent.com/feilipu/feilipu.github.io/master/package_goldilocks_index.json
-  * Goldilocks 20MHz
-  * Goldilocks 22.1184MHz
-  * Goldilocks Analogue (24.576MHz, integrated MCP4822 DAC & Headphone Amp, Mic Amp for ADC, SPI SRAM & EEPROM)
-
-* **Atmega & Attiny cores**: http://www.leonardomiliani.com/repository/package_leonardomiliani.com_index.json
-  * ATmega644/644P & ATmega1284P core (w/bootloader)
-  * ATmega168P/328P core (for standalone MCUs)
-  * ATtiny24/44/84, ATtiny25/45/85, and ATtiny2313/4313 core (I2C & SoftSerial)
-
-* **ATmegaxxM1-C1**: https://thomasonw.github.io/ATmegaxxM1-C1/package_thomasonw_ATmegaxxM1-C1_index.json
-  * ATmega32M1
-  * ATmega64M1
-  * Others to come. . 
-
-* **HidnSeek**: http://hidnseek.github.io/hidnseek/package_hidnseek_boot_index.json
-  * Main HidnSeek site: https://hidnseek.fr
-  * an ATmega328p for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
-
-* **clkdiv8**: http://clkdiv8.com/download/package_clkdiv8_index.json
-  * Sparrow V4 Board: [http://clkdiv8.com](https://clkdiv8.com/wiki/doku.php)
-
-* **MegaCore**: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
-  * ATmega128/L/A
-  * ATmega64/L/A
-
-* **Arduboy**: https://arduboy.github.io/board-support/package_arduboy_index.json
-  * [Arduboy](https://www.arduboy.com/) miniature game system and developer kit
-
-* **Windows 10 IoT Core**: https://github.com/ms-iot/iot-utilities/raw/master/IotCoreAppDeployment/ArduinoIde/package_iotcore_ide-1.6.6_index.json
-  * [Windows 10 IoT Core](http://www.windowsondevices.com/)
-    * Raspberry Pi 2 & 3
-    * Minnowboard MAX
-
-* **Simba AVR**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/avr/package_simba_avr_index.json
-    * Arduino Mega
-    * Arduino Nano
-    * Arduino Pro Micro
-    * Arduino Uno
-
-* **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/sam/package_simba_sam_index.json
-    * Arduino Due
-
-* **Simba ESP**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/esp/package_simba_esp_index.json
-    * ESP-01
-    * ESP-12E
-
 * **MiniCore**: https://mcudude.github.io/MiniCore/package_MCUdude_MiniCore_index.json
   * ATmega328/P/PA/A
   * ATmega168/P/PA/A
@@ -335,20 +266,124 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega48/P/PA/A
   * ATmega8
 
-* **MicroCore**: https://mcudude.github.io/MicroCore/package_MCUdude_MicroCore_index.json
-  * ATtiny13
+* **MegaCore**: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
+  * ATmega128/L/A
+  * ATmega64/L/A
 
-* **DFRobot**: https://raw.githubusercontent.com/DFRobot/DFRobotDuinoBoard/master/package_dfrobot_index.json
-  * Bluno M0 MainBoard(Nuc123LD4AN0)  * NUC123LD4AN0/P/PA/A
-  * DFRduino M0 MainBoard(Nuc123LD4AN0) * NUC123LD4AN0/P/PA/A
-  * Bluno M3 MainBoard(STM32) STM32/P/PA/A
-* **DFRobotIot**: https://raw.githubusercontent.com/DFRobot/DFRobotDuinoBoard/master/package_dfrobot_iot_mainboard.json
-  * DFRobot 8266 Iot Mainboard (ESP8266)
-* **IntoRobot**: https://github.com/IntoRobot/IntoRobotPackages-ArduinoIDE/releases/download/1.0.0/package_intorobot_index.json
-  * IntoRobot-Atom (STM32F103)
-  * IntoRobot-Neutron (STM32F411) 
-  * IntoRobot-Nut (ESP8266) 
-  * IntoRobot-Fig (ESP32)
+* **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
+  * Navspark-GL - Arduino Compatible Development Board with GPS/GLONASS
+  * NavSpark : Arduino Compatible Development Board with GPS
+
+* **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
+  * 16u2
+  * 32u2
+  * 8u2
+  * at90usb162
+  * Original 16u2 DFU Firmware
+  * Arduino Uno HID-Bridge
+  * Arduino Mega 2560 HID-Bridge
+
+* **Nordic Semiconductor nRF5 based boards:** https://sandeepmistry.github.io/arduino-nRF5/package_nRF5_boards_index.json
+  * GitHub Project: https://github.com/sandeepmistry/arduino-nRF5
+  * Plain nRF52 MCU Supported Boards:
+    * Nordic Semiconductor nRF52 DK
+      * Shenzhen Taida Century Technology nRF52 low cost development board
+      * RedBear Blend 2
+      * RedBear Nano 2
+    * nRF51 Supported Boards:
+      * Plain nRF51 MCU
+      * BBC micro:bit
+      * Bluz DK
+      * Nordic Semiconductor nRF51822 Development Kit + nRF51422 Development Kit
+      * PCA10000
+      * PCA10001, PCA10002, PCA10003, PCA10004 via nRF6310(nRFgo)
+      * Nordic Semiconductor NRF51 Dongle
+      * OSHChip
+      * RedBearLab BLE Nano
+      * RedBearLab nRF51822
+      * Waveshare BLE400
+      * ng-beacon
+      * Seeedstudio Tinyble
+
+* **OLIMEX**:  
+  * **OLIMEX (AVR BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/AVR/package_olimex_avr_index.json
+    * Examples for OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32u4, OLIMEXINO-NANO, etc)
+    * Examples for OLIMEX AVR Digispark-like boards (OLIMEXINO-85, OLIMEXINO-85S, OLIMEXINO-85BC, FOSDEM-85, etc)
+    * Libraries and examples for various OLIMEX shields and UEXT extension boards (MOD-LCD1x9, SHIELD-LCD16x2, MOD-IO2, etc)
+
+  * **OLIMEX (PIC BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/PIC/package_olimex_pic_index.json
+    * Examples for PIC32-PINGUINO, PIC32-PINGUINO-OTG
+    * Library and examples for OLIMEX UEXT extension board (MOD-GPS)  
+    * Note: Since the tools (compiler, uploader, drivers) are from chipKIT's package you have to add their *.json file (https://github.com/chipKIT32/chipKIT-core/raw/master/package_chipkit_index.json) in the list of "Additional Boards Managers URLs" (installation of chipKIT's package is not required).
+
+  * **OLIMEX (STM BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/STM/package_olimex_stm_index.json
+    * Examples for OLIMEX STM32-E407
+
+* **OMC**: https://raw.githubusercontent.com/ThamesValleyReprapUserGroup/Beta-TVRRUG-Mendel90/master/Added-Documents/OMC/package_omc_index.json
+  * [OMC](http://www.tvrrug.org.uk/): Open Motion Controller
+
+* **OpenTracker**: https://raw.githubusercontent.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
+  * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
+
+* **Open Panzer**: 
+https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.json
+  * [TCB (Tank Control Board)](https://github.com/OpenPanzerProject/TCB) with ATmega2560 processor
+
+* **panStamp**: http://panstamp.org/arduino/package_panstamp_index.json
+  * [panStamp AVR](http://www.panstamp.com/product/panstamp-avr/) w/ Atmega328p
+  * [panStamp NRG](http://www.panstamp.com/product/197/) w/ CC430F5137
+
+* **Quirkbot**: https://s3.amazonaws.com/quirkbot-downloads-production/downloads/package_quirkbot.com_index.json
+  * [Quirkbot](http://quirkbot.com) support
+
+* **RFduino**: http://rfduino.com/package_rfduino_index.json
+  * RFduino
+
+* **RedBear**: https://redbearlab.github.io/arduino/package_redbear_index.json
+  * RedBear Duo (Cortex-M3, WiFi + BLE)
+  * [RedBear discussion forum](http://discuss.redbear.cc/)
+
+* **RedBearLab**: https://redbearlab.github.io/arduino/package_redbearlab_index.json
+  * RedBearLab AVR+BLE ([ATmega32U4](http://www.atmel.com/devices/atmega32u4.aspx) + [nRF8001](https://www.nordicsemi.com/eng/Products/Bluetooth-Smart-Bluetooth-low-energy/nRF8001)) Boards ([Blend](http://redbearlab.com/blend) and [Blend Micro](http://redbearlab.com/blendmicro)).
+
+* **Riddle&Code Ltd.**: https://raw.githubusercontent.com/RiddleAndCode/RnCAtmega256RFR2/master/Board_Manager/package_rnc_index.json
+  * ATmega256RFR2 Xplained Pro Evaluation Kit (Complete package including bootloader)
+
+* **RIG by REKA**: http://rig.reka.com.my/package_rig_index.json
+  * [RIG Cell Lite](https://reka.com.my/metier/artifact/rig/) Cellular Based IoT Board
+
+* **Seeeduino(Seeed Studio)**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
+  * Seeeduino V3.0(Atmega328P)
+  * Seeeduino Mega 2560
+  * Seeeduino V4(Atmega328P)
+  * Seeeduino Lotus
+  * Seeeduino Lite
+
+* **Simba**:
+  * **Simba AVR**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/avr/package_simba_avr_index.json
+      * Arduino Mega
+      * Arduino Nano
+      * Arduino Pro Micro
+      * Arduino Uno
+
+  * **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/sam/package_simba_sam_index.json
+      * Arduino Due
+
+  * **Simba ESP**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/esp/package_simba_esp_index.json
+      * ESP-01
+      * ESP-12E
+
+* **SODAQ AVR**: http://downloads.sodaq.net/package_sodaq_index.json
+  * SODAQ Mbili
+  * SODAQ Tatu
+
+* **SODAQ SAMD**: http://downloads.sodaq.net/package_samd_sodaq_index.json
+  * SODAQ Autonomo
+  * SODAQ ONE
+  * SODAQ ExpLoRer
+
+* **SparkFun**: https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
+  * AVR Boards (ATmega128RFA1 Development Board, Digital Sandbox, Fio v3, MaKey MaKey, Mega Pro (Mini) 3.3V, ProMicro 3.3V & 5V, Serial 7-Segment Display)
 
 * **STM32 core (official)**: https://raw.githubusercontent.com/stm32duino/BoardManagerFiles/master/STM32/package_stm_index.json
   * Nucleo F030R8
@@ -366,9 +401,23 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Nucleo L432KC
   * Nucleo L476RG
 
+* **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
+  * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
+
+* **TKJ Electronics**: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
+  * Balanduino
+
+* **TL7788 Kit**: https://rawgit.com/hunianhang/nufront_arduino_json/master/package_tl7788_index.json
+  * TL7788 Kit v1.0.3 
+
 * **UDOO** https://udooboard.github.io/arduino-board-package/package_udoo_index.json
   * UDOO Quad/Dual
   * UDOO Neo
+
+* **Windows 10 IoT Core**: https://github.com/ms-iot/iot-utilities/raw/master/IotCoreAppDeployment/ArduinoIde/package_iotcore_ide-1.6.6_index.json
+  * [Windows 10 IoT Core](http://www.windowsondevices.com/)
+    * Raspberry Pi 2 & 3
+    * Minnowboard MAX
 
 * **XMegaForArduino project**:
 https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.json
@@ -386,49 +435,3 @@ https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.
   * Advanced interrupt handling support (basically ANY pin can be an interrupt).
   * Advanced pin settings include pull up, pull down, on both input and output
   * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
-
-* **Open Panzer**: 
-https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.json
-  * [TCB (Tank Control Board)](https://github.com/OpenPanzerProject/TCB) with ATmega2560 processor
-
-* **Lattuino**
-http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json 
-  * Lattuino is an Arduino implementation using an iCE40 FPGA
-  * Is compatible with Arduino UNO, but with less memory
-  * Web page: http://fpgalibre.sourceforge.net/Lattuino_en/index.html
-  * FPGA board used: http://fpgalibre.sourceforge.net/Kefir_en/index.html
-  * Lattuino IP and API: https://github.com/INTI-CMNB/Lattuino_IP_Core
-  * Support IP cores: https://github.com/FPGALibre/fpgacores
-
-* **RIG by REKA**: http://rig.reka.com.my/package_rig_index.json
-  * [RIG Cell Lite](https://reka.com.my/metier/artifact/rig/) Cellular Based IoT Board
-
-* **In-Circuit**: http://library.radino.cc/Arduino_1_8/package_radino_radino32_index.json
-  * radino32 DW1000
-  * radino32 SX1272
-  * radino32 CC1101
-  * radino32 WiFi
-  * radino32 nRF8001
-  * radino CC1101
-  * radino WiFi
-  * radino nRF8001
-  * radino RF69
-  * radino RF233
-
-* **Iteaduino Lite**: https://raw.githubusercontent.com/udif/ITEADSW_Iteaduino-Lite-HSP/master/package/package_iteaduino_lite_index.json
-  * [Iteaduino Lite](https://www.itead.cc/wiki/Iteaduino_Lite) is a cheap Arduino clone (no longer sold), which is based on an ATMega88 chip clone called LGT8F88A.
-  * This package is fork of the original Itead github repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
-
-* **Engimusing**: https://engimusing.github.io/arduinoIDE/package_engimusing_modules_index.json
-  * Engimusing has a variety of small boards which are centered around the Silicon Labs Gecko microprocessors.
-  * More information can be found at https://www.engimusing.com.
-  * EFM32G232
-  * EFM32TG110
-  * EFM32TG222
-  * EFM32WG840
-  * EFM32ZG108
-  * EFM32ZG222
-  * EFM32ZGUSB
-
-
-
