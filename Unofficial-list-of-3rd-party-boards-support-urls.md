@@ -239,6 +239,9 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * MoteinoMEGA (16 MHz)
   * [All about Moteino](http://lowpowerlab.com/moteino)
 
+* **Macchina**: `https://macchina.cc/package_macchina_index.json`
+  * [Macchina M2](https://www.macchina.cc/)
+
 * **MattairTech LLC**: https://www.mattairtech.com/software/arduino/package_MattairTech_index.json
   * MT-D21E (ATSAMD21ExxA)
   * MT-D11 (ATSAMD11D14AM)
