@@ -380,7 +380,7 @@ https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.js
   * SODAQ Mbili
   * SODAQ Tatu
 
-* **SODAQ SAMD**: http://downloads.sodaq.net/package_samd_sodaq_index.json
+* **SODAQ SAMD**: http://downloads.sodaq.net/package_sodaq_samd_index.json
   * SODAQ Autonomo
   * SODAQ ONE
   * SODAQ ExpLoRer
