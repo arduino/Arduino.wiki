@@ -90,7 +90,7 @@ The `upload.tool` and `bootloader.tool` keys are missing from our configuration.
     ...
     promicro16.bootloader.tool=arduino:avrdude
 
-Note that the tool is named `arduino:avrdude` and not simply `avrdude`, because the IDE should use the `avrdude` configuration found in the Arduino's AVR cores (note that the reference only specifies the target vendor and tool name, the platform is assumed to be the same as that for the `boards.txt` -- in this case, `avr`).
+Note that the tool is named `arduino:avrdude` and not simply `avrdude`, because the IDE should use the `avrdude` configuration found in the Arduino's AVR cores (note that the reference only specifies the target vendor and tool name, the architecture is assumed to be the same as the core referencing it -- in this case, `avr`).
 Boards that need a custom tool (or custom parameters for an existing tools) can specify one in a `platform.txt` file. See the [1.5.x platform specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification) for details.
 
 ### Step 5: Fix bootloader path (and weird upload feature in 1.0)
