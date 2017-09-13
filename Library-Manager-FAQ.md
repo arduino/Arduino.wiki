@@ -44,6 +44,10 @@ No, we don't have a delete button. Libraries managed by the Library Manager are 
 
 Your repo is OK if its root folder contains the file `library.properties` and the rest of the library source code. If your library is stored in a subfolder, your repo is not OK and we can't include your library in the list.
 
+### Are Git submodules supported?
+
+No. The library archive distributed by Library Manager will only contain an empty folder where the submodule should be.
+
 ### Can I add my own URL with my own library list?
 
 No. At the moment, the IDE handles one URL only, and that's written into the code (dev jargon: it's hardcoded), this is a known limitation.
