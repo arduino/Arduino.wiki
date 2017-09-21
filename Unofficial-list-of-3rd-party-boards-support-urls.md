@@ -82,6 +82,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **clkdiv8**: http://clkdiv8.com/download/package_clkdiv8_index.json
   * Sparrow V4 Board: [http://clkdiv8.com](https://clkdiv8.com/wiki/doku.php)
 
+* **Canique**: https://resources.canique.com/ide/package_canique_index.json
+  * [Canique MK1](https://www.canique.com/mk1)
+
 * **Cosa**: https://raw.githubusercontent.com/mikaelpatel/Cosa/master/package_cosa_index.json
   * AdaFruit ATmega32U4
   * Anarduino MiniWireless
