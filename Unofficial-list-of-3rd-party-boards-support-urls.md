@@ -208,6 +208,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * IntoRobot-Nut (ESP8266) 
   * IntoRobot-Fig (ESP32)
 
+* **IOT2000**: https://raw.githubusercontent.com/sblyolcubal/arduino-iot2000/master/package_iot2000_index.json
+  * IOT2020
+  * IOT2040 
+
 * **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
   * Sanguino
 
