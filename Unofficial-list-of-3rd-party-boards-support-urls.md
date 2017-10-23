@@ -444,4 +444,4 @@ https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.
   * Leverages XMega's internal 32mhz clock in the startup code (no external crystal or resonator required)
   * Advanced interrupt handling support (basically ANY pin can be an interrupt).
   * Advanced pin settings include pull up, pull down, on both input and output
-  * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible..
+  * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
