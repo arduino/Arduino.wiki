@@ -104,10 +104,10 @@ git config --global --edit
 ```bash
 git clone https://github.com/arduino/Arduino.git
 ```
-(**Note** The download size is greater than 1GB and might hog all your bandwidth for a long while if your download speed is slow, such as a dialup connection or anything below 8mbps)  
+(**Note**: The download size is greater than 1GB and might hog all your bandwidth for a long while if your download speed is slow, such as a dialup connection or anything below 8mbps)  
 
-### Build It
-Use the command line. :
+### Build it
+Use the command line:
 
 ```bash
 cd /path/to/arduino/build
