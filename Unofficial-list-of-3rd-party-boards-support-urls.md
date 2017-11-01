@@ -284,9 +284,6 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * Navspark-GL - Arduino Compatible Development Board with GPS/GLONASS
   * NavSpark : Arduino Compatible Development Board with GPS
 
-* **Nedap**: https://raw.githubusercontent.com/nedap-healthcare/arduino/master/files/package_nedap_index.json
-  * Luna - SAMD
-
 * **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
   * 16u2
   * 32u2
