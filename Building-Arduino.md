@@ -36,7 +36,12 @@ On Mac OS X (using [Homebrew](http://brew.sh/), first `brew update`), install:
 * JDK 8 
     ```
     brew tap caskroom/cask
-    brew cask install java
+    brew tap caskroom/versions
+    brew cask install java8
+    ```
+* if you also have JDK 9 installed, you will need to select JDK 8 with (adjust jdk1.8.0_152.jdk to match the installed version).
+    ```
+    export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_152.jdk/Contents/Home
     ```
 * ant (`brew install ant`)
 
