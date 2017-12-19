@@ -33,6 +33,12 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Ariadne Bootloader**: https://per1234.github.io/Ariadne-Bootloader/package_codebendercc_ariadne-bootloader_index.json
   * Arduino Ethernet/Ethernet Shield/W5100 bootloader
 
+* **Arrow**: https://raw.githubusercontent.com/ioteamit/smarteverything-core/master/package_arrow_index.json
+  * SmartEverything Fox
+  * SmartEverything Lion
+  * SmartEverything Dragonfly
+  * SmartEverything Tiger
+
 * **ATFlash**: https://mesom.de/atflash/package_atflash_index.json
   * Engage the following controllers with 8 MHz (and 9600 Baud) standalone on breadboard (without _anything_ else!):
   * ATtiny84A
@@ -211,6 +217,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **IOT2000**: https://raw.githubusercontent.com/sblyolcubal/arduino-iot2000/master/package_iot2000_index.json
   * IOT2020
   * IOT2040 
+
+* **IOTEAM**: https://raw.githubusercontent.com/ioteamit/ioteam-arduino-core/master/package_ioteam_index.json
+  * Dustino
 
 * **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
   * Sanguino
