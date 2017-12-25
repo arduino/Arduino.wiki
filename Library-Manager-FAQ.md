@@ -20,7 +20,7 @@ Only valid libraries and their tags are published. A library is **not valid** wh
 
 ### How can I publish a new release once my library is in the list?
 
-Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag (or create a release if your web hosting offers a way to do it, for example with GitHub "releases").
+Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag (or create a release if your web hosting offers a way to do it, for example with [GitHub "releases"](https://help.github.com/articles/creating-releases/)).
 Our indexer checks for new releases every hour and will eventually fetch and publish your new release.
 
 ### Sorry, I did something wrong! How can I change or unpublish an already published library?
