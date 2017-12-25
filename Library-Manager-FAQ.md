@@ -14,13 +14,13 @@ Only valid libraries and their tags are published. A library is **not valid** wh
 
 * Your library repository must be hosted on a major git-hosting website like GitHub, BitBucket or GitLab (other hosting site may be considered on request).
 * Ensure your library is compliant with [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) (1.5 format folder layout is not required)
-* Tag it and push the tag (or create a release if you web hosting offers a way to do it, for example with GitHub "releases")
+* [Tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) it and push the tag (or create a release if you web hosting offers a way to do it, for example with [GitHub "releases"](https://help.github.com/articles/creating-releases/))
 * Open an issue on [Arduino's GitHub](https://github.com/arduino/Arduino/issues), specifying the URL of the repository from where to download your library
 * After some days, a member of the Arduino team will add your library to the Library Manager index and close the issue. Shortly after that your library will be available for installation via Library Manager.
 
 ### How can I publish a new release once my library is in the list?
 
-Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag (or create a release if your web hosting offers a way to do it, for example with [GitHub "releases"](https://help.github.com/articles/creating-releases/)).
+Ensure you've changed version in your `library.properties`. Then tag your library once more and push the new tag (or create a release if your web hosting offers a way to do it, for example with GitHub "releases").
 Our indexer checks for new releases every hour and will eventually fetch and publish your new release.
 
 ### Sorry, I did something wrong! How can I change or unpublish an already published library?
