@@ -1,0 +1,1 @@
+abi.cpp     thread safe
