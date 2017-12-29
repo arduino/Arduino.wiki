@@ -1,5 +1,22 @@
-* abi.cpp     thread safe
-* Arduino.h Dependent upon many other libraries which need to be examined first
-* binary.h thread safe
-* CDC.cpp **Needs modification**
-* Client.h Dependent upon other libraries which need to be examined first
+<table>
+  <tr>
+    <td>abi.cpp</td>
+    <td>safe</td> 
+  </tr>
+  <tr>
+    <td>Arduino.h</td>
+    <td>Dependent upon many other libraries which need to be examined first</td>
+  </tr>
+  <tr>
+    <td>binary.h</td>
+    <td>safe</td>
+  </tr>
+  <tr>
+    <td>CDC.cpp</td>
+    <td>**Needs modification**</td>
+  </tr>
+  <tr>
+    <td>Client.h</td>
+    <td>Dependent upon other libraries which need to be examined first</td>
+  </tr>
+</table>
