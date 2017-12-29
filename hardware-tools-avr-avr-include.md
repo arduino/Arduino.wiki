@@ -1,1 +1,4 @@
-empty
+<table>
+  <tr>
+  </tr>
+</table>
