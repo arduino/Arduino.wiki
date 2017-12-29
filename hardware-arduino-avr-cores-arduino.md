@@ -13,7 +13,7 @@
   </tr>
   <tr>
     <td>CDC.cpp</td>
-    <td>**Needs modification**</td>
+    <td><b>Needs modification</b></td>
   </tr>
   <tr>
     <td>Client.h</td>
