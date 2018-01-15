@@ -266,6 +266,12 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * MT-DB-U4 (ATMEGA32U4)
   * MT-DB-U6 (AT90USB646/AT90USB1286)
 
+* **Maxim Integrated**: https://raw.githubusercontent.com/MaximIntegratedMicros/arduino-collateral/master/package_maxim_index.json
+  * GitHub Project: https://github.com/MaximIntegratedMicros/arduino-max326xx
+  * Supported Boards:
+    - [MAX32620FTHR](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32620FTHR.html)
+    - [MAX32625MBED](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32625MBED.html)
+ 
 * **MicroCore**: https://mcudude.github.io/MicroCore/package_MCUdude_MicroCore_index.json
   * ATtiny13
 
