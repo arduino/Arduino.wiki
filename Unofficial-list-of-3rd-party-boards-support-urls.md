@@ -73,7 +73,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * [List of supported boards](https://github.com/zevero/avr_boot/tree/gh-pages#supported-boards)
 
 * **Barebones ATmega Chips (no bootloader)**: https://raw.githubusercontent.com/carlosefr/atmega/master/package_carlosefr_atmega_index.json
-  * ATmega168 / ATmega328p support
+  * ATmega8/168/168p/328/328p (internal and external clocks)
 
 * **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
   * [GitHub - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
