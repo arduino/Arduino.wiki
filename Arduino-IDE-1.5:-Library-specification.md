@@ -133,7 +133,7 @@ doSomething	KEYWORD2
 # Constants (LITERAL1)
 #######################################
 ```
-This keywords file would cause the Arduino IDE to highlight `Test` as a DataType, and `doSomething` as a method / function.  Multiple entries can be added to each section.  A true tab (not spaces) must be used to separate each name from the identifier.
+This keywords file would cause the Arduino IDE to highlight `Test` as a DataType, and `doSomething` as a method / function.  Multiple entries can be added to each section.  A single true tab (not spaces) must be used to separate each name from the identifier.
 
 #### Supported keywords identifiers
 * `KEYWORD1` - datatypes
