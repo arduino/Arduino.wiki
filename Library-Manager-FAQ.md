@@ -6,6 +6,7 @@ Only valid libraries and their tags are published. A library is **not valid** wh
 * its version number is not [semver compliant](http://semver.org/)
 * it contains `.exe` files
 * it contains a `.development` file
+* it contains symlinks
 * our antivirus finds infected files
 
 **The job runs every hour. If a new library has been released, you can expect it to be listed within the hour**.
