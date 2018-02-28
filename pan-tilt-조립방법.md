@@ -1,1 +1,0 @@
-![](https://github.com/cchamchi/images/blob/master/assemble.png)
