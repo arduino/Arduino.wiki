@@ -101,11 +101,9 @@ The content of the *extras* folder is totally ignored by the IDE; you are free t
 
 ### Keywords
 
-The list of highlighted keywords must be placed in a file called *keywords.txt*. The format of this file is the same as the 1.0 libraries
+A list of keywords for the library may be specified in a file named keywords.txt located in the root of the library folder. When a keyword of any installed library is used in a sketch the Arduino IDE colors it.
 
     Servo/keywords.txt
-
-The keywords file is used to define what keywords the Arduino IDE should highlight when the library is included in a project file.
 
 An example keywords file:
 ```
@@ -133,18 +131,35 @@ doSomething	KEYWORD2
 # Constants (LITERAL1)
 #######################################
 ```
-This keywords file would cause the Arduino IDE to highlight `Test` as a DataType, and `doSomething` as a method / function.  Multiple entries can be added to each section.  A single true tab (not spaces) must be used to separate each name from the identifier.
+This keywords file would cause the Arduino IDE to highlight `Test` as a DataType, and `doSomething` as a method / function.
 
-#### Supported keywords identifiers
-* `KEYWORD1` - datatypes
-* `KEYWORD2` - functions
-* `KEYWORD3` - structures
-* `LITERAL1` - constants
-* `LITERAL2`
-* `RESERVED_WORD`
-* `RESERVED_WORD2`
-* `DATA_TYPE`
-* `PREPROCESSOR`
+#### keywords.txt format
+keywords.txt is formatted in four fields which are separated by a single true tab (not spaces):
+```
+KEYWORD	KEYWORD_TOKENTYPE	REFERENCE_LINK	RSYNTAXTEXTAREA_TOKENTYPE
+```
+It is permitted to leave a field empty.
+##### `KEYWORD_TOKENTYPE`
+KEYWORD_TOKENTYPE | Use for | Theme property
+---|---|---
+`KEYWORD1` | datatypes | `editor.data_type.style`
+`KEYWORD2` | functions | `editor.function.style`
+`KEYWORD3` | structures | `editor.function.style`
+`LITERAL1` | constants | `editor.reserved_word_2.style`
+`LITERAL2` | ? | `editor.function.style`
+
+##### `REFERENCE_LINK`
+This field specifies the [Arduino Language Reference](https://www.arduino.cc/reference/en) page to open via **Right Click > Find in Reference** or **Help > Find in Reference** when the cursor is on that keyword. Generally it does not make sense to define the `REFERENCE_LINK` field for 3rd party library keywords since are not likely to be in the Arduino Language Reference.
+
+##### `RSYNTAXTEXTAREA_TOKENTYPE`
+In Arduino IDE 1.6.5 and newer this field overrides `KEYWORD_TOKENTYPE`. In previous IDE versions the `RSYNTAXTEXTAREA_TOKENTYPE` field is ignored and `KEYWORD_TOKENTYPE` is used instead.
+
+RSYNTAXTEXTAREA_TOKENTYPE | Theme property
+---|---
+`RESERVED_WORD` | `editor.reserved_word.style`
+`RESERVED_WORD2` | `editor.reserved_word_2.style`
+`DATA_TYPE` | `editor.data_type.style`
+`PREPROCESSOR` | `editor.preprocessor.style`
 
 ### A complete example
 
