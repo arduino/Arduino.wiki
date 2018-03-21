@@ -1,10 +1,10 @@
-This is the specification for 3rd party library format to be used with Arduino IDE 1.5.x onwards.
+This is the specification for the 3rd party library format to be used with Arduino IDE 1.5.x onwards.
 
-* rev.1 has been implemented starting with version 1.5.3 (now superseded by rev.2)
-* rev.2 will be implemented starting from version 1.5.6.
+* rev.1 has been implemented starting with IDE version 1.5.3 (now superseded by rev.2)
+* rev.2 will be implemented starting from version 1.5.6
 * rev.2.1 will be implemented starting from version 1.6.10
 
-This new library format is intended to be used in tandem with an automatic **Library Manager**, available since version 1.6.2. The Library Manager allows users to automatically download and install libraries needed in their projects, with an easy to use graphic interface. It doesn't yet take care of dependencies between libraries.
+This new library format is intended to be used in tandem with the Arduino IDE"s **Library Manager**, available since version 1.6.2. The Library Manager allows users to automatically download and install libraries needed in their projects, with an easy to use graphic interface. It doesn't yet take care of dependencies between libraries.
 More information about how Library Manager works are available [here](https://github.com/arduino/Arduino/wiki/Library-Manager-FAQ).
 
 Arduino IDE 1.5.x+ supports multiple microcontroller architectures (e.g. AVR, SAM, etc), meaning that libraries may need to work on multiple architectures. The new 1.5 library format doesn’t contain special support for cross-architecture libraries, but it does provide a preprocessor based mechanism for libraries to target sections of code to specific architectures.
@@ -19,7 +19,7 @@ The style guide for examples is here : http://arduino.cc/en/Reference/StyleGuide
 
 ## Library metadata
 
-The most significant addition to the format is the ability to add information about the library itself through a properties file called **library.properties**. 
+The most significant addition to the format is the ability to add information about the library itself through a properties file called **library.properties**.
 
 This file allows the *Library Manager* to search and install a library and its dependencies in an easy and automated way.
 
@@ -27,12 +27,12 @@ This file allows the *Library Manager* to search and install a library and its d
 
 The library.properties file is a key=value properties list. Every field in this file is UTF-8 encoded. The available fields are:
 
- * **name** - the name of the library. Library names must contain only basic letters (`A`-`Z` or `a`-`z`) and numbers (`0`-`9`), spaces (` `), underscores (`_`), dots (`.`) and dashes (`-`). It cannot start or end with a space, and also it cannot start with a number.      
- * **version** - version of the library. Version should be [semver](http://semver.org/) compliant. 1.2.0 is correct; 1.2 is accepted; r5, 003, 1.1c are invalid      
- * **author** - name/nickname of the authors and their email addresses (not mandatory) separated by comma ","     
- * **maintainer** - name and email of the maintainer      
- * **sentence** - a sentence explaining the purpose of the library     
- * **paragraph** - a longer description of the library. The value of **sentence** always will be prepended, so you should start by writing the second sentence here     
+ * **name** - the name of the library. Library names must contain only basic letters (`A`-`Z` or `a`-`z`) and numbers (`0`-`9`), spaces (` `), underscores (`_`), dots (`.`) and dashes (`-`). It cannot start or end with a space, and also it cannot start with a number.
+ * **version** - version of the library. Version should be [semver](http://semver.org/) compliant. 1.2.0 is correct; 1.2 is accepted; r5, 003, 1.1c are invalid
+ * **author** - name/nickname of the authors and their email addresses (not mandatory) separated by comma ","
+ * **maintainer** - name and email of the maintainer
+ * **sentence** - a sentence explaining the purpose of the library
+ * **paragraph** - a longer description of the library. The value of **sentence** always will be prepended, so you should start by writing the second sentence here
  * **category** - if present, one of these:
    * Display
    * Communication
@@ -43,7 +43,7 @@ The library.properties file is a key=value properties list. Every field in this 
    * Data Storage
    * Data Processing
    * Other
- * **url** - the URL of the library project, for a person to visit. Can be a github or similar page as well     
+ * **url** - the URL of the library project, for a person to visit. For example, the library's GitHub page
  * **architectures** - a comma separated list of architectures supported by the library. If the library doesn’t contain architecture specific code use `*` to match all architectures
  * **dot_a_linkage** - **(available from IDE 1.6.0 / arduino-builder 1.0.0-beta13)** when set to `true`, the library will be compiled using a .a (archive) file. First, all source files are compiled into .o files as normal. Then instead of including all .o files in the linker command directly, all .o files are saved into a .a file, which is then included in the linker command. [1.5 format library folder structure](#layout-of-folders-and-files) is required.
  * **includes** - **(available from IDE 1.6.10)** a comma separated list of files to be added to the sketch as `#include <...>` lines. This property is used with the "Include library" command in the IDE. If the property is undefined all the headers files (.h) on the root source folder are included.
@@ -65,7 +65,7 @@ Example:
 
 ## Layout of folders and files
 
-Arduino libraries will be composed of a number of folders. Each folder has a specific purpose (sources, examples, documentation, etc). Folders not covered in this specification may be added as needed to future revisions.
+Each folder has a specific purpose (sources, examples, documentation, etc). Folders not covered in this specification may be added as needed to future revisions.
 
 ### Source code
 
@@ -87,7 +87,7 @@ This will allow existing 1.0.x libraries to compile under 1.5.x+ as well and vic
 
 ### Library Examples
 
-Library examples must be placed in the **examples** folder. Note that the **examples** folder must be written exactly like that (with lower case letters).   
+Library examples must be placed in the **examples** folder. Note that the **examples** folder must be written exactly like that (with lower case letters).
 
     Servo/examples/...
 
@@ -97,7 +97,7 @@ Sketches contained inside the examples folder will be shown in the Examples menu
 
 An **extras** folder can be used by the developer to put documentation or other items to be bundled with the library. Remember that files placed inside this folder will increase the size of the library, so putting a 20MB PDF in a library that weights a few kilobytes may not be such a good idea.
 
-The content of the *extras* folder is totally ignored by the IDE; you are free to put anything inside such as supporting documentation, etc. 
+The content of the *extras* folder is totally ignored by the IDE; you are free to put anything inside such as supporting documentation, etc.
 
 ### Keywords
 
@@ -149,7 +149,7 @@ KEYWORD_TOKENTYPE | Use for | Theme property
 `LITERAL2` | ? | `editor.function.style`
 
 ##### `REFERENCE_LINK`
-This field specifies the [Arduino Language Reference](https://www.arduino.cc/reference/en) page to open via **Right Click > Find in Reference** or **Help > Find in Reference** when the cursor is on that keyword. Generally it does not make sense to define the `REFERENCE_LINK` field for 3rd party library keywords since are not likely to be in the Arduino Language Reference.
+This field specifies the [Arduino Language Reference](https://www.arduino.cc/reference/en) page to open via **Right Click > Find in Reference** or **Help > Find in Reference** when the cursor is on that keyword. Generally it does not make sense to define the `REFERENCE_LINK` field for 3rd party library keywords since they are not likely to be in the Arduino Language Reference.
 
 ##### `RSYNTAXTEXTAREA_TOKENTYPE`
 In Arduino IDE 1.6.5 and newer this field overrides `KEYWORD_TOKENTYPE`. In previous IDE versions the `RSYNTAXTEXTAREA_TOKENTYPE` field is ignored and `KEYWORD_TOKENTYPE` is used instead.
@@ -194,7 +194,7 @@ In 1.5.x+, libraries placed in the user’s sketchbook folder (in the libraries/
       // generic, non-platform specific code
     #endif
 
-Alternatively, if a library only works on certain architectures, you can provide an explicit error message (instead of allowing the compilation to fail in an difficult to understand way):
+Alternatively, if a library only works on certain architectures, you can provide an explicit error message (instead of allowing the compilation to fail in a difficult to understand way):
 
     #if defined(ARDUINO_ARCH_AVR)
       // AVR-specific code
