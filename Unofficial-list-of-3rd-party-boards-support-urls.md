@@ -176,6 +176,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **FemtoCow**: https://raw.githubusercontent.com/FemtoCow/ATTinyCore/master/Downloads/package_femtocow_attiny_index.json
   * ATTiny84, ATTiny85, ATTiny861, ATTiny167, ATTiny2313, ATTiny88
 
+* **ftDuino**: https://raw.githubusercontent.com/harbaum/ftduino/master/package_ftduino_index.json
+  * [ftDuino fischertechnik compatible controller](http://ftduino.de)
+
 * **Goldilocks 1284p**: https://raw.githubusercontent.com/feilipu/feilipu.github.io/master/package_goldilocks_index.json
   * Goldilocks 20MHz
   * Goldilocks 22.1184MHz
