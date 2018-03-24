@@ -7,7 +7,7 @@ A number of things have to happen for your Arduino code to get onto the Arduino 
 ## Pre-Processing
 
 The Arduino environment performs a few transformations to your sketch before passing it to the avr-gcc compiler:
-- All .ino files in the sketch folder (shown in the IDE as tabs with no extension) are concatenated together and the .cpp extension is added to the filename.
+- All .ino files in the sketch folder (shown in the IDE as tabs with no extension) are concatenated together, starting with the file that matches the folder name followed by the others in alphabetical order, and the .cpp extension is added to the filename.
 - If not already present, `#include <Arduino.h>` is added to the sketch. This header file (found in the core folder for the currently selected board) includes all the definitions needed for the standard Arduino core.
 - Prototypes are generated for all function definitions in .ino files that don't already have prototypes. In some rare cases prototype generation may fail for some functions. To work around this, you can provide your own prototypes for these functions.
 - `#line` directives are added to make warning or error messages reflect the original sketch layout.
