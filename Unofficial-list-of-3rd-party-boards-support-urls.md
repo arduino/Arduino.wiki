@@ -447,6 +447,13 @@ https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.js
     * Raspberry Pi 2 & 3
     * Minnowboard MAX
 
+
+* **Zoubworld core **: http://zoubworld.com/~zoubworld_Arduino/files/Release/package_Zoubworld_index.json
+  * [Zoubworld  Core](http://zoubworld.com/~zoubworld_Arduino and https://github.com/zoubata/ArduinoCore-samd)
+    * Pilo : extension I/O board for raspberry pi 
+    * Captor : captor board for robot : (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
+    * Line : line detector for robot
+
 * **XMegaForArduino project**:
 https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.json
   * Github project:  http://github.com/XMegaForArduino
