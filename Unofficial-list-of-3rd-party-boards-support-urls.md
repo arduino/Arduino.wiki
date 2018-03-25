@@ -448,7 +448,8 @@ https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.js
     * Minnowboard MAX
 
 
-* **Zoubworld core **: http://zoubworld.com/~zoubworld_Arduino/files/Release/package_Zoubworld_index.json
+* **Zoubworld core**: http://zoubworld.com/~zoubworld_Arduino/files/Release/package_Zoubworld_index.json
+  based on ATSAMC21/ATSAMC20 ATSAMD21  ATSAML22  ATSAML21 ATSAME54 32bits MCU core (ARM core CM0+ and CM4)
   * [Zoubworld  Core](http://zoubworld.com/~zoubworld_Arduino and https://github.com/zoubata/ArduinoCore-samd)
     * Pilo : extension I/O board for raspberry pi 
     * Captor : captor board for robot : (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
