@@ -133,8 +133,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **DFRobotIot**: https://raw.githubusercontent.com/DFRobot/DFRobotDuinoBoard/master/package_dfrobot_iot_mainboard.json
   * DFRobot 8266 Iot Mainboard (ESP8266)
 
-* **DFRobot ESP32 Iot**:  https://git.oschina.net/dfrobot/FireBeetle-ESP32/raw/master/package_esp32_index.json
-  * DFRobot ESP32 Iot Mainboard (Firebeetle ESP32)
+* **DFRobot ESP32 Iot**: https://git.oschina.net/dfrobot/FireBeetle-ESP32/raw/master/package_esp32_index.json
+  * DFRobot ESP32 Iot Mainboard (Firebeetle ESP32 SKU: DFR0478)
 
 * **Digistump (Official)**: http://digistump.com/package_digistump_index.json
   * Digispark (16.5MHz)
