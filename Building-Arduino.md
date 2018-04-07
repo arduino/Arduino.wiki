@@ -107,8 +107,9 @@ git config --global --edit
 
 ### Grab the code
 ```bash
-git clone https://github.com/arduino/Arduino.git
+git clone --depth 1 https://github.com/arduino/Arduino.git
 ```
+(**Note**: This only pulls the latest commit)  
 (**Note**: The download size is greater than 1GB and might hog all your bandwidth for a long while if your download speed is slow, such as a dialup connection or anything below 8mbps)  
 
 ### Build it
