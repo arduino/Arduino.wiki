@@ -274,6 +274,11 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     - [MAX32625MBED](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32625MBED.html)
 
 * **MegaCore**: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
+  * ATmega2561/V
+  * ATmega2560/V
+  * ATmega1281/V
+  * ATmega1280/V
+  * ATmega640/V
   * ATmega128/L/A
   * ATmega64/L/A
 
