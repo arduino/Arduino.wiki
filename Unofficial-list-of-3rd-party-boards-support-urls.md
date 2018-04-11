@@ -4,8 +4,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 ### List of 3rd party boards support URLs
 
-
-
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
   * Adafruit SAMD Boards (Feather M0)
@@ -24,7 +22,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Ameba**: https://github.com/Ameba8195/Arduino/raw/master/release/package_realtek.com_ameba_index.json
   * Ameba (RTL8195AM, RTL8711AM, RTL8711AF)
 
-* **Arachnid Labs** :  https://raw.githubusercontent.com/arachnidlabs/arachnidlabs-boards/master/package_arachnidlabs.com_boards_index.json
+* **Arachnid Labs**: https://raw.githubusercontent.com/arachnidlabs/arachnidlabs-boards/master/package_arachnidlabs.com_boards_index.json
   * Tsunami (http://www.arachnidlabs.com/tsunami/) Signal generator based on Arduino Leonardo (AD9838)
 
 * **Ardhat**: https://ardhat.github.io/ardhat-board-support/arduino/package_ardhat_index.json
@@ -150,7 +148,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
   * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
 
-* **Elektor**: 
+* **Elektor**
   * IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
   * IDE 1.6.5: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.5_index.json
   * Elektor.Labs [support](http://www.elektor-labs.com), [main site](http://www.elektor.com)
@@ -192,7 +190,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **HidnSeek**: http://hidnseek.github.io/hidnseek/package_hidnseek_boot_index.json
   * Main HidnSeek site: https://hidnseek.fr
-  * an ATmega328p for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
+  * An ATmega328p for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
 
 * **In-Circuit**: http://library.radino.cc/Arduino_1_8/package_radino_radino32_index.json
   * radino32 DW1000
@@ -206,7 +204,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * radino RF69
   * radino RF233
 
-* **Infineon Technologies:** https://github.com/Infineon/Assets/releases/download/current/package_infineon_index.json
+* **Infineon Technologies**: https://github.com/Infineon/Assets/releases/download/current/package_infineon_index.json
   * GitHub Project: https://github.com/Infineon/XMC-for-Arduino
   * Supported Boards:
     * [XMC 2Go](https://www.infineon.com/cms/en/product/evaluation-boards/KIT_XMC_2GO_XMC1100_V1/productType.html?productType=db3a304443537c4e01436ccecb5d154f)
@@ -215,13 +213,13 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **IntoRobot**: https://github.com/IntoRobot/IntoRobotPackages-ArduinoIDE/releases/download/1.0.0/package_intorobot_index.json
   * IntoRobot-Atom (STM32F103)
-  * IntoRobot-Neutron (STM32F411) 
-  * IntoRobot-Nut (ESP8266) 
+  * IntoRobot-Neutron (STM32F411)
+  * IntoRobot-Nut (ESP8266)
   * IntoRobot-Fig (ESP32)
 
 * **IOT2000**: https://raw.githubusercontent.com/sblyolcubal/arduino-iot2000/master/package_iot2000_index.json
   * IOT2020
-  * IOT2040 
+  * IOT2040
 
 * **IOTEAM**: https://raw.githubusercontent.com/ioteamit/ioteam-arduino-core/master/package_ioteam_index.json
   * Dustino
@@ -244,8 +242,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Laika Explorer:
     * ATmega88PA
 
-* **Lattuino**
-http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json 
+* **Lattuino**: http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * Lattuino is an Arduino implementation using an iCE40 FPGA
   * Is compatible with Arduino UNO, but with less memory
   * Web page: http://fpgalibre.sourceforge.net/Lattuino_en/index.html
@@ -254,12 +251,12 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * Support IP cores: https://github.com/FPGALibre/fpgacores
 
 * **LinkIt ONE (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_index.json
-  * MediaTek v1.0 
+  * MediaTek v1.0
 
 * **LinkIt Smart 7688 Duo (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_index.json
   * LinkIt Smart 7688 Duo(Atmega32U4)(3.3V)(8MHz)
 
-* **Macchina**: `https://macchina.cc/package_macchina_index.json`
+* **Macchina**: https://macchina.cc/package_macchina_index.json
   * [Macchina M2](https://www.macchina.cc/)
 
 * **MattairTech LLC**: https://www.mattairtech.com/software/arduino/package_MattairTech_index.json
@@ -275,7 +272,7 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * Supported Boards:
     - [MAX32620FTHR](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32620FTHR.html)
     - [MAX32625MBED](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32625MBED.html)
- 
+
 * **MegaCore**: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
   * ATmega128/L/A
   * ATmega64/L/A
@@ -305,8 +302,8 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * [All about Moteino](http://.com/moteino)
 
 * **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
-  * Navspark-GL - Arduino Compatible Development Board with GPS/GLONASS
-  * NavSpark : Arduino Compatible Development Board with GPS
+  * Navspark-GL: Arduino Compatible Development Board with GPS/GLONASS
+  * NavSpark: Arduino Compatible Development Board with GPS
 
 * **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
   * 16u2
@@ -317,7 +314,7 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * Arduino Uno HID-Bridge
   * Arduino Mega 2560 HID-Bridge
 
-* **Nordic Semiconductor nRF5 based boards:** https://sandeepmistry.github.io/arduino-nRF5/package_nRF5_boards_index.json
+* **Nordic Semiconductor nRF5 based boards**: https://sandeepmistry.github.io/arduino-nRF5/package_nRF5_boards_index.json
   * GitHub Project: https://github.com/sandeepmistry/arduino-nRF5
   * Plain nRF52 MCU Supported Boards:
     * Nordic Semiconductor nRF52 DK
@@ -339,25 +336,22 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
       * ng-beacon
       * Seeedstudio Tinyble
 
-* **OLIMEX**:  
+* **OLIMEX**:
   * **OLIMEX (AVR BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/AVR/package_olimex_avr_index.json
     * Examples for OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32u4, OLIMEXINO-NANO, etc)
     * Examples for OLIMEX AVR Digispark-like boards (OLIMEXINO-85, OLIMEXINO-85S, OLIMEXINO-85BC, FOSDEM-85, etc)
     * Libraries and examples for various OLIMEX shields and UEXT extension boards (MOD-LCD1x9, SHIELD-LCD16x2, MOD-IO2, etc)
-
   * **OLIMEX (PIC BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/PIC/package_olimex_pic_index.json
     * Examples for PIC32-PINGUINO, PIC32-PINGUINO-OTG
-    * Library and examples for OLIMEX UEXT extension board (MOD-GPS)  
+    * Library and examples for OLIMEX UEXT extension board (MOD-GPS)
     * Note: Since the tools (compiler, uploader, drivers) are from chipKIT's package you have to add their *.json file (https://github.com/chipKIT32/chipKIT-core/raw/master/package_chipkit_index.json) in the list of "Additional Boards Managers URLs" (installation of chipKIT's package is not required).
-
   * **OLIMEX (STM BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/STM/package_olimex_stm_index.json
     * Examples for OLIMEX STM32-E407
 
 * **OMC**: https://raw.githubusercontent.com/ThamesValleyReprapUserGroup/Beta-TVRRUG-Mendel90/master/Added-Documents/OMC/package_omc_index.json
   * [OMC](http://www.tvrrug.org.uk/): Open Motion Controller
 
-* **Open Panzer**: 
-https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.json
+* **Open Panzer**: https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.json
   * [TCB (Tank Control Board)](https://github.com/OpenPanzerProject/TCB) with ATmega2560 processor
 
 * **OpenTracker**: https://raw.githubusercontent.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
@@ -399,22 +393,20 @@ https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.js
       * Arduino Nano
       * Arduino Pro Micro
       * Arduino Uno
-
   * **Simba ESP**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/esp/package_simba_esp_index.json
       * ESP-01
       * ESP-12E
-
   * **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/sam/package_simba_sam_index.json
       * Arduino Due
 
-* **SODAQ AVR**: http://downloads.sodaq.net/package_sodaq_index.json
-  * SODAQ Mbili
-  * SODAQ Tatu
-
-* **SODAQ SAMD**: http://downloads.sodaq.net/package_sodaq_samd_index.json
-  * SODAQ Autonomo
-  * SODAQ ONE
-  * SODAQ ExpLoRer
+* **SODAQ**:
+  * **SODAQ AVR**: http://downloads.sodaq.net/package_sodaq_index.json
+    * SODAQ Mbili
+    * SODAQ Tatu
+  * **SODAQ SAMD**: http://downloads.sodaq.net/package_sodaq_samd_index.json
+    * SODAQ Autonomo
+    * SODAQ ONE
+    * SODAQ ExpLoRer
 
 * **SparkFun**: https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
   * AVR Boards (ATmega128RFA1 Development Board, Digital Sandbox, Fio v3, MaKey MaKey, Mega Pro (Mini) 3.3V, ProMicro 3.3V & 5V, Serial 7-Segment Display)
@@ -442,9 +434,9 @@ https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.js
   * Balanduino
 
 * **TL7788 Kit**: https://rawgit.com/hunianhang/nufront_arduino_json/master/package_tl7788_index.json
-  * TL7788 Kit v1.0.3 
+  * TL7788 Kit v1.0.3
 
-* **UDOO** https://udooboard.github.io/arduino-board-package/package_udoo_index.json
+* **UDOO**: https://udooboard.github.io/arduino-board-package/package_udoo_index.json
   * UDOO Quad/Dual
   * UDOO Neo
 
@@ -453,8 +445,7 @@ https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.js
     * Raspberry Pi 2 & 3
     * Minnowboard MAX
 
-* **XMegaForArduino project**:
-https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.json
+* **XMegaForArduino project**: https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.json
   * Github project:  http://github.com/XMegaForArduino
   * Support for several XMega processors (some may require compiler patches), more to come
   * Basic 'pins_arduino.h' files for 'standard' layouts, described in the file
@@ -471,8 +462,8 @@ https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.
   * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
 
 * **Zoubworld core**: http://zoubworld.com/~zoubworld_Arduino/files/Release/package_Zoubworld_index.json
-  based on ATSAMC21/ATSAMC20 ATSAMD21  ATSAML22  ATSAML21 ATSAME54 32bits MCU core (ARM core CM0+ and CM4)
+  * based on ATSAMC21/ATSAMC20 ATSAMD21  ATSAML22  ATSAML21 ATSAME54 32bits MCU core (ARM core CM0+ and CM4)
   * [Zoubworld  Core](http://zoubworld.com/~zoubworld_Arduino and https://github.com/zoubata/ArduinoCore-samd)
-    * Pilo : extension I/O board for raspberry pi 
+    * Pilo : extension I/O board for raspberry pi
     * Captor : captor board for robot : (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
     * Line : line detector for robot
