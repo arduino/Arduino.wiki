@@ -450,6 +450,19 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * Raspberry Pi 2 & 3
     * Minnowboard MAX
 
+* **wirino**: https://per1234.github.io/wirino/package_per1234_wirino_index.json
+  * GitHub repository: https://github.com/per1234/wirino
+  * Boards:
+    * Wiring S
+    * Wiring S with Play Shield
+    * Wiring V1.0
+    * Wiring Mini V1.0
+    * Wiring V1.1 ATmega1281
+    * Wiring V1.1 ATmega2561
+  * Dependencies:
+    * MightyCore: https://mcudude.github.io/MightyCore/package_MCUdude_MightyCore_index.json
+    * MegaCore: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
+
 * **XMegaForArduino project**: https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.json
   * Github project:  http://github.com/XMegaForArduino
   * Support for several XMega processors (some may require compiler patches), more to come
