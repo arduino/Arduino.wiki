@@ -63,11 +63,11 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **ATtiny**: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
   * ATtiny45 / ATtiny85 and ATtiny44 / ATtiny84 support
 
-* **ATtiny**: http://drazzy.com/package_drazzy.com_index.json
+* **ATtinyCore**: http://drazzy.com/package_drazzy.com_index.json
   * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
   * ATtiny441/841, 1634, 828 (optiboot support on 841/1634/828)
 
-* **avdweb**: https://raw.githubusercontent.com/avandalen/SAM15x15/master/package_avdweb_nl_index.json
+* **avdweb**: https://raw.githubusercontent.com//SAM15x15/master/package_avdweb_nl_index.json
   * [SAM 15x15](http://www.avdweb.nl/arduino/samd21/sam-15x15.html): Arduino Zero compatible board
 
 * **avr_boot**: https://zevero.github.io/avr_boot/package_zevero_avr_boot_index.json
@@ -194,10 +194,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Main HidnSeek site: https://hidnseek.fr
   * an ATmega328p for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
 
-* **Iteaduino Lite**: https://raw.githubusercontent.com/udif/ITEADSW_Iteaduino-Lite-HSP/master/package/package_iteaduino_lite_index.json
-  * [Iteaduino Lite](https://www.itead.cc/wiki/Iteaduino_Lite) is a cheap Arduino clone (no longer sold), which is based on an ATMega88 chip clone called LGT8F88A.
-  * This package is fork of the original Itead github repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
-
 * **In-Circuit**: http://library.radino.cc/Arduino_1_8/package_radino_radino32_index.json
   * radino32 DW1000
   * radino32 SX1272
@@ -230,6 +226,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **IOTEAM**: https://raw.githubusercontent.com/ioteamit/ioteam-arduino-core/master/package_ioteam_index.json
   * Dustino
 
+* **Iteaduino Lite**: https://raw.githubusercontent.com/udif/ITEADSW_Iteaduino-Lite-HSP/master/package/package_iteaduino_lite_index.json
+  * [Iteaduino Lite](https://www.itead.cc/wiki/Iteaduino_Lite) is a cheap Arduino clone (no longer sold), which is based on an ATMega88 chip clone called LGT8F88A.
+  * This package is fork of the original Itead github repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
+
 * **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
   * Sanguino
 
@@ -239,9 +239,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Konekt forums: https://community.konekt.io
   * Konekt GitHub: https://github.com/konektlabs
   * Tutorial: https://content.konekt.io/tutorials/hardware/konekt-dash/getting-started/
-
-* **LinkIt ONE (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_index.json
-  * MediaTek v1.0 
 
 * **Laika**: https://raw.githubusercontent.com/eightdog/laika_arduino/master/IDE_Board_Manager/package_project_laika.com_index.json
   * Laika Explorer:
@@ -256,13 +253,11 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * Lattuino IP and API: https://github.com/INTI-CMNB/Lattuino_IP_Core
   * Support IP cores: https://github.com/FPGALibre/fpgacores
 
+* **LinkIt ONE (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_index.json
+  * MediaTek v1.0 
+
 * **LinkIt Smart 7688 Duo (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_index.json
   * LinkIt Smart 7688 Duo(Atmega32U4)(3.3V)(8MHz)
-
-* ** (Official)**: https://.github.io/MoteinoCore/package__index.json
-  * Moteino (16MHz)
-  * MoteinoMEGA (16 MHz)
-  * [All about Moteino](http://.com/moteino)
 
 * **Macchina**: `https://macchina.cc/package_macchina_index.json`
   * [Macchina M2](https://www.macchina.cc/)
@@ -281,6 +276,10 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
     - [MAX32620FTHR](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32620FTHR.html)
     - [MAX32625MBED](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32625MBED.html)
  
+* **MegaCore**: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
+  * ATmega128/L/A
+  * ATmega64/L/A
+
 * **MicroCore**: https://mcudude.github.io/MicroCore/package_MCUdude_MicroCore_index.json
   * ATtiny13
 
@@ -300,9 +299,10 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
   * ATmega48/P/PA/A
   * ATmega8
 
-* **MegaCore**: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
-  * ATmega128/L/A
-  * ATmega64/L/A
+* **Moteino (Official)**: https://.github.io/MoteinoCore/package__index.json
+  * Moteino (16MHz)
+  * MoteinoMEGA (16 MHz)
+  * [All about Moteino](http://.com/moteino)
 
 * **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
   * Navspark-GL - Arduino Compatible Development Board with GPS/GLONASS
@@ -356,12 +356,12 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
 * **OMC**: https://raw.githubusercontent.com/ThamesValleyReprapUserGroup/Beta-TVRRUG-Mendel90/master/Added-Documents/OMC/package_omc_index.json
   * [OMC](http://www.tvrrug.org.uk/): Open Motion Controller
 
-* **OpenTracker**: https://raw.githubusercontent.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
-  * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
-
 * **Open Panzer**: 
 https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.json
   * [TCB (Tank Control Board)](https://github.com/OpenPanzerProject/TCB) with ATmega2560 processor
+
+* **OpenTracker**: https://raw.githubusercontent.com/geolink/opentracker-arduino-board/master/package_opentracker_index.json
+  * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
 
 * **panStamp**: http://panstamp.org/arduino/package_panstamp_index.json
   * [panStamp AVR](http://www.panstamp.com/product/panstamp-avr/) w/ Atmega328p
@@ -400,12 +400,12 @@ https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.js
       * Arduino Pro Micro
       * Arduino Uno
 
-  * **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/sam/package_simba_sam_index.json
-      * Arduino Due
-
   * **Simba ESP**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/esp/package_simba_esp_index.json
       * ESP-01
       * ESP-12E
+
+  * **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/sam/package_simba_sam_index.json
+      * Arduino Due
 
 * **SODAQ AVR**: http://downloads.sodaq.net/package_sodaq_index.json
   * SODAQ Mbili
@@ -453,14 +453,6 @@ https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.js
     * Raspberry Pi 2 & 3
     * Minnowboard MAX
 
-
-* **Zoubworld core**: http://zoubworld.com/~zoubworld_Arduino/files/Release/package_Zoubworld_index.json
-  based on ATSAMC21/ATSAMC20 ATSAMD21  ATSAML22  ATSAML21 ATSAME54 32bits MCU core (ARM core CM0+ and CM4)
-  * [Zoubworld  Core](http://zoubworld.com/~zoubworld_Arduino and https://github.com/zoubata/ArduinoCore-samd)
-    * Pilo : extension I/O board for raspberry pi 
-    * Captor : captor board for robot : (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
-    * Line : line detector for robot
-
 * **XMegaForArduino project**:
 https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.json
   * Github project:  http://github.com/XMegaForArduino
@@ -477,3 +469,10 @@ https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.
   * Advanced interrupt handling support (basically ANY pin can be an interrupt).
   * Advanced pin settings include pull up, pull down, on both input and output
   * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
+
+* **Zoubworld core**: http://zoubworld.com/~zoubworld_Arduino/files/Release/package_Zoubworld_index.json
+  based on ATSAMC21/ATSAMC20 ATSAMD21  ATSAML22  ATSAML21 ATSAME54 32bits MCU core (ARM core CM0+ and CM4)
+  * [Zoubworld  Core](http://zoubworld.com/~zoubworld_Arduino and https://github.com/zoubata/ArduinoCore-samd)
+    * Pilo : extension I/O board for raspberry pi 
+    * Captor : captor board for robot : (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
+    * Line : line detector for robot
