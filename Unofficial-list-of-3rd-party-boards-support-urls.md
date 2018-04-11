@@ -4,7 +4,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 ### List of 3rd party boards support URLs
 
-<!-- Please add your entry in alphabetical order -->
+
 
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
@@ -18,7 +18,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Akafuino L
   * Akafugu Nixie Clock
 
-* **Alorium**: https://raw.githubusercontent.com/AloriumTechnology/Arduino_Boards/master/package_aloriumtech_index.json
+* **Alorium**: https://raw.githubusercontent.com//Arduino_Boards/master/package_aloriumtech_index.json
   * [XLR8](http://www.aloriumtech.com/): FPGA accelerated AVR compatible Boards
 
 * **Ameba**: https://github.com/Ameba8195/Arduino/raw/master/release/package_realtek.com_ameba_index.json
@@ -111,8 +111,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ITEAD Studio IBoard
   * LilyPad Arduino
   * LilyPad Arduino USB
-  * LowPowerLab Moteino
-  * LowPowerLab Moteino Mega
+  *  Moteino
+  *  Moteino Mega
   * Pinoccio Scout
   * Microduino-Core
   * Microduino-Core32u4
@@ -259,10 +259,10 @@ http://fpgalibre.sf.net/Lattuino/package_lattuino_index.json
 * **LinkIt Smart 7688 Duo (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_index.json
   * LinkIt Smart 7688 Duo(Atmega32U4)(3.3V)(8MHz)
 
-* **LowPowerLab (Official)**: https://lowpowerlab.github.io/MoteinoCore/package_LowPowerLab_index.json
+* ** (Official)**: https://.github.io/MoteinoCore/package__index.json
   * Moteino (16MHz)
   * MoteinoMEGA (16 MHz)
-  * [All about Moteino](http://lowpowerlab.com/moteino)
+  * [All about Moteino](http://.com/moteino)
 
 * **Macchina**: `https://macchina.cc/package_macchina_index.json`
   * [Macchina M2](https://www.macchina.cc/)
