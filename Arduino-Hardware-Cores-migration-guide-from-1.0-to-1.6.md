@@ -133,4 +133,4 @@ If your board doesn't have a unique VID/PID (e.g. because you're using an FTDI c
 You should now be able to run Arduino 1.5.8 or 1.6.x, upload to your board, burn the bootloader, and have the board automatically detected and its name listed in the serial port menu (assuming it has a unique USB VID/PID).
 
 For more information, see the [Arduino IDE 1.5 3rd party Hardware specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification).
-If you have any problems, please [open an issue on GitHub](https://github.com/arduino/Arduino/issues/new).
+If you discover any bugs, please [open an issue on GitHub](https://github.com/arduino/Arduino/blob/master/CONTRIBUTING.md).
