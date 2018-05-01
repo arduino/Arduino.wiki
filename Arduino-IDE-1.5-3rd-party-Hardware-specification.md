@@ -131,7 +131,7 @@ The recipe can be built concatenating the following properties set by the IDE:
 
     {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {object_file}              - the object file to include in the archive
-    {archive_file}             - the name of the resulting archive (ex. "core.a")
+    {archive_file_path}        - fully qualified archive file (ex. {build.path}/{archive_file})
 
 For example, Arduino provides the following for AVR:
 
@@ -141,7 +141,7 @@ For example, Arduino provides the following for AVR:
     [......]
     
     ## Create archives
-    recipe.ar.pattern="{compiler.path}{compiler.ar.cmd}" {compiler.ar.flags} "{build.path}/{archive_file}" "{object_file}"
+    recipe.ar.pattern="{compiler.path}{compiler.ar.cmd}" {compiler.ar.flags} "{archive_file_path}" "{object_file}"
 
 ### Recipes for linking
 
@@ -151,7 +151,7 @@ The recipe can be built concatenating the following properties set by the IDE:
 
     {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {object_files}             - the list of object files to include in the archive ("file1.o file2.o ....")
-    {archive_file}             - the name of the core archive file (ex. "core.a")
+    {{archive_file_path}       - fully qualified archive file 
 
 For example the following is used for AVR:
 
@@ -161,7 +161,7 @@ For example the following is used for AVR:
     [......]
     
     ## Combine gc-sections, archives, and objects
-    recipe.c.combine.pattern="{compiler.path}{compiler.c.elf.cmd}" {compiler.c.elf.flags} -mmcu={build.mcu} -o "{build.path}/{build.project_name}.elf" {object_files} "{build.path}/{archive_file}" "-L{build.path}" -lm
+    recipe.c.combine.pattern="{compiler.path}{compiler.c.elf.cmd}" {compiler.c.elf.flags} -mmcu={build.mcu} -o "{build.path}/{build.project_name}.elf" {object_files} "{archive_file_path}" "-L{build.path}" -lm
 
 ### Recipes for extraction of executable files and other binary data
 
