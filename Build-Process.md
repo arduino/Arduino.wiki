@@ -22,11 +22,11 @@ The include path includes:
 - The board's variant folder (as specified by the `build.variant` property in boards.txt for the selected board)
 - The core folder (as specified by the `build.core` property in boards.txt for the selected board)
 - The avr include directory (`hardware/tools/avr/avr/include/`)
-- `libraries/` sub-folder of the Arduino IDE installation folder
-- `libraries/` sub-folder of the hardware package of the currently selected board
-- `libraries/` sub-folder of the sketchbook
+- `libraries/{librarydir}` sub-folder of the Arduino IDE installation folder where library lives
+- `libraries/{librarydir}` sub-folder of the hardware package of the currently selected board where library lives
+- `libraries/{librarydir}` sub-folder of the sketchbook where library lives
 
-For information on the allowed library sub-folder stucture see https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#source-code.
+For information on the allowed library sub-folder structure see https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#source-code.
 
 The sketch is built in a temporary directory in the system-wide temporary directory (e.g. /tmp on Linux).
 
