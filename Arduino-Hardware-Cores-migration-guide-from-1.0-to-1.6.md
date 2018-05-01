@@ -1,10 +1,8 @@
-
-
 Arduino 1.6 is the stable release of the changes that have been made and tested through the Arduino 1.5.x series (and which have been stable for a while now). These changes greatly increased the flexibility of the Arduino IDE, allowing it to support boards with different microcontroller architectures, different tool-chains, and different build and upload processes. The third-party hardware support in Arduino 1.6 is the same as that in the last few Arduino 1.5.x versions and should remain stable for the foreseeable future (apart from small, backwards-compatible additions to extend its flexibility).
 
 This tutorial provides a list of useful hints to migrate hardware cores for Arduino 1.0.x to a format suitable for the new Arduino IDE 1.5.x/1.6.x. (See also the [full specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification) of the Arduino 1.5.x / 1.6.x third-party hardware format.).
 
-We'll use as an example the core for [Sparkfun 32u4 boards](https://github.com/sparkfun/SF32u4_boards/tree/pre-1.6) and, step by step, we'll transform it into a core for the latest Arduino IDE 1.5.x/1.6.x.
+We'll use as an example the core for [Sparkfun 32u4 boards](https://github.com/sparkfun/SF32u4_boards/tree/pre-1.6) and, step by step, transform it into a core for the latest Arduino IDE 1.5.x/1.6.x.
 
 ## Starting situation
 
@@ -25,8 +23,8 @@ Therefore we must move the core files inside a folder structure where the first 
 
     sparkfun/avr/boards.txt
     sparkfun/avr/bootloaders/caterina/… 
-    sparkfun/avr/driver/… 
-    sparkfun/avr/signed_driver/… 
+    sparkfun/avr/driver/…
+    sparkfun/avr/signed_driver/…
     sparkfun/avr/variants/promicro/pins_arduino.h
     sparkfun/avr/variants/minibench/pins_arduino.h
     sparkfun/avr/README.md
@@ -52,10 +50,10 @@ The IDE is telling us that we didn't define Board IDs. These identifiers are use
     ...
     minibench.build.board=AVR_MINIBENCH
 
-### Step 3: Add build definitions for USB Device stack (only for Atmega32u4 based boards)
+### Step 3: Add build definitions for USB Device stack (only for ATmega32U4 based boards)
 
-If we try to build a sketch now, we may get some errors related to USB VID/PID if the board is based on a Atmega32u4 CPU.
-The Arduino USB Stack for AVR has had a number of improvements over the last year and now needs an explicit declaration for USB Product and USB Manufacturer strings. This is accomplished by adding the following lines in file `boards.txt`:
+If we try to build a sketch now, we may get some errors related to USB VID/PID if the board is based on a ATmega32U4 CPU.
+The Arduino USB Stack for AVR has had a number of improvements over the last year and now needs an explicit declaration for USB Product and USB Manufacturer strings. This is accomplished by adding the following lines in `boards.txt`:
 
     promicro16.build.usb_product="ProMicro 16"
     promicro16.build.usb_manufacturer="Sparkfun"
@@ -70,11 +68,11 @@ The complete build section related to USB now looks like:
     promicro16.build.usb_manufacturer="Sparkfun"
     promicro16.build.extra_flags={build.usb_flags}
 
-For the curious the current `build.usb_flags` line is defined in the Arduino's AVR `platform.txt` file as:
+For the curious, the current `build.usb_flags` line is defined in the Arduino AVR Boards `platform.txt` file as:
 
     build.usb_flags=-DUSB_VID={build.vid} -DUSB_PID={build.pid} '-DUSB_MANUFACTURER={build.usb_manufacturer}' '-DUSB_PRODUCT={build.usb_product}'
 
-### Step 4: Add tools for "upload" and "burn bootloader"
+### Step 4: Add tools for "Upload" and "Burn Bootloader"
 
 The next step is uploading. If we try to upload or burn bootloader now we get the following error:
 
@@ -84,7 +82,7 @@ or
 
     Error while burning bootloader: missing 'bootloader.tool' configuration parameter
 
-The `upload.tool` and `bootloader.tool` keys are missing from our configuration. (In Arduino 1.0.x, the same tool, `avrdude`, was used for all boards, so there was no need to specify the tool in the `boards.txt` file). For AVR boards this is a very simple fix, since we use only `avrdude`, just add the following lines to file `boards.txt`:
+The `upload.tool` and `bootloader.tool` keys are missing from our configuration. (In Arduino 1.0.x, the same tool, `avrdude`, was used for all boards, so there was no need to specify the tool in the `boards.txt` file). For AVR boards this is a very simple fix, since we use only `avrdude`. Just add the following lines to file `boards.txt`:
 
     promicro16.upload.tool=arduino:avrdude
     ...
@@ -104,7 +102,7 @@ into a single:
 
      promicro16.bootloader.file=caterina/Caterina-promicro16.hex
 
-But there is more: Arduino IDE 1.0 used to check if `bootloader.path` contains the word "`caterina`" to perform a special 1200 bps-touch operation on the serial port before uploading the sketch. This is a special feature needed only by Arduino Leonardo (mega32u4) or derivative boards, and was a dirty hack.
+But there is more: Arduino IDE 1.0 used to check if `bootloader.path` contains the word "`caterina`" to perform a special 1200 bps-touch operation on the serial port before uploading the sketch. This is a special feature needed only by Arduino Leonardo (ATmega32U4) or derivative boards, and was a dirty hack.
 IDE 1.5 removed the hack by explicitly specifying that the 1200bps touch is needed using the following configuration keys:
 
      promicro16.upload.use_1200bps_touch=true
@@ -112,7 +110,7 @@ IDE 1.5 removed the hack by explicitly specifying that the 1200bps touch is need
 
 The `upload.use_1200bps_touch` key tells the IDE to open the user-selected serial port at 1200 baud, and then close it, before attempting an upload. The `upload.wait_for_upload_port` tells the IDE to wait for a new serial port to appear before uploading, and to upload to that new port. If both are enabled, the 1200bps touch happens first. Some USB based boards may need only one feature and not both: it's perfectly legit to set one of them to `false`.
 
-### Step 6: Add USB identifiers for Port List menu
+### Step 6: Add USB identifiers for Port menu
 
 This a very nice feature of the new Arduino IDE: it detects automatically the board connected to each serial port and shows the name of the board in front of each port listed in the ports menu.
 To make this work we need only to list the USB PID/VID associated with the board:
@@ -121,7 +119,7 @@ To make this work we need only to list the USB PID/VID associated with the board
     promicro16.pid.0=0x9206
 
 And that's it!
-Some boards may have different vid/pid depending on their state (for example the Arduino Leonardo shows a different PID while in bootloader mode), in this case we can specify all the VID/PID pairs by incrementing the last number `0`, for example the Leonardo board has the following configuration:
+Some boards may have different VID/PID depending on their state (for example the Arduino Leonardo shows a different PID while in bootloader mode), in this case we can specify all the VID/PID pairs by incrementing the last number `0`, for example the Leonardo board has the following configuration:
 
     leonardo.vid.0=0x2341
     leonardo.pid.0=0x0036
@@ -130,10 +128,9 @@ Some boards may have different vid/pid depending on their state (for example the
 
 If your board doesn't have a unique VID/PID (e.g. because you're using an FTDI chip with a shared VID/PID) you shouldn't include it here.
 
-### Step 7. Verify Everything is Working
+### Step 7. Verify everything is working
 
-You should now be able to run Arduino 1.5.8 or 1.6.x, upload to your board, burn the bootloader, and have the board automatically detected and its name listed in the serial port menu (assuming it has a unique USB VID/PID). 
+You should now be able to run Arduino 1.5.8 or 1.6.x, upload to your board, burn the bootloader, and have the board automatically detected and its name listed in the serial port menu (assuming it has a unique USB VID/PID).
 
-For more information, see the [third-party hardware specification for Arduino 1.5.x and 1.6.x](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification).
-If you have any problems, please [open an issue on github](https://github.com/arduino/Arduino/issues/new)
-
+For more information, see the [Arduino IDE 1.5 3rd party Hardware specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification).
+If you have any problems, please [open an issue on GitHub](https://github.com/arduino/Arduino/issues/new).
