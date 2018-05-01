@@ -1,4 +1,4 @@
-Starting from version 1.6.4 the Boards Manager of the Arduino IDE can be used to automatically install support for **3rd party hardware** by simply entering an URL in the File > Preferences dialog. The URL must be provided by the 3rd party hardware producer and should point to a JSON file that contains an index of the boards available to install and the location of the installation archives. Boards Manager also allows easy updates of installed Boards when new versions are released.
+Starting from version 1.6.4 the Boards Manager of the Arduino IDE can be used to automatically install support for **3rd party hardware** by simply entering an URL in the **File > Preferences** dialog. The URL must be provided by the 3rd party hardware producer and should point to a JSON file that contains an index of the boards available to install and the location of the installation archives. Boards Manager also allows easy updates of installed Boards when new versions are released.
 
 ## Naming of the JSON index file
 
@@ -6,8 +6,8 @@ The IDE may use many different index files coming from different vendors, so eac
 
 `package_YOURNAME_PACKAGENAME_index.json`
 
-The prefix `package_` and the postfix `_index.json` are **mandatory** (otherwise the index file is not recognised by the IDE) while the choice of `YOURNAME_PACKAGENAME` is left to packager.
-We suggest to use a domain name owned by the packager for example:
+The prefix `package_` and the postfix `_index.json` are **mandatory** (otherwise the index file is not recognised by the IDE) while the choice of `YOURNAME_PACKAGENAME` is left to the packager.
+We suggest using a domain name owned by the packager. For example:
 
 `package_arduino.cc_index.json`
 
@@ -57,8 +57,8 @@ The root of the JSON index is an array of `packages`:
 
 The metadata fields are:
 
-* `name`: the folder used for the installed cores. It must match the first level folder as explained on the [3rd party cores specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification#hardware-folders-structure) (it's called vendor folder)
-* `maintainer`: the extended name of the vendor that is displayed on the GUI of the Boards Manager
+* `name`: the folder used for the installed cores. The [vendor folder](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification#hardware-folders-structure) name of the installed package is determined by this field
+* `maintainer`: the extended name of the vendor that is displayed on the Boards Manager GUI
 * `websiteURL`: the URL to the vendor's website, appears on the Boards Manager as a "More info" link
 * `email`: the email of the vendor/maintainer
 
@@ -76,7 +76,7 @@ Each tool describes a binary distribution of a command line tool. A tool can be:
 
 basically anything that can run on the user's host PC and do something useful.
 
-For example Arduino uses two command line tools for the AVR boards: avr-gcc (the compiler) and avrdude (the uploader).
+For example, Arduino uses two command line tools for the AVR boards: avr-gcc (the compiler) and avrdude (the uploader).
 
 Tools are mapped as JSON in this way:
 
@@ -134,14 +134,14 @@ Each tool version may come in different build flavours for different OS. Each fl
 * Windows (`i686-mingw32`),
 * Mac (`i386-apple-darwin11`)
 
-The IDE will take care to install the right flavour based on the `host` value, or fail if a needed flavour is missing.  
-Note that the ide does not use this information to select the toolchain during verify.If you want the ide to use this specific version you should use the notation {runtime.tools.TOOLNAME-VERSION.path} in the platform.txt.
+The IDE will take care to install the right flavour based on the `host` value, or fail if a needed flavour is missing. \
+Note that the IDE does not use this information to select the toolchain during verify. If you want the IDE to use this specific version you should use the notation {runtime.tools.TOOLNAME-VERSION.path} in the platform.txt.
 
 The other fields are:
 * `url`: the download URL of the tool's archive
 * `archiveFileName`: the name of the file saved to disk after the download (some web servers don't provide the filename through the HTTP request)
 * `size`: the size of the archive in bytes
-* `checksum`: the checksum of the archive, this is used to check if the file has been corrupted. The format is `ALGORITHM:CHECKSUM`, currently `MD5`, `SHA-1`,`SHA-256` algorithm are supported, we recommend `SHA-256`.  On *nix or MacOSX you may be able to use the command `shasum -a 256 filename` to generate SHA-256 checksums. There are many free options for Windows including md5deep, there are also online utilities for generating checksums.
+* `checksum`: the checksum of the archive, used to check if the file has been corrupted. The format is `ALGORITHM:CHECKSUM`, currently `MD5`, `SHA-1`,`SHA-256` algorithm are supported, we recommend `SHA-256`.  On *nix or MacOSX you may be able to use the command `shasum -a 256 filename` to generate SHA-256 checksums. There are many free options for Windows including md5deep, there are also online utilities for generating checksums.
 
 ##### How a tool's path is determined in platform.txt
 
@@ -187,8 +187,8 @@ Finally, let's see how `PLATFORMS` are made.
 ```
 
 Each PLATFORM describes a core for a specific architecture. The fields needed are:
-* `name`: the extended name of the platform that is displayed on the GUI
-* `architecture`: is the architecture of the plaftorm (avr, sam, etc...). It must match the architecture of the core as explained in the [3rd party cores specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification#hardware-folders-structure)
+* `name`: the extended name of the platform that is displayed on the Boards Manager GUI
+* `architecture`: is the architecture of the plaftorm (avr, sam, etc...). It must match the architecture of the core as explained in the [3rd party cores specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification#hardware-folders-structure)
 * `version`: the version of the platform.
 * `category`: this field is reserved, a 3rd party core must set it to `Contributed`
 * `help`/`online`: is a URL that is displayed on the Boards Manager as an "Online Help" link
@@ -289,7 +289,9 @@ Here is the Boards Manager entry created by the example:
 
 ## Installation archive structure
 
-The installation archives contain the Board support files. Supported formats are .zip, .tar.bz2, and .tar.gz. The folder structure of the core archive is slightly different from the standard manually installed Arduino 1.5+ compatible hardware folder structure. You must remove the architecture folder(e.g., avr or arm), moving all the files and folders within the architecture folder up a level. 
+The installation archives contain the Board support files. Supported formats are .zip, .tar.bz2, and .tar.gz.
+
+The folder structure of the core archive is slightly different from the standard manually installed Arduino 1.5+ compatible hardware folder structure. You must remove the architecture folder(e.g., `avr` or `arm`), moving all the files and folders within the architecture folder up a level.
 
 ***
 
