@@ -114,7 +114,9 @@ git clone --depth 1 https://github.com/arduino/Arduino.git
 
 ### Build it
 Use the command line:
-Note: cd the path to build folder. Do not copy what is written next to the cd below.
+
+(**Note**: cd the path to build folder. Do not copy what is written next to the cd below.
+) 
 
 ```bash
 cd /path/to/arduino/build
