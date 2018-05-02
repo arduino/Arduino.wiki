@@ -1,4 +1,4 @@
-Please note that this page has been migrated from google code and has to be updated
+Please note that this page has been migrated from Google Code and has to be updated
 
 Principles and processes for the development of the Arduino software
 
@@ -24,13 +24,13 @@ There are many ways to contribute to the Arduino development.  Please read the f
 
 # Reporting Bugs
 
-If you've found a bug in the Arduino software, please add it to the [issue tracker](https://github.com/arduino/Arduino/issues).  The more specific you can be about the steps that lead to the problem, the better.  If the bug occurs in an Arduino sketch, try to find a minimal, self-contained piece of code that demonstrates the problem (and attach it).  
+If you've found a bug in the Arduino software, please add it to the [issue tracker](https://github.com/arduino/Arduino/issues).  The more specific you can be about the steps that lead to the problem, the better.  If the bug occurs in an Arduino sketch, try to find a minimal, self-contained piece of code that demonstrates the problem (and attach it).
 
 If a bug has been reported in the forums, feel free to copy it into the issue tracker.  Summarize the issue and link to the original forum posting.
 
 # Submitting Patches
 
-When submitting patches, address a single issue.  Bug fixes should be kept separate from optimizations (which tend to be of lower priority) and API changes (which should be discussed before inclusion).  Match the indentation and style of the rest of the file.  Resist the temptation to rewrite an entire module while fixing a bug.  Don't make unrelated formatting changes elsewhere in the code.  Don't include a commented-out version of the previous version of the code.  Don't add a comment with your name and the date of changes.  The more changes you include in a patch, the more difficult it is to review and the less likely it is to be applied.  
+When submitting patches, address a single issue.  Bug fixes should be kept separate from optimizations (which tend to be of lower priority) and API changes (which should be discussed before inclusion).  Match the indentation and style of the rest of the file.  Resist the temptation to rewrite an entire module while fixing a bug.  Don't make unrelated formatting changes elsewhere in the code.  Don't include a commented-out version of the previous version of the code.  Don't add a comment with your name and the date of changes.  The more changes you include in a patch, the more difficult it is to review and the less likely it is to be applied.
 
 Please note that the Arduino core libraries support many boards and processors. When fixing or adding functionality for one of them, it's easy to break something on the others. Please test your changes on as many processors as possible. Even if you don't have a particular board, try compiling your patch for it to make sure that you haven't introduced any errors.
 
@@ -40,7 +40,7 @@ Optimization tends to be a lower priority than bug fixes or new features, althou
 
 # Proposing Design Changes
 
-Design changes (to the Arduino environment or core libraries) should be discussed on the developers mailing list.  Include use cases for the proposed change; these provide context and rationale.  Please discuss proposed changes before spending lots of time implementing them; it's much easier to adjust the design before the code is written.  We're unlikely to include changes we don't agree with, regardless of how much work you've put into them.  
+Design changes (to the Arduino environment or core libraries) should be discussed on the developers mailing list.  Include use cases for the proposed change; these provide context and rationale.  Please discuss proposed changes before spending lots of time implementing them; it's much easier to adjust the design before the code is written.  We're unlikely to include changes we don't agree with, regardless of how much work you've put into them.
 
 # Writing Libraries
 
