@@ -151,7 +151,7 @@ The recipe can be built concatenating the following properties set by the IDE:
 
     {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {object_files}             - the list of object files to include in the archive ("file1.o file2.o ....")
-    {{archive_file_path}       - fully qualified archive file
+    {archive_file_path}        - fully qualified archive file
 
 For example the following is used for AVR:
 
@@ -188,8 +188,7 @@ A full example for the AVR platform can be:
 
 ### Recipes to compute binary sketch size
 
-At the end of the build the Arduino IDE shows the final binary sketch size to the user. The size is
-calculated using the recipe **recipe.size.pattern**. The output of the command executed using the recipe is parsed through the regular expression set in the property **recipe.size.regex**. The regular expression must match the sketch size.
+At the end of the build the Arduino IDE shows the final binary sketch size to the user. The size is calculated using the recipe **recipe.size.pattern**. The output of the command executed using the recipe is parsed through the regular expression set in the property **recipe.size.regex**. The regular expression must match the sketch size.
 
 For AVR we have:
 
@@ -256,7 +255,7 @@ Note that all the relevant keys start with the board ID **uno.xxxxx**.
 
 The **uno.name** property contains the name of the board shown in the Board menu of the Arduino IDE.
 
-The **uno.build.board** property is used to set a compile-time variable **ARDUINO_{build.board}** to allow use of conditional code between #ifdefs. The Arduino IDE automatically generates a **build.board** value if not defined. In this case the variable defined at compile time will be ARDUINO_AVR_UNO.
+The **uno.build.board** property is used to set a compile-time variable **ARDUINO_{build.board}** to allow use of conditional code between `#ifdef`s. The Arduino IDE automatically generates a **build.board** value if not defined. In this case the variable defined at compile time will be `ARDUINO_AVR_UNO`.
 
 The other properties will override the corresponding global properties of the IDE when the user selects the board. These properties will be globally available, in other configuration files too, without the board ID prefix:
 
@@ -288,7 +287,7 @@ The board's property **build.core** is used by the Arduino IDE to find the core 
 
     uno.build.core=arduino
 
-or if the RTOS core is needed to:
+or if the RTOS core is needed, to:
 
     uno.build.core=rtos
 
@@ -296,16 +295,16 @@ In any case the contents of the selected core folder are compiled and the core f
 
 ## Core Variants
 
-Sometime a board needs some tweaking on default core configuration (different pin mapping is a typical example). A core variant folder is an additional folder that is compiled together with the core and allows to easily add specific configurations.
+Sometimes a board needs some tweaking on default core configuration (different pin mapping is a typical example). A core variant folder is an additional folder that is compiled together with the core and allows to easily add specific configurations.
 
-Variants must be placed inside the **variant** folder in the current architecture.
-For example Arduino AVR uses:
+Variants must be placed inside the **variants** folder in the current architecture.
+For example, Arduino AVR Boards uses:
 
     hardware/arduino/avr/cores               - Core folder for "avr" architecture, "arduino" package
     hardware/arduino/avr/cores/arduino       - The Arduino core
-    hardware/arduino/avr/variant/            - Variant folder for "avr" architecture, "arduino" package
-    hardware/arduino/avr/variant/standard    - mega328 based variants
-    hardware/arduino/avr/variant/leonardo    - mega32u4 based variants
+    hardware/arduino/avr/variants/           - Variant folder for "avr" architecture, "arduino" package
+    hardware/arduino/avr/variants/standard   - ATmega328 based variants
+    hardware/arduino/avr/variants/leonardo   - ATmega32U4 based variants
 
 In this example, the Arduino Uno board needs the *standard* variant so the **build.variant** property is set to *standard*:
 
@@ -314,7 +313,7 @@ In this example, the Arduino Uno board needs the *standard* variant so the **bui
     uno.build.variant=standard
     [.....]
 
-instead the Arduino Leonardo board needs the *leonardo* variant:
+instead, the Arduino Leonardo board needs the *leonardo* variant:
 
     [.....]
     leonardo.build.core=arduino
@@ -322,7 +321,7 @@ instead the Arduino Leonardo board needs the *leonardo* variant:
     [.....]
 
 In the example above, both Uno and Leonardo share the same core but use different variants. \
-In any case the contents of the selected variant folder path is added to the include search path and its contents are compiled and linked with the sketch.
+In any case, the contents of the selected variant folder path is added to the include search path and its contents are compiled and linked with the sketch.
 
 The parameter **build.variant.path** is automatically found by the IDE.
 
@@ -365,7 +364,7 @@ The Arduino IDE makes the tool configuration properties available globally witho
 
 ### Verbose parameter
 
-It is possible for the user to enable verbosity from Arduino IDE preferences panel. This preference is transferred to the command line by the IDE using the **ACTION.verbose** property (where ACTION is the action we are considering). \
+It is possible for the user to enable verbosity from the Arduino IDE's Preferences panel. This preference is transferred to the command line by the IDE using the **ACTION.verbose** property (where ACTION is the action we are considering). \
 When the verbose mode is enabled the **tools.TOOL_ID.ACTION.params.verbose** property is copied into **ACTION.verbose**. When the verbose mode is disabled, the **tools.TOOL_ID.ACTION.params.quiet** property is copied into **ACTION.verbose**. Confused? Maybe an example will clear things:
 
     tools.avrdude.upload.params.verbose=-v -v -v -v
@@ -382,7 +381,7 @@ If the user didn't enable verbose mode, the **{upload.params.quiet}** is used in
 
 ## Sketch upload configuration
 
-The Upload action is triggered when the user clicks on the "upload" button on the IDE toolbar.
+The Upload action is triggered when the user clicks on the "Upload" button on the IDE toolbar.
 The Arduino IDE selects the tool to be used for upload by looking at the **upload.tool** property.
 A specific **upload.tool** property should be defined for every board in boards.txt:
 
@@ -433,7 +432,7 @@ The platform.txt associated with the selected board will be used.
 The Arduino IDE allows adding extra menu items under the Tools menu. With these sub-menus the user can select different configurations for a specific board (for example a board could be provided in two or more variants with different CPUs, or may have different crystal speed based on the board model, and so on...).
 
 Let's see an example of how a custom menu is implemented.
-The board used in the example is the Arduino Duemilanove. This board was produced in two models, one with an ATmega168 CPU and another with an ATmega328. \
+The board used in the example is the Arduino Duemilanove. This board was produced in two models, one with an ATmega168 CPU and another with an ATmega328P. \
 We are going then to define a custom menu "Processor" that allows the user to choose between the two
 different microcontrollers.
 
@@ -459,18 +458,18 @@ Now let's add, always in the boards.txt file, the default configuration (common 
 Now let's define the options to show in the "Processor" menu:
 
     [.....]
-    duemilanove.menu.cpu.atmega328=ATmega328
+    duemilanove.menu.cpu.atmega328=ATmega328P
     [.....]
     duemilanove.menu.cpu.atmega168=ATmega168
     [.....]
 
-We have defined two options: "ATmega328" and "ATmega168". \
+We have defined two options: "ATmega328P" and "ATmega168". \
 Note that the property keys must follow the format **BOARD_ID.menu.MENU_ID.OPTION_ID=Text**. \
 Finally, the specific configuration for every option:
 
     [.....]
-    ## Arduino Duemilanove w/ ATmega328
-    duemilanove.menu.cpu.atmega328=ATmega328
+    ## Arduino Duemilanove w/ ATmega328P
+    duemilanove.menu.cpu.atmega328=ATmega328P
     duemilanove.menu.cpu.atmega328.upload.maximum_size=30720
     duemilanove.menu.cpu.atmega328.upload.speed=57600
     duemilanove.menu.cpu.atmega328.build.mcu=atmega328p
@@ -525,4 +524,4 @@ Introduced in Arduino IDE 1.6.6. This file can be used to override properties de
 
 # keywords.txt
 
-As of Arduino IDE 1.6.6 per-platform keywords can be defined by adding a keywords.txt file to the platform's architecture folder. These keywords are only highlighted when one of the boards of that platform are selected. This file follows the same conventions as the keywords.txt used in libraries. Each keyword must be separated from the keyword identifier by a tab.
+As of Arduino IDE 1.6.6, per-platform keywords can be defined by adding a keywords.txt file to the platform's architecture folder. These keywords are only highlighted when one of the boards of that platform are selected. This file follows the [same format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#keywords) as the keywords.txt used in libraries. Each keyword must be separated from the keyword identifier by a tab.
