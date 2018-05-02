@@ -4,7 +4,7 @@
 ### Windows
 On Windows, you'll need Cygwin, a Java JDK, and ant.
 
-Cygwin is downloadable from http://www.cygwin.com/ or specifically: http://www.cygwin.com/setup-x86.exe (32bit windows) or http://www.cygwin.com/setup-x86_64.exe (64bit windows) or http://www.redhat.com/services/custom/cygwin/ (if the cygwin official site is not ok for us!)
+Cygwin is downloadable from http://www.cygwin.com/ or specifically: http://www.cygwin.com/setup-x86.exe (32-bit windows) or http://www.cygwin.com/setup-x86_64.exe (64-bit windows) or http://www.redhat.com/services/custom/cygwin/ (if the Cygwin official site is not OK for us!)
 
 In the Cygwin setup configuration select the packages:
 * git - used for version control
@@ -109,8 +109,8 @@ git config --global --edit
 ```bash
 git clone --depth 1 https://github.com/arduino/Arduino.git
 ```
-(**Note**: This only pulls the latest commit)  
-(**Note**: The download size is greater than 1GB and might hog all your bandwidth for a long while if your download speed is slow, such as a dialup connection or anything below 8mbps)  
+(**Note**: This only pulls the latest commit) \
+(**Note**: The download size is greater than 1GB and might hog all your bandwidth for a long while if your download speed is slow, such as a dialup connection or anything below 8mbps)
 
 ### Build it
 Use the command line:
@@ -137,7 +137,7 @@ ant run
 
 > Each time you make a change, use `ant dist` to build the thing and `ant run` to get it up and running.
 
-### Updating to the Latest Version  
+### Updating to the Latest Version
 Each time you want to update to latest version from git use:
 
 ```bash
