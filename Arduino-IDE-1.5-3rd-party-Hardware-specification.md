@@ -131,8 +131,8 @@ The recipe can be built concatenating the following properties set by the IDE:
 
     {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {object_file}              - the object file to include in the archive
+    {archive_file_path}        - fully qualified archive file (ex. "/path/to/core.a"). This property was added in Arduino IDE 1.6.6/arduino builder 1.0.0-beta12 as a replacement for {build.path}/{archive_file}.
     {archive_file}             - the name of the resulting archive (ex. "core.a")
-    {archive_file_path}        - fully qualified archive file (ex. {build.path}/{archive_file})
 
 For example, Arduino provides the following for AVR:
 
@@ -152,8 +152,8 @@ The recipe can be built concatenating the following properties set by the IDE:
 
     {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {object_files}             - the list of object files to include in the archive ("file1.o file2.o ....")
+    {archive_file_path}        - fully qualified archive file (ex. "/path/to/core.a"). This property was added in Arduino IDE 1.6.6/arduino builder 1.0.0-beta12 as a replacement for {build.path}/{archive_file}.
     {archive_file}             - the name of the core archive file (ex. "core.a")
-    {archive_file_path}        - fully qualified archive file
 
 For example the following is used for AVR:
 
