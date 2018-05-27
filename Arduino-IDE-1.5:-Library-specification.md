@@ -53,7 +53,7 @@ The library.properties file is a key=value properties list. Every field in this 
 Example:
 
     name=WebServer
-    version=1.0
+    version=1.0.0
     author=Cristian Maglie <c.maglie@example.com>, Pippo Pluto <pippo@example.com>
     maintainer=Cristian Maglie <c.maglie@example.com>
     sentence=A library that makes coding a Webserver a breeze.
