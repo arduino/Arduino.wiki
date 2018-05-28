@@ -60,7 +60,8 @@ The Arduino IDE sets the following properties that can be used globally in all c
     {runtime.platform.path}     - the absolute path of the platform folder (i.e. the folder containing boards.txt)
     {runtime.hardware.path}     - the absolute path of the hardware folder (i.e. the folder containing the current platform folder)
     {runtime.ide.path}          - the absolute path of the Arduino IDE folder
-    {runtime.ide.version}       - the version number of the Arduino IDE as a number (for example "152" for Arduino IDE 1.5.2)
+    {runtime.ide.version}       - the version number of the Arduino IDE as a number (for example "155" for Arduino IDE 1.5.2)
+    {ide_version}               - Compatility alias for `{runtime.ide.version}`
     {runtime.os}                - the running OS ("linux", "windows", "macosx")
 
 
@@ -104,7 +105,6 @@ We said that the Arduino IDE determines a list of files to compile. Each file ca
 
 The recipes can be built concatenating other properties set by the IDE (for each file compiled):
 
-    {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {includes}                 - the list of include paths in the format "-I/include/path -I/another/path...."
     {source_file}              - the path to the source file
     {object_file}              - the path to the output file
@@ -129,7 +129,6 @@ The core of the selected board is compiled as described in the previous paragrap
 
 The recipe can be built concatenating the following properties set by the IDE:
 
-    {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {object_file}              - the object file to include in the archive
     {archive_file_path}        - fully qualified archive file (ex. "/path/to/core.a"). This property was added in Arduino IDE 1.6.6/arduino builder 1.0.0-beta12 as a replacement for {build.path}/{archive_file}.
     {archive_file}             - the name of the resulting archive (ex. "core.a")
@@ -150,7 +149,6 @@ All the artifacts produced by the previous steps (sketch object files, libraries
 
 The recipe can be built concatenating the following properties set by the IDE:
 
-    {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {object_files}             - the list of object files to include in the archive ("file1.o file2.o ....")
     {archive_file_path}        - fully qualified archive file (ex. "/path/to/core.a"). This property was added in Arduino IDE 1.6.6/arduino builder 1.0.0-beta12 as a replacement for {build.path}/{archive_file}.
     {archive_file}             - the name of the core archive file (ex. "core.a")
@@ -205,7 +203,6 @@ For detecting what libraries to include in the build, and for generating functio
 
 The recipes can be built concatenating other properties set by the IDE (for each file compiled):
 
-    {ide_version}              - the IDE version (ex. "152" for Arduino IDE 1.5.2)
     {includes}                 - the list of include paths in the format "-I/include/path -I/another/path...."
     {source_file}              - the path to the source file
     {preprocessed_file_path}   - the path to the output file
