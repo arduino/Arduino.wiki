@@ -61,7 +61,7 @@ The Arduino IDE sets the following properties that can be used globally in all c
     {runtime.hardware.path}     - the absolute path of the hardware folder (i.e. the folder containing the current platform folder)
     {runtime.ide.path}          - the absolute path of the Arduino IDE folder
     {runtime.ide.version}       - the version number of the Arduino IDE as a number (for example "155" for Arduino IDE 1.5.2)
-    {ide_version}               - Compatility alias for `{runtime.ide.version}`
+    {ide_version}               - Compatibility alias for {runtime.ide.version}
     {runtime.os}                - the running OS ("linux", "windows", "macosx")
 
 
