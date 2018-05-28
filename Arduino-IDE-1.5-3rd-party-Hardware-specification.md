@@ -60,10 +60,14 @@ The Arduino IDE sets the following properties that can be used globally in all c
     {runtime.platform.path}     - the absolute path of the platform folder (i.e. the folder containing boards.txt)
     {runtime.hardware.path}     - the absolute path of the hardware folder (i.e. the folder containing the current platform folder)
     {runtime.ide.path}          - the absolute path of the Arduino IDE folder
-    {runtime.ide.version}       - the version number of the Arduino IDE as a number (for example "155" for Arduino IDE 1.5.2)
+    {runtime.ide.version}       - the version number of the Arduino IDE as a number (this uses two digits per version
+                                  number component, and removes the points and leading zeroes, so Arduino IDE 1.8.3
+                                  becomes 01.08.03 which becomes runtime.ide.version=10803).
     {ide_version}               - Compatibility alias for {runtime.ide.version}
     {runtime.os}                - the running OS ("linux", "windows", "macosx")
 
+Compatibility note: Versions before 1.6.0 only used one digit per version number component in `{runtime.ide.version}`
+(so 1.5.9 was 159, not 10509).
 
 # platform.txt
 
