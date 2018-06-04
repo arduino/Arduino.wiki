@@ -1,13 +1,11 @@
-The Arduino IDE uses Artistic Style or A Style to format code. The default configuration file is called "formatter.conf" and this file can be found in: Arduino/build/shared/lib/formatter.conf
+The Arduino IDE's **Tools > Auto Format** feature uses [Artistic Style](http://astyle.sourceforge.net/) to automatically format sketch code.
 
-It is recommended that in order to change the preferences in the auto formatter, a user should copy the formatter.conf file in the same folder of the file "preferences.txt" and modify the copy. This is done so the user does not lose their custom formatting when rebuilding Arduino.
+Artistic Style is configurable according to your formatting style preferences. The default configuration file is located at `{Arduino IDE installation folder}/build/shared/lib/formatter.conf`.
 
-The options in A Style include:
+Artistic Style configuration options are documented at http://astyle.sourceforge.net/astyle.html. However, that documentation is for the latest release of Artistic Style and Arduino uses an outdated version of Artistic Style (2.05.1) so not all the options documented on that page are usable. You can find version-specific documentation in the `doc` folder of the Artistic Style downloads at this page: https://sourceforge.net/projects/astyle/files/astyle/.
 
-Indent spacing
-Indent classes, switches, and comments
-Space around operators
-Space after loops and conditional statements
-One liners
-
-Changing the preferences.txt file does not edit the auto formatter and if the auto formatter is selected, the settings under preferences will be ignored.
+To customize the Auto Format settings:
+1. Open `{Arduino IDE installation folder}/build/shared/lib/formatter.conf` in a text editor.
+2. Add/remove/change settings.
+3. Save the file to the folder listed in the Arduino IDE on the line following **File > Preferences > More preferences can be edited directly in the file**. This is done so your changes will persist through updates of the Arduino IDE.
+4. Restart the Arduino IDE in order for your changes to take effect.
