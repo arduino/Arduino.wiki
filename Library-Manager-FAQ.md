@@ -37,6 +37,13 @@ In order to **un**publish a library version, delete its related tag/release.
 
 Modified or Deleted library versions are processed every Sunday.
 
+### How can I change my library's name?
+
+For the sake of continuity, libraries in the Library Manager list are locked in to the name they had at the time they were added to the list. If you wish to change the name it will need to be done manually by request:
+1. Change the `name` value in your [library.properties file](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#libraryproperties-file-format) and update the `version`.
+1. Create a release or tag that matches the updated `version` value in library.properties.
+1. Submit an [issue report](https://github.com/arduino/Arduino/issues/new) requesting the name be changed and the URL of your library's repository.
+
 ### How can I delete a library?
 
 Open your sketchbook "libraries" folder with your OS file explorer (Windows: Explorer, Mac: Finder, Linux: Nautilus, kfiles...) and delete the folder containing your library.
