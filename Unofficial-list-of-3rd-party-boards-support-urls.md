@@ -16,7 +16,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Akafuino L
   * Akafugu Nixie Clock
 
-* **Alorium**: https://raw.githubusercontent.com/AloriumTechnology/Arduino_Boards/master/package_aloriumtech_index.json
+* **Alorium**: https://raw.githubusercontent.com//Arduino_Boards/master/package_aloriumtech_index.json
   * [XLR8](http://www.aloriumtech.com/): FPGA accelerated AVR compatible Boards
 
 * **Ameba**: https://github.com/Ameba8195/Arduino/raw/master/release/package_realtek.com_ameba_index.json
@@ -301,10 +301,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega48/P/PA/A
   * ATmega8
 
-* **Moteino (Official)**: https://.github.io/MoteinoCore/package__index.json
+* **Moteino (Official)**: https://LowPowerLab.github.io/MoteinoCore/package_LowPowerLab_index.json
   * Moteino (16MHz)
   * MoteinoMEGA (16 MHz)
-  * [All about Moteino](http://.com/moteino)
+  * [All about Moteino](http://LowPowerLab.com/moteino)
 
 * **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
   * Navspark-GL: Arduino Compatible Development Board with GPS/GLONASS
