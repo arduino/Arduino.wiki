@@ -74,11 +74,11 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * [List of supported boards](https://github.com/zevero/avr_boot/tree/gh-pages#supported-boards)
 
 * **Barebones ATmega Chips (no bootloader)**: https://raw.githubusercontent.com/carlosefr/atmega/master/package_carlosefr_atmega_index.json
-  * ATmega8/168/168p/328/328p (internal and external clocks)
+  * ATmega8/168/168p/328/328P (internal and external clocks)
 
 * **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
   * [GitHub - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
-  * ATmega328p (8mhz internal)
+  * ATmega328P (8 MHz internal)
 
 * **Canique**: https://resources.canique.com/ide/package_canique_index.json
   * [Canique MK1](https://www.canique.com/mk1)
@@ -109,8 +109,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ITEAD Studio IBoard
   * LilyPad Arduino
   * LilyPad Arduino USB
-  *  Moteino
-  *  Moteino Mega
+  * Moteino
+  * Moteino Mega
   * Pinoccio Scout
   * Microduino-Core
   * Microduino-Core32u4
@@ -135,13 +135,13 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * DFRobot ESP32 Iot Mainboard (Firebeetle ESP32 SKU: DFR0478)
 
 * **Digistump (Official)**: http://digistump.com/package_digistump_index.json
-  * Digispark (16.5MHz)
+  * Digispark (16.5 MHz)
   * Digispark Pro (16 MHz)
   * Digispark Pro (16 MHz) (32 byte buffer)
   * Digispark Pro (16 MHz) (64 byte buffer)
-  * Digispark (16mhz - No USB)
-  * Digispark (8mhz - No USB)
-  * Digispark (1mhz - No USB)
+  * Digispark (16 MHz - No USB)
+  * Digispark (8 MHz - No USB)
+  * Digispark (1 MHz - No USB)
   * Digistump DigiX
   * Note: Includes driver installer for Windows installs
 
@@ -178,7 +178,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * WeMos D1 mini
 
 * **FemtoCow**: https://raw.githubusercontent.com/FemtoCow/ATTinyCore/master/Downloads/package_femtocow_attiny_index.json
-  * ATTiny84, ATTiny85, ATTiny861, ATTiny167, ATTiny2313, ATTiny88
+  * ATtiny84, ATtiny85, ATtiny861, ATtiny167, ATtiny2313, ATtiny88
 
 * **ftDuino**: https://raw.githubusercontent.com/harbaum/ftduino/master/package_ftduino_index.json
   * [ftDuino fischertechnik compatible controller](http://ftduino.de)
@@ -190,7 +190,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **HidnSeek**: http://hidnseek.github.io/hidnseek/package_hidnseek_boot_index.json
   * Main HidnSeek site: https://hidnseek.fr
-  * An ATmega328p for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
+  * An ATmega328P for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
 
 * **In-Circuit**: http://library.radino.cc/Arduino_1_8/package_radino_radino32_index.json
   * radino32 DW1000
@@ -225,8 +225,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Dustino
 
 * **Iteaduino Lite**: https://raw.githubusercontent.com/udif/ITEADSW_Iteaduino-Lite-HSP/master/package/package_iteaduino_lite_index.json
-  * [Iteaduino Lite](https://www.itead.cc/wiki/Iteaduino_Lite) is a cheap Arduino clone (no longer sold), which is based on an ATMega88 chip clone called LGT8F88A.
-  * This package is fork of the original Itead github repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
+  * [Iteaduino Lite](https://www.itead.cc/wiki/Iteaduino_Lite) is a cheap Arduino clone (no longer sold), which is based on an ATmega88 chip clone called LGT8F88A.
+  * This package is fork of the original Itead GitHub repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
 
 * **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
   * Sanguino
@@ -263,8 +263,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * MT-D21E (ATSAMD21ExxA)
   * MT-D11 (ATSAMD11D14AM)
   * MT-DB-U1 (AT90USB162)
-  * MT-DB-U2 (ATMEGA32U2)
-  * MT-DB-U4 (ATMEGA32U4)
+  * MT-DB-U2 (ATmega32U2)
+  * MT-DB-U4 (ATmeaga32U4)
   * MT-DB-U6 (AT90USB646/AT90USB1286)
 
 * **Maxim Integrated**: https://raw.githubusercontent.com/MaximIntegratedMicros/arduino-collateral/master/package_maxim_index.json
@@ -301,21 +301,21 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega48/P/PA/A
   * ATmega8
 
-* **Moteino (Official)**: https://LowPowerLab.github.io/MoteinoCore/package_LowPowerLab_index.json
-  * Moteino (16MHz)
+* **Moteino (Official)**: https://.github.io/MoteinoCore/package__index.json
+  * Moteino (16 MHz)
   * MoteinoMEGA (16 MHz)
-  * [All about Moteino](http://LowPowerLab.com/moteino)
+  * [All about Moteino](http://.com/moteino)
 
 * **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
   * Navspark-GL: Arduino Compatible Development Board with GPS/GLONASS
   * NavSpark: Arduino Compatible Development Board with GPS
 
 * **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
-  * 16u2
-  * 32u2
-  * 8u2
-  * at90usb162
-  * Original 16u2 DFU Firmware
+  * ATmega16u2
+  * ATmega32u2
+  * ATmega8u2
+  * AT90USB162
+  * Original ATmega16u2 DFU Firmware
   * Arduino Uno HID-Bridge
   * Arduino Mega 2560 HID-Bridge
 
@@ -386,9 +386,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * [RIG Cell Lite](https://reka.com.my/metier/artifact/rig/) Cellular Based IoT Board
 
 * **Seeeduino(Seeed Studio)**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
-  * Seeeduino V3.0(Atmega328P)
+  * Seeeduino V3.0(ATmega328P)
   * Seeeduino Mega 2560
-  * Seeeduino V4(Atmega328P)
+  * Seeeduino V4(ATmega328P)
   * Seeeduino Lotus
   * Seeeduino Lite
 
@@ -465,23 +465,23 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **XMegaForArduino project**: https://github.com/XMegaForArduino/IDE/raw/master/package_XMegaForArduino_index.json
   * Github project:  http://github.com/XMegaForArduino
-  * Support for several XMega processors (some may require compiler patches), more to come
+  * Support for several XMEGA processors (some may require compiler patches), more to come
   * Basic 'pins_arduino.h' files for 'standard' layouts, described in the file
-  * Intended to be the basis for your own custom xmega-based board
+  * Intended to be the basis for your own custom XMEGA-based board
   * Supports dedicated pins for hardware serial flow control
   * Implements a low-current 'wait' state for delay and wait for interrupt
   * bootloaders for 'arduino' and 'wiring' protocol.
-  * USB support 'under development' (for xmega128a1u, others)
+  * USB support 'under development' (for ATxmega128A1U, others)
   * Provides new libraries for SPI, SD, 2-wire so you can start using these right away
   * Includes patch files for compilers and tools (source patch), and instructions on how to modify earlier IDE versions
-  * Leverages XMega's internal 32mhz clock in the startup code (no external crystal or resonator required)
+  * Leverages XMEGA's internal 32 MHz clock in the startup code (no external crystal or resonator required)
   * Advanced interrupt handling support (basically ANY pin can be an interrupt).
   * Advanced pin settings include pull up, pull down, on both input and output
   * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
 
 * **Zoubworld core**: http://zoubworld.com/~zoubworld_Arduino/files/Release/package_Zoubworld_index.json
-  * based on ATSAMC21/ATSAMC20 ATSAMD21  ATSAML22  ATSAML21 ATSAME54 32bits MCU core (ARM core CM0+ and CM4)
-  * [Zoubworld  Core](http://zoubworld.com/~zoubworld_Arduino and https://github.com/zoubata/ArduinoCore-samd)
-    * Pilo : extension I/O board for raspberry pi
-    * Captor : captor board for robot : (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
-    * Line : line detector for robot
+  * based on ATSAMC21/ATSAMC20, ATSAMD21, ATSAML22, ATSAML21, ATSAME54 32 bit MCU core (ARM core CM0+ and CM4)
+  * Zoubworld Core (http://zoubworld.com/~zoubworld_Arduino and https://github.com/zoubata/ArduinoCore-samd)
+    * Pilo: extension I/O board for Raspberry Pi
+    * Captor: captor board for robot (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
+    * Line: line detector for robot
