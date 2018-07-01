@@ -31,6 +31,8 @@ Therefore we must move the core files inside a folder structure where the first 
 
 `sparkfun` is the vendor folder and it's supposed to be exclusively maintained by the vendor itself. This allows a vendor to provide support for custom hardware across multiple architectures (e.g. `sparkfun/avr` and `sparkfun/sam`).
 
+If possible, follow existing architecture name conventions. The architecture folder name is used to determine library compatibility and also to permit referencing resources from another core of the same architecture so using a non-standard architecture name can only be harmful to your users. Architecture values are case sensitive (e.g. `AVR` != `avr`). Use the vendor folder name to differentiate your package, **NOT** the architecture name.
+
 ### Step 2: Define board ID
 
 If we try to start the Arduino IDE now, we'll get the following warnings:
