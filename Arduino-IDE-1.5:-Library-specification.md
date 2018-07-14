@@ -155,11 +155,12 @@ This field specifies the [Arduino Language Reference](https://www.arduino.cc/ref
 In Arduino IDE 1.6.5 and newer this field overrides `KEYWORD_TOKENTYPE`. In previous IDE versions the `RSYNTAXTEXTAREA_TOKENTYPE` field is ignored and `KEYWORD_TOKENTYPE` is used instead.
 
 RSYNTAXTEXTAREA_TOKENTYPE | Theme property | KEYWORD_TOKENTYPE equivalent
----|---
-`RESERVED_WORD` | `editor.reserved_word.style` | KEYWORD3
-`RESERVED_WORD_2` | `editor.reserved_word_2.style` | LITERAL1
-`DATA_TYPE` | `editor.data_type.style` | KEYWORD1
-`PREPROCESSOR` | `editor.preprocessor.style` | KEYWORD3
+---|---|---
+`RESERVED_WORD` | `editor.reserved_word.style` | `KEYWORD3`
+`RESERVED_WORD_2` | `editor.reserved_word_2.style` | `LITERAL1`
+`DATA_TYPE` | `editor.data_type.style` | `KEYWORD1`
+`PREPROCESSOR` | `editor.preprocessor.style` | `KEYWORD3`
+`LITERAL_BOOLEAN` | `editor.literal_boolean.style` | `LITERAL1`
 
 ### Development flag file
 
