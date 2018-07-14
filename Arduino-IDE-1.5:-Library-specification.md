@@ -157,7 +157,7 @@ In Arduino IDE 1.6.5 and newer this field overrides `KEYWORD_TOKENTYPE`. In prev
 RSYNTAXTEXTAREA_TOKENTYPE | Theme property
 ---|---
 `RESERVED_WORD` | `editor.reserved_word.style`
-`RESERVED_WORD2` | `editor.reserved_word_2.style`
+`RESERVED_WORD_2` | `editor.reserved_word_2.style`
 `DATA_TYPE` | `editor.data_type.style`
 `PREPROCESSOR` | `editor.preprocessor.style`
 
