@@ -24,6 +24,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **Arduino MKR1000 - Beta**: http://downloads.arduino.cc/packages/package_mkr1000_index.json
   * Hackster.io - MKR1000 Build
+  * This appears to be seriously outdated. MKR1000 support has long since been added to the standard Arduino SAMD Boards package available in Boards Manager without adding a 3rd party URL. Possibly this version was written for the beta test version of the MKR1000, which had a different pinout than the final version of the board?
 
 * **Arachnid Labs**: https://raw.githubusercontent.com/arachnidlabs/arachnidlabs-boards/master/package_arachnidlabs.com_boards_index.json
   * Tsunami (http://www.arachnidlabs.com/tsunami/) Signal generator based on Arduino Leonardo (AD9838)
