@@ -301,7 +301,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega48/P/PA/A
   * ATmega8
 
-* **Moteino (Official)**: https://.github.io/MoteinoCore/package__index.json
+* **Moteino (Official)**: https://lowpowerlab.github.io/MoteinoCore/package_LowPowerLab_index.json  
+(This was previously listed as https://.github.io/MoteinoCore/package__index.json which was an invalid URL.)
   * Moteino (16 MHz)
   * MoteinoMEGA (16 MHz)
   * [All about Moteino](http://.com/moteino)
