@@ -305,10 +305,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega8
 
 * **Moteino (Official)**: https://lowpowerlab.github.io/MoteinoCore/package_LowPowerLab_index.json  
-(This was previously listed as https://.github.io/MoteinoCore/package__index.json which was an invalid URL.)
   * Moteino (16 MHz)
   * MoteinoMEGA (16 MHz)
-  * [All about Moteino](http://.com/moteino)
+  * [All about Moteino](http://lowpowerlab.com/moteino)
 
 * **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
   * Navspark-GL: Arduino Compatible Development Board with GPS/GLONASS
