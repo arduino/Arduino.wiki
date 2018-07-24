@@ -22,6 +22,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Ameba**: https://github.com/Ameba8195/Arduino/raw/master/release/package_realtek.com_ameba_index.json
   * Ameba (RTL8195AM, RTL8711AM, RTL8711AF)
 
+* **Arduino MKR1000 - Beta**: http://downloads.arduino.cc/packages/package_mkr1000_index.json
+  * Hackster.io - MKR1000 Build
+
 * **Arachnid Labs**: https://raw.githubusercontent.com/arachnidlabs/arachnidlabs-boards/master/package_arachnidlabs.com_boards_index.json
   * Tsunami (http://www.arachnidlabs.com/tsunami/) Signal generator based on Arduino Leonardo (AD9838)
 
