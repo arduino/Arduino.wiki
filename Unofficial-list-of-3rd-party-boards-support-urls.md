@@ -181,6 +181,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * WeMos D1
   * WeMos D1 mini
 
+* **Espressif ESP32**: https://dl.espressif.com/dl/package_esp32_index.json
+  * Many variants of ESP32 boards
+
 * **FemtoCow**: https://raw.githubusercontent.com/FemtoCow/ATTinyCore/master/Downloads/package_femtocow_attiny_index.json
   * ATtiny84, ATtiny85, ATtiny861, ATtiny167, ATtiny2313, ATtiny88
 
