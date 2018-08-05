@@ -69,7 +69,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
   * ATtiny441/841, 1634, 828 (optiboot support on 841/1634/828)
 
-* **avdweb**: https://raw.githubusercontent.com//SAM15x15/master/package_avdweb_nl_index.json
+* **avdweb**: https://raw.githubusercontent.com/avandalen/SAM15x15/master/package_avdweb_nl_index.json
   * [SAM 15x15](http://www.avdweb.nl/arduino/samd21/sam-15x15.html): Arduino Zero compatible board
 
 * **avr_boot**: https://zevero.github.io/avr_boot/package_zevero_avr_boot_index.json
