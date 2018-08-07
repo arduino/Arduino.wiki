@@ -392,6 +392,13 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **RIG by REKA**: http://rig.reka.com.my/package_rig_index.json
   * [RIG Cell Lite](https://reka.com.my/metier/artifact/rig/) Cellular Based IoT Board
 
+* **RobotCing**: https://raw.githubusercontent.com/RobotCing/Cing/master/Software/Packages/index/package_RobotCing_index.json
+  * ATtiny85
+  * ATtiny84
+  * ATmega8
+  * ATmega328
+  * ATmega32U4
+
 * **Seeeduino(Seeed Studio)**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
   * Seeeduino V3.0(ATmega328P)
   * Seeeduino Mega 2560
