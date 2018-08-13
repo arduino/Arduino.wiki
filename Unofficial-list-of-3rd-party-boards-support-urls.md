@@ -277,8 +277,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Maxim Integrated**: https://raw.githubusercontent.com/MaximIntegratedMicros/arduino-collateral/master/package_maxim_index.json
   * GitHub Project: https://github.com/MaximIntegratedMicros/arduino-max326xx
   * Supported Boards:
-    - [MAX32620FTHR](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32620FTHR.html)
-    - [MAX32625MBED](https://www.maximintegrated.com/en/products/digital/microcontrollers/MAX32625MBED.html)
+    - [MAX32620FTHR](https://www.maximintegrated.com/en/products/microcontrollers/MAX32620FTHR.html)
+    - [MAX32625MBED](https://www.maximintegrated.com/en/products/microcontrollers/MAX32625MBED.html)
+    - [MAX32630FTHR](https://www.maximintegrated.com/en/products/microcontrollers/MAX32630FTHR.html)
 
 * **MegaCore**: https://mcudude.github.io/MegaCore/package_MCUdude_MegaCore_index.json
   * ATmega2561/V
