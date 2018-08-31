@@ -46,12 +46,12 @@ On Mac OS X (using [Homebrew](http://brew.sh/), first `brew update`), install:
 * ant (`brew install ant`)
 
 ### Linux
-On Linux, you need the Java SDK, avr-gcc, avr-g++, avr-libc, make, ant, and git.
+On Linux, you need the Java SDK, avr-gcc, avr-g++, avr-libc, make, ant, git and unzip.
 
 #### Ubuntu/Debian/Mint
 
 ```bash
-sudo apt-get install git make gcc ant openjdk-8-jdk
+sudo apt-get install git make gcc ant openjdk-8-jdk unzip
 ```
 
 If your Linux version is Ubuntu 14.04 and later, you can use the above command line.
