@@ -60,6 +60,6 @@ increased linestatus.height to 30
 	linestatus.height  = 30
 
 
-
+More info https://github.com/per1234/ThemeTest
 you could also copy the attached file to the theme directory
 [theme.txt_visually_improved pacav.zip](https://github.com/arduino/Arduino/files/2449671/theme.txt_visually_improved.pacav.zip)
