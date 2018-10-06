@@ -77,6 +77,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * [List of supported microcontrollers](https://github.com/zevero/avr_boot/tree/gh-pages#supported-microcontrollers)
     * [List of supported boards](https://github.com/zevero/avr_boot/tree/gh-pages#supported-boards)
 
+* **Azure IoT Hub (MXChip)**: https://raw.githubusercontent.com/VSChina/azureiotdevkit_tools/master/package_azureboard_index.json
+  * AZ3166 v1.0
+  * [Azure IoT Hub](https://microsoft.github.io/azure-iot-developer-kit/)
+
 * **Barebones ATmega Chips (no bootloader)**: https://raw.githubusercontent.com/carlosefr/atmega/master/package_carlosefr_atmega_index.json
   * ATmega8/168/168p/328/328P (internal and external clocks)
 
