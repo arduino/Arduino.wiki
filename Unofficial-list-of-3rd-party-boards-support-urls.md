@@ -451,6 +451,13 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Nucleo L432KC
   * Nucleo L476RG
 
+* **STM8**: https://github.com/tenbaht/sduino/raw/master/package_sduino_stm8_index.json
+  * An Arduino-like programming API that can be used from within the Arduino IDE or for Makefile-controlled builds.
+  * Using the SDCC and written in plain C instead of C++.
+  * STM8F103 breakout board
+  * ESP14 Wifi board
+  * STM8S105Discovery board
+
 * **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
   * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
 
