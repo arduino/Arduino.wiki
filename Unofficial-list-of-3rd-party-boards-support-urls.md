@@ -35,6 +35,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Arduboy**: https://arduboy.github.io/board-support/package_arduboy_index.json
   * [Arduboy](https://www.arduboy.com/) miniature game system and developer kit
 
+* **Arducam**: http://www.arducam.com/downloads/ESP8266_UNO/package_ArduCAM_index.json
+  * Arducam ESP8266 UNO 
+  * Arducam ESP32S UNO (http://www.arducam.com/downloads/ESP32_UNO/package_ArduCAM_ESP32S_UNO_index.json)
+
 * **Ariadne Bootloader**: https://per1234.github.io/Ariadne-Bootloader/package_codebendercc_ariadne-bootloader_index.json
   * Arduino Ethernet/Ethernet Shield/W5100 bootloader
 
