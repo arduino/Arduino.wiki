@@ -204,6 +204,20 @@ For AVR we have:
     recipe.size.pattern="{compiler.path}{compiler.size.cmd}" -A "{build.path}/{build.project_name}.hex"
     recipe.size.regex=Total\s+([0-9]+).*
 
+### Recipes to export compiled binary
+
+When you do a **Sketch > Export compiled Binary**, the compiled binary is copied from the build folder to the sketch folder. Two binaries are copied; the standard binary, and a binary that has been merged with the bootloader file (identified by the `.with_bootloader` in the filename).
+
+Two recipes affect how **Export compiled Binary** works:
+* **recipe.output.tmp_file**: Defines the binary's filename in the build folder.
+* **recipe.output.save_file**: Defines the filename to use when copying the binary file to the sketch folder.
+
+As with other processes, there are pre and post build hooks for **Export compiled Binary**.
+
+The **recipe.hooks.savehex.presavehex.NUMBER.pattern** and **recipe.hooks.savehex.postsavehex.NUMBER.pattern** hooks (but not **recipe.output.tmp_file** and **recipe.output.save_file**) can be built concatenating the following properties set by the IDE:
+
+    {sketch_path}              - the absolute path of the sketch folder
+
 ### Recipe to run the preprocessor
 For detecting what libraries to include in the build, and for generating function prototypes, the Arduino IDE must be able to run (just) the preprocessor. For this, the **recipe.preproc.macros** recipe exists. This recipe must run the preprocessor on a given source file, writing the preprocessed output to a given output file, and generate (only) preprocessor errors on standard output. This preprocessor run should happen with the same defines and other preprocessor-influencing-options as for normally compiling the source files.
 
