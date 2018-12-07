@@ -57,6 +57,12 @@ sudo apt-get install git make gcc ant openjdk-8-jdk unzip
 If your Linux version is Ubuntu 14.04 and later, you can use the above command line.
 If not, use the info at http://ubuntuhandbook.org/index.php/2015/01/install-openjdk-8-ubuntu-14-04-12-04-lts/
 
+You may also need the openjfx library to build version 1.8.8:
+
+```bash
+sudo apt-get install openjfx
+```
+
 #### Arch Linux
 
 ```bash
