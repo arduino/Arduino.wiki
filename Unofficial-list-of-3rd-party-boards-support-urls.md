@@ -161,7 +161,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
 
 * **Electronica Elemon**: https://raw.githubusercontent.com/MauricioJancic/Elemon/master/package_Elemon_index.json
-  * EESA-IOT 5.0 more info in http://www.elemon.com.ar/NovedadesDet.aspx?Id=56
+  * EESA-IOT 5.0 v1.0 more info in http://www.elemon.com.ar/NovedadesDet.aspx?Id=56
 
 * **Elektor**
   * IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
