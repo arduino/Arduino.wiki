@@ -8,6 +8,7 @@ https://www.arduino.cc/en/Guide/Libraries#toc3
 From a list of public Git repos, a job (a small program that runs regularly) fetches every tag, verifies library files and pushes the updated [list](http://downloads.arduino.cc/libraries/library_index.json) onto the Arduino download server.
 Only valid libraries and their tags are published. A library is **not valid** when:
 * it's not in [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) and in particular it misses a [library.properties](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#library-metadata) file (1.5 format folder layout is not required)
+* its `url` field in library.properties is left blank
 * its version number is not [semver compliant](http://semver.org/)
 * it contains `.exe` files
 * it contains a `.development` file
