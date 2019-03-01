@@ -379,7 +379,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **panStamp**: http://panstamp.org/arduino/package_panstamp_index.json
   * [panStamp AVR](http://www.panstamp.com/product/panstamp-avr/) w/ Atmega328p
-  * [panStamp NRG](http://www.panstamp.com/product/197/) w/ CC430F5137
+  * [panStamp NRG](http://www.panstamp.com/product/197/) w/ CC430F5137 (TI MSP430 core + CC1101)
 
 * **Quirkbot**: https://raw.githubusercontent.com/Quirkbot/QuirkbotArduinoHardware/master/package_quirkbot.com_index.json
   * [Quirkbot](http://quirkbot.com) support
