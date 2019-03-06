@@ -8,7 +8,7 @@ Cygwin is downloadable from http://www.cygwin.com/ or specifically: http://www.c
 
 In the Cygwin setup configuration select the packages:
 * git - used for version control
-* make, mingw64-x86_64-gcc-g++ - used to build arduino.exe (this will also pull in gcc-core)
+* make, mingw64-x86_64-gcc-g++ - used to build arduino.exe (this will also pull in mingw64-x86_64-gcc-core)
 * perl - use this version, activestate or other distros have trouble
 * unzip, zip - for dealing with archives
 
