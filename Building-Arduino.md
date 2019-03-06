@@ -14,6 +14,7 @@ In the Cygwin setup configuration select the packages:
 
 Included in the defaults, but make sure:
 * coreutils (or textutils), gzip, tar
+
 Not required but useful:
 * openssh - command line ssh client
 * nano - handy/simple text editor
