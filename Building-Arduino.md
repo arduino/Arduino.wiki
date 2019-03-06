@@ -19,8 +19,6 @@ Not required but useful:
 * openssh - command line ssh client
 * nano - handy/simple text editor
 
-And be sure to leave the option selected for 'unix line endings'
-
 Download and install **ant**. Add the apache-ant-xxx\bin directory to your path.
 
 Download and install a Java JDK.
