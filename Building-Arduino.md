@@ -21,7 +21,7 @@ Not required but useful:
 
 When the Cygwin setup says it cannot find all packages, clicking "previous" and "next" again will automatically select some additional required packages and often resolves this issue.
 
-Download and install **ant**. Add the apache-ant-xxx\bin directory to your path.
+Download and install **ant**. Add the `apache-ant-xxx\bin` directory to your path. Ensure that the path to the `apache-ant-xxx` directory does not contain quotes (either ' or ") for reasons mentioned [here](https://ant.apache.org/manual/index.html.
 
 Download and install a Java JDK.
 
