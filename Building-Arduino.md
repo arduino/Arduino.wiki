@@ -8,7 +8,7 @@ Cygwin is downloadable from http://www.cygwin.com/ or specifically: http://www.c
 
 In the Cygwin setup configuration select the packages:
 * git - used for version control
-* make, gcc-mingw, and g++ - used to build arduino.exe (this will also pull in gcc-core)
+* make, mingw64-x86_64-gcc-g++ - used to build arduino.exe (this will also pull in gcc-core)
 * perl - use this version, activestate or other distros have trouble
 * unzip, zip - for dealing with archives
 
@@ -18,6 +18,8 @@ Included in the defaults, but make sure:
 Not required but useful:
 * openssh - command line ssh client
 * nano - handy/simple text editor
+
+When the Cygwin setup says it cannot find all packages, clicking "previous" and "next" again will automatically select some additional required packages and often resolves this issue.
 
 Download and install **ant**. Add the apache-ant-xxx\bin directory to your path.
 
