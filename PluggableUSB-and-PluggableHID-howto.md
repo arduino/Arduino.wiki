@@ -2,7 +2,7 @@
 
 [MIDIUSB](https://github.com/arduino-libraries/MIDIUSB) or [HID](https://github.com/arduino/ArduinoCore-avr/tree/master/libraries/HID) libraries are based on PluggableUSB.
 
-[Keyboard](https://github.com/arduino/Arduino/tree/master/libraries/Keyboard) and [Mouse](https://github.com/arduino/Arduino/tree/master/libraries/Mouse) libraries are based on PluggableHID and are bundled with the IDE
+[Keyboard](https://github.com/arduino-libraries/Keyboard) and [Mouse](https://github.com/arduino-libraries/Mouse) libraries are based on PluggableHID and are bundled with the IDE
 
 ## Writing a library as a PluggableUSB Module
 
