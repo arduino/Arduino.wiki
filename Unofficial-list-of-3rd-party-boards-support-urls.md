@@ -10,6 +10,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * [TeeOnArdu](https://github.com/adafruit/TeeOnArdu/tree/1.6.x) USB MIDI support for Leonardo & Micro
   * arcore USB MIDI support for Leonardo & Micro
 
+* **Adelino**: http://adelino.cc/package_adelino_index.json
+  * [Adelino](http://adelino.cc) is a _dual-microcontroller_ development board based on ATmega32U4 and ESP8266 (using ESP-12F WiFi module), inspired by Arduino Leonardo and Arduino Yún
+
 * **Akafugu**: https://raw.githubusercontent.com/akafugu/akafugu_core/master/package_akafugu_index.json
   * Akafugu Breadboard Adapter (Internal 8MHz Clock)
   * Akafugu Breadboard Adapter (External 16MHz Clock)
