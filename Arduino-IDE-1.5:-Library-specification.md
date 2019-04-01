@@ -107,29 +107,17 @@ A list of keywords for the library may be specified in a file named keywords.txt
 
 An example keywords file:
 ```
-#######################################
 # Syntax Coloring Map For ExampleLibrary
-#######################################
 
-#######################################
 # Datatypes (KEYWORD1)
-#######################################
-
 Test	KEYWORD1
 
-#######################################
 # Methods and Functions (KEYWORD2)
-#######################################
-
 doSomething	KEYWORD2
 
-#######################################
 # Instances (KEYWORD2)
-#######################################
 
-#######################################
 # Constants (LITERAL1)
-#######################################
 ```
 This keywords file would cause the Arduino IDE to highlight `Test` as a DataType, and `doSomething` as a method / function.
 
