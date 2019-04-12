@@ -429,6 +429,14 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/sam/package_simba_sam_index.json
       * Arduino Due
 
+* **Sipeed**:
+  * **kendryte k210 (MAIX)**: http://dl.sipeed.com/MAIX/Maixduino/package_Maixduino_k210_index.json
+    * MAIX One Dock
+    * MAIX Bit
+    * MAIX Go
+  * **K210 (MAIX) CDN**: http://dl.sipeed.com/MAIX/Maixduino/package_Maixduino_k210_dl_cdn_index.json
+    * CDN mirror of K210 (MAIX)
+
 * **SODAQ**:
   * **SODAQ AVR**: http://downloads.sodaq.net/package_sodaq_index.json
     * SODAQ Mbili
