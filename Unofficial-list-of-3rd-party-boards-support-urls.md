@@ -403,7 +403,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **RIG by REKA**: http://rig.reka.com.my/package_rig_index.json
   * [RIG Cell Lite](https://reka.com.my/metier/artifact/rig/) Cellular Based IoT Board
 
-* **RobotCing**: https://raw.githubusercontent.com/RobotCing/Cing/master/Software/Packages/index/package_RobotCing_index.json
+* **RobotCing**: https://raw.githubusercontent.com/RobotCing/Cing/master/Software/Packages/package_RobotCing_index.json
   * ATtiny85
   * ATtiny84
   * ATmega8
