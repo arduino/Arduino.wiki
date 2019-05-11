@@ -184,7 +184,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * EFM32ZG222
   * EFM32ZGUSB
 
-* **ESP8266 Community**: http://arduino.esp8266.com/stable/package_esp8266com_index.json
+* **ESP8266 Community**: https://arduino.esp8266.com/stable/package_esp8266com_index.json
   * Generic ESP8266 modules
   * Olimex MOD-WIFI-ESP8266
   * NodeMCU 0.9 (ESP-12)
