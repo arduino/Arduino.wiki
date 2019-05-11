@@ -21,7 +21,7 @@ The style guide for examples is here : http://arduino.cc/en/Reference/StyleGuide
 
 The most significant addition to the format is the ability to add information about the library itself through a properties file called **library.properties**.
 
-This file allows the *Library Manager* to search and install a library and its dependencies in an easy and automated way.
+This file allows the *Library Manager* to search and install a library and its dependencies in an easy and automated way. It must be located in the root of the library folder.
 
 ### library.properties file format
 
