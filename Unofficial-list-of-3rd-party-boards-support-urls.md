@@ -529,5 +529,5 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * Captor: captor board for robot (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
     * Line: line detector for robot
 
-* **EBot Arduino core**: https://github.com/sanu-krishnan/ebot-arduino-core/blob/master/package_ebots.cc_index.json
+* **EBot Arduino core**: https://raw.githubusercontent.com/sanu-krishnan/ebot-arduino-core/master/package_ebots.cc_index.json
   * based on Atmega1284p
