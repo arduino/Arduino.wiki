@@ -273,7 +273,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **LinkIt Smart 7688 Duo (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_index.json
   * LinkIt Smart 7688 Duo(Atmega32U4)(3.3V)(8MHz)
 
-* **LinkIt 7697 (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json
+* **LinkIt 7697**: http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json
   * LinkIt 7697
 
 * **Macchina**: https://macchina.cc/package_macchina_index.json
