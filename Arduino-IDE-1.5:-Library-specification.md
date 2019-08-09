@@ -67,6 +67,10 @@ Example:
 
 Each folder has a specific purpose (sources, examples, documentation, etc). Folders not covered in this specification may be added as needed to future revisions.
 
+### Library Root folder
+
+The library root folder name must start with a basic letter (`A`-`Z` or `a`-`z`) or number (`0`-`9`), followed by basic letters, numbers, spaces (` `), underscores (`_`), dots (`.`) and dashes (`-`). The maximum length is 63 characters.
+
 ### Source code
 
 For 1.5.x+-only libraries, the source code resides in the **src** folder. For example:
