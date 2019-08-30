@@ -331,6 +331,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Navspark-GL: Arduino Compatible Development Board with GPS/GLONASS
   * NavSpark: Arduino Compatible Development Board with GPS
 
+* **NeKuNeKo**: https://nekuneko.github.io/arduino-board-index/package_nekuneko_index.json
+  * SoK Zero Dawn (SAMD21J18A)
+  * SoK M4 Advance (SAMD51J20A)
+
 * **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
   * ATmega16u2
   * ATmega32u2
