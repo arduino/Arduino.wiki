@@ -53,7 +53,7 @@ We can specify an OS-specific value for a property. For example the following fi
     tools.bossac.cmd=bossac
     tools.bossac.cmd.windows=bossac.exe
 
-will set the property **tools.bossac.cmd** to the value **bossac** on Linux and Mac OS and **bossac.exe** on Windows.
+will set the property **tools.bossac.cmd** to the value **bossac** on Linux and Mac OS and **bossac.exe** on Windows. Suffixes [supported](https://github.com/arduino/Arduino/blob/1.8.10/arduino-core/src/processing/app/helpers/PreferencesMap.java#L110-L112) are `.linux`, `.windows` and `.macosx`.
 
 ### Global Predefined properties
 
