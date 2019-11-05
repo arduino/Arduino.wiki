@@ -394,7 +394,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Quirkbot**: https://raw.githubusercontent.com/Quirkbot/QuirkbotArduinoHardware/master/package_quirkbot.com_index.json
   * [Quirkbot](http://quirkbot.com) support
 
-* **RFduino**: http://rfduino.com/package_rfduino_index.json
+* **RFduino (Discontinued)**: http://rfduino.com/package_rfduino_index.json
   * RFduino
 
 * **RedBear**: https://redbearlab.github.io/arduino/package_redbear_index.json
