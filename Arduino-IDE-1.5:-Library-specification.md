@@ -3,6 +3,7 @@ This is the specification for the 3rd party library format to be used with Ardui
 * rev.1 has been implemented starting with IDE version 1.5.3 (now superseded by rev.2)
 * rev.2 will be implemented starting from version 1.5.6
 * rev.2.1 will be implemented starting from version 1.6.10
+* rev.2.2 will be implemented starting from version 1.8.10
 
 This new library format is intended to be used in tandem with the Arduino IDE"s **Library Manager**, available since version 1.6.2. The Library Manager allows users to automatically download and install libraries needed in their projects, with an easy to use graphic interface. It doesn't yet take care of dependencies between libraries.
 More information about how Library Manager works are available [here](https://github.com/arduino/Arduino/wiki/Library-Manager-FAQ).
@@ -15,7 +16,7 @@ The Arduino library style guide is here : http://arduino.cc/en/Reference/APIStyl
 
 The style guide for examples is here : http://arduino.cc/en/Reference/StyleGuide
 
-# 1.5 library format (rev. 2.1)
+# 1.5 library format (rev. 2.2)
 
 ## Library metadata
 
@@ -45,6 +46,7 @@ The library.properties file is a key=value properties list. Every field in this 
    * Other
  * **url** - the URL of the library project, for a person to visit. For example, the library's GitHub page. This is used for the "More info" links in Library Manager
  * **architectures** - (defaults to `*`) a comma separated list of architectures supported by the library. If the library doesn’t contain architecture specific code use `*` to match all architectures. This field is used as one factor in determining priority when multiple libraries match an `#include` directive and to provide a warning message when the library is compiled for a board of an architecture that doesn't match any on the list.
+ * **depends** - **(available from Arduino IDE 1.8.10)** (optional) a comma-separated list of dependencies (libraries that are needed to build the current library). Since spaces are allowed in the `name` of a library, but not commas, you can refer to libraries containing spaces in the name without ambiguity for example `depends=Very long library name, Another library with long-name`
  * **dot_a_linkage** - **(available from IDE 1.6.0 / arduino-builder 1.0.0-beta13)** (optional) when set to `true`, the library will be compiled using a .a (archive) file. First, all source files are compiled into .o files as normal. Then instead of including all .o files in the linker command directly, all .o files are saved into a .a file, which is then included in the linker command. [1.5 format library folder structure](#layout-of-folders-and-files) is required.
  * **includes** - **(available from IDE 1.6.10)** (optional) a comma separated list of files to be added to the sketch as `#include <...>` lines. This property is used with the "Include library" command in the IDE. If the `includes` property is missing all the headers files (.h) on the root source folder are included.
  * **precompiled** - **(available from Arduino IDE 1.8.6/arduino-builder 1.4.0)** (optional) set to `true` to allow the use of .a (archive) and .so (shared object) files. The .a/.so file must be located at `src/{build.mcu}` where `{build.mcu}` is the architecture name of the target the file was compiled for. Ex: `cortex-m3` for the Arduino DUE. The static library should be linked as an ldflag.
@@ -62,6 +64,7 @@ Example:
     url=http://example.com/
     architectures=avr
     includes=WebServer.h
+    depends=ArduinoHttpClient
 
 ## Layout of folders and files
 
