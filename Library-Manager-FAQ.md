@@ -80,7 +80,7 @@ However, if you know your way through the code, you can change that URL with ano
 
 ### When I install a library that I know depends on another library, will this other library be installed as well?
 
-No, at the moment library dependencies are ignored. Current Library Manager aims at simplifying your life when dealing with installing a single library. If a library depends on another one, you'll have to install both.
+You can specify the dependencies of your library in the `depends` field of library.properties. As of Arduino IDE 1.8.10, the user will be prompted to install those libraries when they install your library via Library Manager. For more information, see the [library.properties file format documentation](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#libraryproperties-file-format).
 
 ### Can I install multiple versions of one library and use the proper one in my sketches?
 
