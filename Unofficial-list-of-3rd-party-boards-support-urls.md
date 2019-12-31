@@ -381,6 +381,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **OMC**: https://raw.githubusercontent.com/ThamesValleyReprapUserGroup/Beta-TVRRUG-Mendel90/master/Added-Documents/OMC/package_omc_index.json
   * [OMC](http://www.tvrrug.org.uk/): Open Motion Controller
 
+* **ROBOTIS**: https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_release/package_opencr_index.json
+
 * **Open Panzer**: https://openpanzerproject.github.io/OpenPanzerBoards/package_openpanzer_index.json
   * [TCB (Tank Control Board)](https://github.com/OpenPanzerProject/TCB) with ATmega2560 processor
 
