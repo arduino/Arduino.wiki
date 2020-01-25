@@ -557,3 +557,6 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **EBot Arduino core**: https://raw.githubusercontent.com/sanu-krishnan/ebot-arduino-core/master/package_ebots.cc_index.json
   * based on Atmega1284p
+
+* **AmbaSat-1 Satellite**: https://ambasat.com/boards/package_ambasat-1.com_index.json
+  * [AmbaSat-1 Space Satellite](https://ambasat.com/): The Low Earth Orbit Space Satellite Development Kit
