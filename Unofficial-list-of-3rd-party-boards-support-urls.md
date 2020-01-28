@@ -462,20 +462,15 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * AVR Boards (ATmega128RFA1 Development Board, Digital Sandbox, Fio v3, MaKey MaKey, Mega Pro (Mini) 3.3V, ProMicro 3.3V & 5V, Serial 7-Segment Display)
 
 * **STM32 core (official)**: https://raw.githubusercontent.com/stm32duino/BoardManagerFiles/master/STM32/package_stm_index.json
-  * Nucleo F030R8
-  * Nucleo F091RC
-  * Nucleo F103RB
-  * STM32VLDISCOVERY
-  * Nucleo F207ZG
-  * Nucleo F303RE
-  * Nucleo F401RE
-  * Nucleo F411RE
-  * Nucleo F429ZI
-  * STM32F407G-DISC1
-  * STM32F746G-DISCOVERY
-  * Nucleo L053R8
-  * Nucleo L432KC
-  * Nucleo L476RG
+  * Provide support of the following STM32 series:
+    * STM32F0, STM32F1, STM32F2, STM32F3, STM32F4, STM32F7
+    * STM32G0, STM32G4
+    * STM32H7
+    * STM32L0, STM32L1, STM32L4
+    * STM32MP1 (cortex-M)
+    * STM32WB
+  * List of current supported boards:
+    * https://github.com/stm32duino/Arduino_Core_STM32#boards-available
 
 * **STM8**: https://github.com/tenbaht/sduino/raw/master/package_sduino_stm8_index.json
   * An Arduino-like programming API that can be used from within the Arduino IDE or for Makefile-controlled builds.
