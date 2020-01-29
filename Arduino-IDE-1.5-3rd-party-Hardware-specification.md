@@ -274,7 +274,7 @@ Properties defined in a platform.txt created in the **hardware** subfolder of th
 
 # platform.local.txt
 
-Introduced in Arduino IDE 1.5.7. This file can be used to override properties defined in platform.txt or define new properties without modifying platform.txt.
+Introduced in Arduino IDE 1.5.7. This file can be used to override properties defined in platform.txt or define new properties without modifying platform.txt. It should be placed in the architecture folder.
 
 
 # boards.txt
