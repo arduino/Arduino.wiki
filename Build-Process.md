@@ -26,9 +26,9 @@ If the dependency is not present in any of those locations, the installed librar
 
 If multiple libraries contain a file that matches the `#include` directive, the priority is determined by applying the following rules, one by one in this order, until a rule determines a winner:
 
-1. A library that is architecture optimized or compatible wins against a library that is not architecture compatible (see [**Architecture Matching**](#architecture-matching))
+1. A library that is architecture compatible wins against a library that is not architecture compatible (see [**Architecture Matching**](#architecture-matching))
 1. A library that has better "folder name priority" wins (see [**Folder Name Priority**](#folder-name-priority))
-1. A library that is architecture optimized wins against a library that is architecture compatible (see [**Architecture Matching**](#architecture-matching))
+1. A library that is architecture optimized wins against a library that is not architecture optimized (see [**Architecture Matching**](#architecture-matching))
 1. A library that has a better "location priority" wins (see [**Location Priority**](#location-priority))
 1. A library that has a folder name with a better score using the "closest-match" algorithm wins
 1. A library that has a folder name that comes first in alphanumeric order wins
@@ -40,7 +40,7 @@ A library is considered **compatible** with architecture `X` if the `architectur
 - contains the catch-all `*`
 - is not specified at all.
 
-A library is considered **optimized** for architecture `X` only if the `architectures` field in library.properties explicitly contains the architecture `X`.
+A library is considered **optimized** for architecture `X` only if the `architectures` field in library.properties explicitly contains the architecture `X`. This means that a library that is optimized for architecture `X` is also compatible with it.
 
 Examples:
 
