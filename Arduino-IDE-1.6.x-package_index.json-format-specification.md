@@ -198,6 +198,7 @@ Each PLATFORM describes a core for a specific architecture. The fields needed ar
 
 The `version` field is validated by both Arduino IDE and [JSemVer](https://github.com/zafarkhaja/jsemver). Here are the rules Arduino IDE follows for parsing versions ([source](https://github.com/arduino/Arduino/blob/master/arduino-core/src/cc/arduino/contributions/VersionHelper.java)):
 
+* Split the version at the - character and continue with the first part.
 * If there are no dots (`.`), parse `version` as an integer and form a Version from that integer using `Version.forIntegers`
 * If there is one dot, split `version` into two, parse each part as an integer, and form a Version from those integers using `Version.forIntegers`
 * Otherwise, simply parse `version` into a Version using `Version.valueOf`
