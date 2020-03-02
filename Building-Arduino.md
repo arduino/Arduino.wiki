@@ -36,11 +36,12 @@ On Mac OS X (using [Homebrew](http://brew.sh/), first `brew update`), install:
 * git (`brew install git`)
 * JDK 8 
     ```
-    brew cask install java8
+    brew tap homebrew/cask-versions
+    brew cask install adoptopenjdk8
     ```
 * if you also have JDK 9 or 10 installed, you will need to select JDK 8 with (adjust jdk1.8.0_181.jdk to match the installed version).
     ```
-    export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_181.jdk/Contents/Home
+    export JAVA_HOME=/Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home
     ```
 * ant (`brew install ant`)
 
@@ -119,8 +120,7 @@ git clone --depth 1 https://github.com/arduino/Arduino.git
 ### Build it
 Use the command line:
 
-(**Note**: cd the path to build folder. Do not copy what is written next to the cd below.
-) 
+(**Note**: cd the path to build folder. Do not copy what is written next to the cd below.) 
 
 ```bash
 cd /path/to/arduino/build
