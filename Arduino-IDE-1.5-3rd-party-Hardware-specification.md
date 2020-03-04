@@ -23,9 +23,9 @@ If possible, follow existing architecture name conventions when creating hardwar
 
 Each architecture must be configured through a set of configuration files:
 
-- **platform.txt** contains definitions for the CPU architecture used (compiler, build process parameters, tools used for upload, etc.)
-- **boards.txt** contains definitions for the boards (board name, parameters for building and uploading sketches, etc.)
-- **programmers.txt** contains definitions for external programmers (typically used to burn bootloaders or sketches on a blank CPU/board)
+* **platform.txt** contains definitions for the CPU architecture used (compiler, build process parameters, tools used for upload, etc.)
+* **boards.txt** contains definitions for the boards (board name, parameters for building and uploading sketches, etc.)
+* **programmers.txt** contains definitions for external programmers (typically used to burn bootloaders or sketches on a blank CPU/board)
 
 ## Configuration files format
 
@@ -59,14 +59,12 @@ will set the property **tools.bossac.cmd** to the value **bossac** on Linux and 
 
 The Arduino IDE sets the following properties that can be used globally in all configurations files:
 
-    {runtime.platform.path}     - the absolute path of the platform folder (i.e. the folder containing boards.txt)
-    {runtime.hardware.path}     - the absolute path of the hardware folder (i.e. the folder containing the current platform folder)
-    {runtime.ide.path}          - the absolute path of the Arduino IDE folder
-    {runtime.ide.version}       - the version number of the Arduino IDE as a number (this uses two digits per version
-                                  number component, and removes the points and leading zeroes, so Arduino IDE 1.8.3
-                                  becomes 01.08.03 which becomes runtime.ide.version=10803).
-    {ide_version}               - Compatibility alias for {runtime.ide.version}
-    {runtime.os}                - the running OS ("linux", "windows", "macosx")
+* `{runtime.platform.path}`: the absolute path of the [board platform](#platform-terminology) folder (i.e. the folder containing boards.txt)
+* `{runtime.hardware.path}`: the absolute path of the hardware folder (i.e. the folder containing the [board platform](#platform-terminology) folder)
+* `{runtime.ide.path}`: the absolute path of the Arduino IDE folder
+* `{runtime.ide.version}`: the version number of the Arduino IDE as a number (this uses two digits per version number component, and removes the points and leading zeroes, so Arduino IDE 1.8.3 becomes 01.08.03 which becomes runtime.ide.version=10803).
+* `{ide_version}`: Compatibility alias for {runtime.ide.version}
+* `{runtime.os}`: the running OS ("linux", "windows", "macosx")
 
 Compatibility note: Versions before 1.6.0 only used one digit per version number component in `{runtime.ide.version}`
 (so 1.5.9 was 159, not 10509).
@@ -95,9 +93,9 @@ The Arduino IDE, before starting the build, determines the list of files to comp
 
 The IDE creates a temporary folder to store the build artifacts whose path is available through the global property **{build.path}**. A property **{build.project_name}** with the name of the project and a property **{build.arch}** with the name of the architecture is set as well.
 
-    {build.path}              - The path to the temporary folder to store build artifacts
-    {build.project_name}      - The project name
-    {build.arch}              - The MCU architecture (avr, sam, etc...)
+* `{build.path}`: The path to the temporary folder to store build artifacts
+* `{build.project_name}`: The project name
+* `{build.arch}`: The MCU architecture (avr, sam, etc...)
 
 There are some other **{build.xxx}** properties available, that are explained in the boards.txt section of this guide.
 
@@ -105,15 +103,15 @@ There are some other **{build.xxx}** properties available, that are explained in
 
 We said that the Arduino IDE determines a list of files to compile. Each file can be source code written in C (.c files), C++ (.cpp files) or Assembly (.S files). Every language is compiled using its respective **recipe**:
 
-    recipe.c.o.pattern       - for C files
-    recipe.cpp.o.pattern     - for CPP files
-    recipe.S.o.pattern       - for Assembly files
+* `recipe.c.o.pattern`: for C files
+* `recipe.cpp.o.pattern`: for CPP files
+* `recipe.S.o.pattern`: for Assembly files
 
 The recipes can be built concatenating other properties set by the IDE (for each file compiled):
 
-    {includes}                 - the list of include paths in the format "-I/include/path -I/another/path...."
-    {source_file}              - the path to the source file
-    {object_file}              - the path to the output file
+* `{includes}`: the list of include paths in the format "-I/include/path -I/another/path...."
+* `{source_file}`: the path to the source file
+* `{object_file}`: the path to the output file
 
 For example the following is used for AVR:
 
@@ -135,9 +133,9 @@ The core of the selected board is compiled as described in the previous paragrap
 
 The recipe can be built concatenating the following properties set by the IDE:
 
-    {object_file}              - the object file to include in the archive
-    {archive_file_path}        - fully qualified archive file (ex. "/path/to/core.a"). This property was added in Arduino IDE 1.6.6/arduino builder 1.0.0-beta12 as a replacement for {build.path}/{archive_file}.
-    {archive_file}             - the name of the resulting archive (ex. "core.a")
+* `{object_file}`: the object file to include in the archive
+* `{archive_file_path}`: fully qualified archive file (ex. "/path/to/core.a"). This property was added in Arduino IDE 1.6.6/arduino builder 1.0.0-beta12 as a replacement for {build.path}/{archive_file}.
+* `{archive_file}`: the name of the resulting archive (ex. "core.a")
 
 For example, Arduino provides the following for AVR:
 
@@ -155,9 +153,9 @@ All the artifacts produced by the previous steps (sketch object files, libraries
 
 The recipe can be built concatenating the following properties set by the IDE:
 
-    {object_files}             - the list of object files to include in the archive ("file1.o file2.o ....")
-    {archive_file_path}        - fully qualified archive file (ex. "/path/to/core.a"). This property was added in Arduino IDE 1.6.6/arduino builder 1.0.0-beta12 as a replacement for {build.path}/{archive_file}.
-    {archive_file}             - the name of the core archive file (ex. "core.a")
+* `{object_files}`: the list of object files to include in the archive ("file1.o file2.o ....")
+* `{archive_file_path}`: fully qualified archive file (ex. "/path/to/core.a"). This property was added in Arduino IDE 1.6.6/arduino builder 1.0.0-beta12 as a replacement for {build.path}/{archive_file}.
+* `{archive_file}`: the name of the core archive file (ex. "core.a")
 
 For example the following is used for AVR:
 
@@ -223,16 +221,16 @@ For detecting what libraries to include in the build, and for generating functio
 
 The recipes can be built concatenating other properties set by the IDE (for each file compiled):
 
-    {includes}                 - the list of include paths in the format "-I/include/path -I/another/path...."
-    {source_file}              - the path to the source file
-    {preprocessed_file_path}   - the path to the output file
+* `{includes}`: the list of include paths in the format "-I/include/path -I/another/path...."
+* `{source_file}`: the path to the source file
+* `{preprocessed_file_path}`: the path to the output file
 
 For example the following is used for AVR:
 
     preproc.macros.flags=-w -x c++ -E -CC
     recipe.preproc.macros="{compiler.path}{compiler.cpp.cmd}" {compiler.cpp.flags} {preproc.macros.flags} -mmcu={build.mcu} -DF_CPU={build.f_cpu} -DARDUINO={runtime.ide.version} -DARDUINO_{build.board} -DARDUINO_ARCH_{build.arch} {compiler.cpp.extra_flags} {build.extra_flags} {includes} "{source_file}" -o "{preprocessed_file_path}"
 
-Note that the `{preprocessed_file_path}` might point to (your platform's equivalent) of `/dev/null`. In this case, also passing `-MMD` to gcc is problematic, as it will try to generate a dependency file called `/dev/null.d`, which will usually result in a permission error. Since platforms typically include `{compiler.cpp.flags}` here, which includes `-MMD`, the Arduino IDE automatically filters out the `-MMD` option from the `recipe.preproc.macros` recipe to prevent this error.
+Note that the `{preprocessed_file_path}` might point to (your operating system's equivalent) of `/dev/null`. In this case, also passing `-MMD` to gcc is problematic, as it will try to generate a dependency file called `/dev/null.d`, which will usually result in a permission error. Since platforms typically include `{compiler.cpp.flags}` here, which includes `-MMD`, the Arduino IDE automatically filters out the `-MMD` option from the `recipe.preproc.macros` recipe to prevent this error.
 
 Note that older IDE versions used the **recipe.preproc.includes** recipe to determine includes, which is undocumented here. Since Arduino IDE 1.6.7 (arduino-builder 1.2.0) this was changed and **recipe.preproc.includes** is no longer used.
 
@@ -274,7 +272,7 @@ Properties defined in a platform.txt created in the **hardware** subfolder of th
 
 # platform.local.txt
 
-Introduced in Arduino IDE 1.5.7. This file can be used to override properties defined in platform.txt or define new properties without modifying platform.txt. It should be placed in the architecture folder.
+Introduced in Arduino IDE 1.5.7. This file can be used to override properties defined in platform.txt or define new properties without modifying platform.txt (e.g. when platform.txt is tracked by a version control system). It should be placed in the architecture folder.
 
 
 # boards.txt
@@ -310,20 +308,17 @@ The other properties will override the corresponding global properties of the ID
 This explains the presence of **{build.mcu}** or **{build.board}** in the platform.txt recipes: their value is overwritten respectively by **{uno.build.mcu}** and **{uno.build.board}** when the Uno board is selected!
 Moreover the IDE automatically provides the following properties:
 
-    {build.core.path}         - The path to the selected board's core folder
-                                (for example hardware/arduino/avr/core/arduino)
-    {build.system.path}       - The path to the selected platform's system folder if available
-                                (for example hardware/arduino/sam/system)
-    {build.variant.path}      - The path to the selected board variant folder
-                                (for example hardware/arduino/avr/variants/micro)
+* `{build.core.path}`: The path to the selected board's core folder (inside the [core platform](#platform-terminology), for example hardware/arduino/avr/core/arduino)
+* `{build.system.path}`: The path to the [core platform](#platform-terminology)'s system folder if available (for example hardware/arduino/sam/system)
+* `{build.variant.path}`: The path to the selected board variant folder (inside the [variant platform](#platform-terminology), for example hardware/arduino/avr/variants/micro)
 
 ## Cores
 
 Cores are placed inside the **cores** subfolder. Many different cores can be provided within a single platform. For example the following could be a valid platform layout:
 
-    hardware/arduino/avr/cores/         - Cores folder for "avr" architecture, package "arduino"
-    hardware/arduino/avr/cores/arduino  - the Arduino Core
-    hardware/arduino/avr/cores/rtos     - an hypothetical RTOS Core
+* `hardware/arduino/avr/cores/`: Cores folder for "avr" architecture, package "arduino"
+* `hardware/arduino/avr/cores/arduino`: the Arduino Core
+* `hardware/arduino/avr/cores/rtos`: an hypothetical RTOS Core
 
 The board's property **build.core** is used by the Arduino IDE to find the core that must be compiled and linked when the board is selected. For example if a board needs the Arduino core the **build.core** variable should be set to:
 
@@ -342,11 +337,11 @@ Sometimes a board needs some tweaking on default core configuration (different p
 Variants must be placed inside the **variants** folder in the current architecture.
 For example, Arduino AVR Boards uses:
 
-    hardware/arduino/avr/cores               - Core folder for "avr" architecture, "arduino" package
-    hardware/arduino/avr/cores/arduino       - The Arduino core
-    hardware/arduino/avr/variants/           - Variant folder for "avr" architecture, "arduino" package
-    hardware/arduino/avr/variants/standard   - ATmega328 based variants
-    hardware/arduino/avr/variants/leonardo   - ATmega32U4 based variants
+* `hardware/arduino/avr/cores`: Core folder for "avr" architecture, "arduino" package
+* `hardware/arduino/avr/cores/arduino`: The Arduino core
+* `hardware/arduino/avr/variants/`: Variant folder for "avr" architecture, "arduino" package
+* `hardware/arduino/avr/variants/standard`: ATmega328 based variants
+* `hardware/arduino/avr/variants/leonardo`: ATmega32U4 based variants
 
 In this example, the Arduino Uno board needs the *standard* variant so the **build.variant** property is set to *standard*:
 
@@ -461,9 +456,9 @@ Most **{upload.XXXX}** variables are used later in the avrdude upload recipe in 
 Most Arduino boards use a dedicated USB-to-serial chip, that takes care of restarting the main MCU (starting the bootloader) when the serial port is opened. However, boards that have a native USB connection (such as the Leonardo or Zero) will have to disconnect from USB when rebooting into the bootloader (after which the bootloader reconnects to USB and offers a new serial port for uploading). After the upload is complete, the bootloader disconnects from USB again, starts the sketch, which then reconnects to USB. Because of these reconnections, the standard restart-on-serial open will not work, since that would cause the serial port to disappear and be closed again. Instead, the sketch running on these boards interpret a bitrate of 1200bps as a signal the bootloader should be started.
 
 To let the IDE perform these steps, two board parameters can be set:
- 
+
 * `use_1200bps_touch` causes the IDE to briefly open the selected serial port at 1200bps (8N1) before starting the upload.
- * `wait_for_upload_port` causes the IDE to wait for the serial port to (re)appear before and after the upload. This is only used when `use_1200bps_touch` is also set.  When set, after doing the 1200bps touch, the IDE will wait for a new serial port to appear and use that as the port for uploads. Alternatively, if the original port does not disappear within a few seconds, the upload continues with the original port (which can be the case if the board was already put into bootloader manually, or the IDE missed the disconnect and reconnect). Additionally, after the upload is complete, the IDE again waits for a new port to appear (or the originally selected port to be present).
+* `wait_for_upload_port` causes the IDE to wait for the serial port to (re)appear before and after the upload. This is only used when `use_1200bps_touch` is also set.  When set, after doing the 1200bps touch, the IDE will wait for a new serial port to appear and use that as the port for uploads. Alternatively, if the original port does not disappear within a few seconds, the upload continues with the original port (which can be the case if the board was already put into bootloader manually, or the IDE missed the disconnect and reconnect). Additionally, after the upload is complete, the IDE again waits for a new port to appear (or the originally selected port to be present).
 
 Note that the IDE implementation of this 1200bps touch has some peculiarities, and the newer `arduino-cli` implementation also seems different (does not wait for the port after the reset, which is probably only needed in the IDE to prevent opening the wrong port on the serial monitor, and does not have a shorter timeout when the port never disappears).
 
@@ -556,7 +551,7 @@ Inside the boards.txt we can define a board that uses a core provided by another
 
 Note that we don't need to specify any architecture since the same architecture of "myboard" is used, so we just say "arduino:arduino" instead of "arduino:avr:arduino".
 
-The platform.txt settings are inherited from the referenced platform, thus there is no need to provide a platform.txt unless there are some specific properties that need to be overridden.
+The platform.txt settings are inherited from the referenced core platform, thus there is no need to provide a platform.txt unless there are some specific properties that need to be overridden.
 
 The libraries from the referenced platform are used, thus there is no need to provide a libraries. If libraries are provided the list of available libraries are the sum of the 2 libraries where the referencing platform has priority over the referenced platform.
 
@@ -570,6 +565,18 @@ In the same way we can use variants and tools defined on another platform:
 
 Using this syntax allows us to reduce the minimum set of files needed to define a new "hardware" to just the boards.txt file.
 
+Note that referencing a variant in another platform does *not* inherit any properties from that platform's platform.txt (like referencing a core does).
+
+## Platform Terminology
+Because boards can reference cores, variants and tools in different platforms, this means that a single build or upload can use data from up to four different platforms. To keep this clear, the following terminology is used:
+* The "board platform" is the platform that defines the currently selected board (e.g. the platform that contains the board.txt the board is defined in.
+* The "core platform" is the the platform that contains the core to be used.
+* The "variant platform" is the platform that contains the variant to be used.
+* The "tool platform" is the platform that contains the tool used for the current operation.
+
+In the most common case, without any references, all of these will refer to the same platform.
+
+Note that the above terminology is not in widespread use, but was invented for clarity within this document. In the actual arduino-cli code, the "board platform" is called `targetPlatform`, the "core platform" is called `actualPlatform`, the others are pretty much nameless.
 
 # boards.local.txt
 
