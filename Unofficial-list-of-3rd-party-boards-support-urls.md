@@ -170,11 +170,12 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * EESA-IOT 5.0 v1.0 more info in http://www.elemon.com.ar/NovedadesDet.aspx?Id=56
 
 * **Elektor**
-  * IDE 1.6.6: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.6_index.json
-  * IDE 1.6.5: https://raw.githubusercontent.com/ElektorLabs/arduino/master/package_elektor-labs.com_ide-1.6.5_index.json
   * Elektor.Labs [support](http://www.elektor-labs.com), [main site](http://www.elektor.com)
-  * Platino Universal AVR Board (supports 28-pin and 40-pin devices)], [project page](http://www.elektor-labs.com/platino)
-  * eRIC Nitro (with on-board LPRS radio module), [project page](http://www.elektor-labs.com/eric-nitro)
+  * Elektor Uno R4 (ATmega328PB, [project page](https://www.elektormagazine.com/labs/elektorino-uno-r4-150790)): https://github.com/ElektorLabs/Arduino/releases/download/v1.0.1/package_elektor_uno_r4_1_8_x_index.json
+  * Platino Universal AVR Board (supports 28-pin and 40-pin devices), [project page](https://www.elektormagazine.com/labs/platino-versatile-board-for-avr-microcontrollers-100892-150555)) 
+  * AVR Playground (dev board with many peripherals + mikroe Click slot, [project page](https://www.elektormagazine.com/labs/avr-playground-129009-2))
+  * eRIC Nitro (with on-board LPRS radio module), [project page](https://www.elektormagazine.com/labs/eric-nitro-150308)):
+  https://github.com/ElektorLabs/Arduino/releases/download/v1.0.1/package_elektor_index.json
 
 * **Engimusing**: https://engimusing.github.io/arduinoIDE/package_engimusing_modules_index.json
   * Engimusing has a variety of small boards which are centered around the Silicon Labs Gecko microprocessors.
