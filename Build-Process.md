@@ -1,3 +1,5 @@
+# NOTICE: this page is being migrated to the arduino-cli repository's documentation: https://github.com/arduino/arduino-cli/pull/616
+
 The process the Arduino environment uses to build a sketch. More useful information can be found in the [Arduino IDE 1.5 3rd party Hardware specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification). Note that the following refers specifically to the build process for AVR targets. Other architectures will have a similar build process.
 
 ## Overview
