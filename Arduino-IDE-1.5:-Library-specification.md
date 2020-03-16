@@ -1,3 +1,5 @@
+# NOTICE: this page is being migrated to the arduino-cli repository's documentation: https://github.com/arduino/arduino-cli/pull/616
+
 This is the specification for the 3rd party library format to be used with Arduino IDE 1.5.x onwards.
 
 * rev.1 has been implemented starting with IDE version 1.5.3 (now superseded by rev.2)
