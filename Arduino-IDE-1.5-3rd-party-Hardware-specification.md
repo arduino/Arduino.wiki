@@ -1,3 +1,5 @@
+# NOTICE: this page is being migrated to the arduino-cli repository's documentation: https://github.com/arduino/arduino-cli/pull/616
+
 This specification is a 3rd party Hardware format to be used in Arduino IDE starting from 1.5.x series. \
 This specification allows a 3rd party vendor/maintainer to add support for new boards inside the Arduino IDE by providing a file to unzip into the *hardware* folder of Arduino's sketchbook folder. \
 It is also possible to add new 3rd party boards by providing just one configuration file.
