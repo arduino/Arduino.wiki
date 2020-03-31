@@ -127,7 +127,7 @@ cd /path/to/arduino/build
 ant dist
 ```
 
-This will prompt you to enter an Arduino version to build (the latest development version will be listed in the prompt, i.e. 1.8.3) before it starts the build.
+This will prompt you to enter an Arduino version to build (the latest development version will be listed in the prompt, i.e. 1.8.13) before it starts the build.
 
 If everything went well, you'll have no errors.
 (Feel free to make edits of things to include here for common problems.)
