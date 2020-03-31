@@ -44,7 +44,7 @@ Design changes (to the Arduino environment or core libraries) should be discusse
 
 # Writing Libraries
 
-Libraries are essential for extending the functionality of Arduino.  A few key libraries are maintained by the development team and included with the Arduino software distribution.  Many others are contributed by the community and listed on the [libraries list](http://playground.arduino.cc/Main/LibraryList).  Writing a library is a great way to contribute to Arduino.  See [this tutorial](http://arduino.cc/en/Hacking/LibraryTutorial) for instructions.  If you've written a library, consider posting it to the developers mailing list for suggestions or possible inclusion in the list of contributed libraries.
+Libraries are essential for extending the functionality of Arduino.  A few key libraries are maintained by the development team and included with the Arduino software distribution.  Many others are contributed by the community and listed in the [Arduino Library Manager index](https://github.com/arduino/Arduino/wiki/Library-Manager-FAQ).  Writing a library is a great way to contribute to Arduino.  See [this tutorial](http://arduino.cc/en/Hacking/LibraryTutorial) for instructions.  If you've written a library, consider posting it to the developers mailing list for suggestions.
 
 # Source Code
 The Arduino [source code](http://github.com/arduino/Arduino) is stored in a Git repository hosted by GitHub.  See [Building Arduino](https://github.com/arduino/Arduino/wiki/Building-Arduino) for instructions for getting and building the source.
