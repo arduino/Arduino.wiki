@@ -38,7 +38,7 @@ In order to change contents of an already published library version, you can rec
 
 In order to **un**publish a library version, delete its related tag/release.
 
-Modified or Deleted library versions are processed every Sunday.
+Once you have done that, open an issue on [Arduino's GitHub](https://github.com/arduino/Arduino/issues), specifying the URL of the library repository and requesting that the library be updated.
 
 ### Why aren't releases of my library being picked up by Library Manager?
 
