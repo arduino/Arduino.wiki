@@ -474,7 +474,7 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
     * STM32MP1 (cortex-M)
     * STM32WB
   * List of current supported boards:
-    * https://github.com/stm32duino/Arduino_Core_STM32#boards-available
+    * https://github.com/stm32duino/Arduino_Core_STM32#supported-boards
 
 * **STM8**: https://github.com/tenbaht/sduino/raw/master/package_sduino_stm8_index.json
   * An Arduino-like programming API that can be used from within the Arduino IDE or for Makefile-controlled builds.
