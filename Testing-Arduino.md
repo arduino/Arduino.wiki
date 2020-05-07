@@ -2,7 +2,7 @@ This repository contains a number of automated tests, that can be used after mak
 
 These tests live in the `app/tests` directory and use the Junit test framework (version 4). Some tests are silent and just test some java code, while other tests actually start the Arduino IDE, opening up a window and manipulating it (using the "fest" library). When running these tests (i.e. when running *all* tests), you should probably leave your computer alone while te tests run, to prevent accidentally influencing the tests.
 
-*Note*: Tests that manipulate the GUI do not seem to work on all systems reliably. In particular, it seems that Java 11, GUI scaling and multiple monitors might be causing problems in some cases (see these bug reports for assertj, a more recent fork of fest: [1](https://github.com/joel-costigliola/assertj-swing/issues/160), [2](https://github.com/joel-costigliola/assertj-swing/issues/158), [3](https://github.com/joel-costigliola/assertj-swing/issues/229)).
+**Note**: Tests that manipulate the GUI do not seem to work on all systems reliably. In particular, it seems that Java 11, GUI scaling and multiple monitors might be causing problems in some cases (see [#10168](https://github.com/arduino/Arduino/issues/10168)).
 
 ### Commandline using ant
 
