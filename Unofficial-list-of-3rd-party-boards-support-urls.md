@@ -423,12 +423,27 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * ATmega328
   * ATmega32U4
 
-* **Seeeduino(Seeed Studio)**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
-  * Seeeduino V3.0(ATmega328P)
-  * Seeeduino Mega 2560
-  * Seeeduino V4(ATmega328P)
-  * Seeeduino Lotus
-  * Seeeduino Lite
+* **Seeed Studio**:
+  * **Seeeduino**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
+      * Seeeduino V3.0(ATmega328P)
+      * Seeeduino Mega 2560
+      * Seeeduino V4(ATmega328P)
+      * Seeeduino Lotus
+      * Seeeduino Lite
+  * **Seeed SAMD Boards**: https://files.seeedstudio.com/arduino/package_seeeduino_boards_index.json
+      * Wio Terminal
+      * Seeeduino XIAO
+      * Seeeduino Femto
+      * Seeeduino Zero
+      * Seeeduino LoRaWAN
+
+* **Seeed K.K.**: http://www.seeed.co.jp/package_SeeedJP_index.json
+  * **SeeedJP STM32 Boards**
+      * Seeed Wio LTE Cat.1
+      * Seeed Wio 3G
+      * Seeed Wio LTE M1/NB1(BG96)
+  * **SeeedJP ReButton**
+      * Seeed ReButton
 
 * **Simba**:
   * **Simba AVR**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/avr/package_simba_avr_index.json
