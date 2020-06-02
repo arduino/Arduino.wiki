@@ -435,6 +435,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
       * Seeeduino XIAO
       * Seeeduino Femto
       * Seeeduino Zero
+          * Seeeduino Cortex-M0+
+          * Seeeduino Lotus Cortex-M0+
+          * Wio Lite W600 - ATSAMD21 Cortex-M0 Wireless Development Board
+          * Wio Lite MG126 - ATSAMD21 Cortex-M0 Blue Wireless Development Board
       * Seeeduino LoRaWAN
 
 * **Seeed K.K.**: http://www.seeed.co.jp/package_SeeedJP_index.json
