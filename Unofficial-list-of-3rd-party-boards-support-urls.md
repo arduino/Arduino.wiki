@@ -108,10 +108,11 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * chipKIT forums http://chipkit.net/forum
 
 * **ClearCore**: https://www.teknic.com/files/downloads/package_clearcore_index.json
-  * A specialized motion and I/O controller that can control up to 4 axes of point-to-point motion (servos and stepper drives) with 13 points of mixed analog and digital industrial 24V I/O.
-  * C++ programmable, with Arduino wrapper
-  * [More info](https://www.teknic.com/products/clearcore/)
-  * [Documentation](https://teknic-inc.github.io/ClearCore-library/)
+  * Teknic ClearCore
+    * A specialized motion and I/O controller that can control up to 4 axes of point-to-point motion (servos and stepper drives) with 13 points of mixed analog and digital industrial 24V I/O.
+    * C++ programmable, with Arduino wrapper
+    * [More info](https://www.teknic.com/products/io-motion-controller/)
+    * [Documentation](https://teknic-inc.github.io/ClearCore-library/)
 
 * **clkdiv8**: http://clkdiv8.com/download/package_clkdiv8_index.json
   * Sparrow V4 Board: [http://clkdiv8.com](https://clkdiv8.com/wiki/doku.php)
