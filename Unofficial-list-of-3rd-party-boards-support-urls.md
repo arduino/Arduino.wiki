@@ -212,6 +212,29 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **FemtoCow**: https://raw.githubusercontent.com/FemtoCow/ATTinyCore/master/Downloads/package_femtocow_attiny_index.json
   * ATtiny84, ATtiny85, ATtiny861, ATtiny167, ATtiny2313, ATtiny88
 
+* **FPGArduino**: http://www.nxlab.fer.hr/fpgarduino/package_f32c_core_index.json
+  * ULX3S (Lattice ECP5 12F/25F/45F/85F)
+  * ULX2S SRAM
+  * Lattice FleaFPGA-Uno (Fleasystems Lattice MachXO2-7000HC) 
+  * Lattice Brevia / Brevia2
+  * Mikroprojekt Kondor AX Lattice ECP5
+  * Mikroprojekt Sparrowhawk FX Lattice ECP3
+  * ReVerSE-U16 (Altera Cyclone-IV)
+  * Spartan-3 (3E, 3A, 3AN) Starter Kits
+  * Terasic DE0-Nano
+  * Terasic DE10-Lite (Altera MAX 10)
+  * Altera TB276 Board
+  * Basys-3
+  * Digilent ZYBO
+  * E2LP
+  * Nexys-3
+  * Xilinx ESA11 Artix-7 board
+  * Xilinx Scarab Hardware miniSpartan6+ Board
+  * Xilinx Numato Mimas V2 Spartan-6
+  * Xilinx Posedge-One Spartan-6
+  * Xilinx TB299 Board 
+  * FPGArduino Generic f32c SoC
+
 * **ftDuino**: https://raw.githubusercontent.com/harbaum/ftduino/master/package_ftduino_index.json
   * [ftDuino fischertechnik compatible controller](http://ftduino.de)
 
