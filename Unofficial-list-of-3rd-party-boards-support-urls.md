@@ -313,6 +313,12 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Macchina**: https://macchina.cc/package_macchina_index.json
   * [Macchina M2](https://www.macchina.cc/)
 
+* **MassDuino**: https://raw.githubusercontent.com/dimag0g/massduino_boards/master/package_massduino_index.json
+  * MassDuino UNO Pro (MD3248P-LQFP48)
+  * MassDuino UNO (MD3208P-LQFP32)
+  * MassDuino UNO LC (MD328D-LQFP32)
+  * MassDuino UNO R4 (MD88D-SSOP20)
+
 * **MattairTech LLC**: https://www.mattairtech.com/software/arduino/package_MattairTech_index.json
   * MT-D21E (ATSAMD21ExxA)
   * MT-D11 (ATSAMD11D14AM)
