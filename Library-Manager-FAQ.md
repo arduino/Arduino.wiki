@@ -7,7 +7,7 @@ https://www.arduino.cc/en/Guide/Libraries#toc3
 
 From a list of public Git repos, a job (a small program that runs regularly) fetches every tag, verifies library files and pushes the updated [list](http://downloads.arduino.cc/libraries/library_index.json) onto the Arduino download server.
 Only valid libraries and their tags are published. A library is **not valid** when:
-* it's not in [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) and in particular it misses a [library.properties](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#library-metadata) file (1.5 format folder layout is not required)
+* it's not in [1.5 format](https://arduino.github.io/arduino-cli/latest/library-specification) and in particular it misses a [library.properties](https://arduino.github.io/arduino-cli/latest/library-specification/#library-metadata) file (1.5 format folder layout is not required)
 * its `name` field in library.properties starts with `Arduino`
 * its `url` field in library.properties is left blank
 * its version number is not [semver compliant](http://semver.org/)
@@ -21,7 +21,7 @@ Only valid libraries and their tags are published. A library is **not valid** wh
 ### How can I add my library to Library Manager?
 
 * Your library repository must be hosted on a major git-hosting website like GitHub, BitBucket or GitLab (other hosting site may be considered on request).
-* Ensure your library is compliant with [1.5 format](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification) (1.5 format folder layout is not required)
+* Ensure your library is compliant with [1.5 format](https://arduino.github.io/arduino-cli/latest/library-specification/) (1.5 format folder layout is not required)
 * Your library must not have the same library.properties `name` value (regardless of case) as another library previously added to the Library Manager index.
 * [Tag](https://git-scm.com/book/en/v2/Git-Basics-Tagging) it and push the tag (or create a release if you web hosting offers a way to do it, for example with [GitHub "releases"](https://help.github.com/articles/creating-releases/))
 * Open an issue on [Arduino's GitHub](https://github.com/arduino/Arduino/issues), specifying the URL of the repository from where to download your library. If you have multiple libraries to submit you are welcome to do them all in a single issue.
@@ -51,7 +51,7 @@ Changing the `name` value in your library.properties from the one it had at the 
 ### How can I change my library's name?
 
 For the sake of continuity, libraries in the Library Manager list are locked in to the name they had at the time they were added to the list. If you wish to change the name it will need to be done manually by request:
-1. Change the `name` value in your [library.properties file](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#libraryproperties-file-format) and update the `version`.
+1. Change the `name` value in your [library.properties file](https://arduino.github.io/arduino-cli/latest/library-specification/#libraryproperties-file-format) and update the `version`.
 1. Create a release or tag that matches the updated `version` value in library.properties.
 1. Submit an [issue report](https://github.com/arduino/Arduino/issues/new) requesting the name be changed and the URL of your library's repository.
 
@@ -80,7 +80,7 @@ However, if you know your way through the code, you can change that URL with ano
 
 ### When I install a library that I know depends on another library, will this other library be installed as well?
 
-You can specify the dependencies of your library in the `depends` field of library.properties. As of Arduino IDE 1.8.10, the user will be prompted to install those libraries when they install your library via Library Manager. For more information, see the [library.properties file format documentation](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification#libraryproperties-file-format).
+You can specify the dependencies of your library in the `depends` field of library.properties. As of Arduino IDE 1.8.10, the user will be prompted to install those libraries when they install your library via Library Manager. For more information, see the [library.properties file format documentation](https://arduino.github.io/arduino-cli/latest/library-specification/#libraryproperties-file-format).
 
 ### Can I install multiple versions of one library and use the proper one in my sketches?
 
