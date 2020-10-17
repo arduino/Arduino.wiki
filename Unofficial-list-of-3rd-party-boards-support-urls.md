@@ -367,6 +367,9 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * MoteinoMEGA (16 MHz)
   * [All about Moteino](http://lowpowerlab.com/moteino)
 
+* **Move38**: https://boardsmanager.com/package_move38.com-blinks_index.json
+  * [blink](https://move38.com/pages/developer)
+
 * **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
   * Navspark-GL: Arduino Compatible Development Board with GPS/GLONASS
   * NavSpark: Arduino Compatible Development Board with GPS
