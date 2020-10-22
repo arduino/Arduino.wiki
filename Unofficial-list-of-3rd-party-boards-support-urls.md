@@ -433,8 +433,8 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
 
 * **panStamp**: http://panstamp.org/arduino/package_panstamp_index.json
-  * [panStamp AVR](http://www.panstamp.com/product/panstamp-avr/) w/ Atmega328p
-  * [panStamp NRG](http://www.panstamp.com/product/197/) w/ CC430F5137 (TI MSP430 core + CC1101)
+  * [panStamp AVR](https://github.com/panStamp/panstamp/wiki/panStamp-AVR-2.-Technical-details) w/ Atmega328p
+  * [panStamp NRG](https://github.com/panStamp/panstamp/wiki/panStamp-NRG-2.-Technical-details) w/ CC430F5137 (TI MSP430 core + CC1101)
 
 * **Quirkbot**: https://raw.githubusercontent.com/Quirkbot/QuirkbotArduinoHardware/master/package_quirkbot.com_index.json
   * [Quirkbot](http://quirkbot.com) support
