@@ -170,6 +170,11 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
   * Digistump DigiX
   * Note: Includes driver installer for Windows installs
 
+* **Digistump maintained**: https://raw.githubusercontent.com/ArminJo/DigistumpArduino/master/package_digistump_index.json
+  * Digispark (all frequencies)
+  * Digispark Pro (16 MHz)
+  * MH-ET LIVE Tiny88 (16 MHz ATTinyCore)
+
 * **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
   * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
 
