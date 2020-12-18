@@ -22,8 +22,10 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 * **Alorium**: https://raw.githubusercontent.com/AloriumTechnology/Arduino_Boards/master/package_aloriumtech_index.json
   * [XLR8](http://www.aloriumtech.com/): FPGA accelerated AVR compatible Boards
 
-* **Ameba**: https://github.com/Ameba8195/Arduino/raw/master/release/package_realtek.com_ameba_index.json
-  * Ameba (RTL8195AM, RTL8711AM, RTL8711AF)
+* **Ameba**: https://github.com/ambiot/ambd_arduino/raw/master/Arduino_package/package_realtek.com_amebad_index.json
+  * Amebad SoC with WiFi 5G and BLE 5.0 - RTL8722DM
+  * Amebad SoC with WiFi and BLE 5.0 - RTL8722CSM
+  * Ameba1 (https://github.com/ambiot/amb1_arduino/raw/master/Arduino_package/package_realtek.com_ameba1_index.json) SoC with WiFi - (RTL8195AM, RTL8710AF, RTL8711AM) 
 
 * **Arduino MKR1000 - Beta**: http://downloads.arduino.cc/packages/package_mkr1000_index.json
   * Hackster.io - MKR1000 Build
