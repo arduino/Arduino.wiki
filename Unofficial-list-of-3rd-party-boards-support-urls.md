@@ -623,4 +623,4 @@ Have you added support for a non Arduino board to the Arduino IDE? Please let ev
 
 * **AmbaSat-1 Satellite**: https://ambasat.com/boards/package_ambasat-1.com_index.json
   * [AmbaSat-1 Space Satellite](https://ambasat.com/): The Low Earth Orbit Space Satellite Development Kit
-* **
+* **K
