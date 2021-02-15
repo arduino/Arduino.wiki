@@ -21,6 +21,9 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Alorium**: https://raw.githubusercontent.com/AloriumTechnology/Arduino_Boards/master/package_aloriumtech_index.json
   * [XLR8](http://www.aloriumtech.com/): FPGA accelerated AVR compatible Boards
 
+* **AmbaSat-1 Satellite**: https://ambasat.com/boards/package_ambasat-1.com_index.json
+  * [AmbaSat-1 Space Satellite](https://ambasat.com/): The Low Earth Orbit Space Satellite Development Kit
+
 * **Ameba**: https://github.com/ambiot/ambd_arduino/raw/master/Arduino_package/package_realtek.com_amebad_index.json
   * Amebad SoC with WiFi 5G and BLE 5.0 - RTL8722DM
   * Amebad SoC with WiFi and BLE 5.0 - RTL8722CSM
@@ -178,6 +181,9 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 
 * **Dwengo**: http://www.dwengo.org/sites/default/files/package_dwengo.org_dwenguino_index.json
   * Dwenguino (http://www.dwengo.org/tutorials/dwenguino/dwenguino-board)
+
+* **EBot Arduino core**: https://raw.githubusercontent.com/sanu-krishnan/ebot-arduino-core/master/package_ebots.cc_index.json
+  * based on ATmega1284P
 
 * **Electronica Elemon**: https://raw.githubusercontent.com/MauricioJancic/Elemon/master/package_Elemon_index.json
   * EESA-IOT 5.0 v1.0 more info in http://www.elemon.com.ar/NovedadesDet.aspx?Id=56
@@ -616,9 +622,3 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
     * Pilo: extension I/O board for Raspberry Pi
     * Captor: captor board for robot (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
     * Line: line detector for robot
-
-* **EBot Arduino core**: https://raw.githubusercontent.com/sanu-krishnan/ebot-arduino-core/master/package_ebots.cc_index.json
-  * based on ATmega1284P
-
-* **AmbaSat-1 Satellite**: https://ambasat.com/boards/package_ambasat-1.com_index.json
-  * [AmbaSat-1 Space Satellite](https://ambasat.com/): The Low Earth Orbit Space Satellite Development Kit
