@@ -1,6 +1,7 @@
-Have you added support for a non Arduino board to the Arduino IDE? Please let everyone know by publishing your package_**YOUR-NAME**_**PACKAGE-NAME**_index.json URL.
+Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installation support for an Arduino compatible board? Please let everyone know by publishing your [package index](https://arduino.github.io/arduino-cli/latest/package_index_json-specification/) URL.
 
-### List of 3rd party boards support URLs
+<a id="list-of-3rd-party-boards-support-urls"></a>
+### List of 3rd party Boards Manager URLs
 
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
