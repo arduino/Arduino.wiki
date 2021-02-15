@@ -40,7 +40,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * [Arduboy](https://www.arduboy.com/) miniature game system and developer kit
 
 * **Arducam**: http://www.arducam.com/downloads/ESP8266_UNO/package_ArduCAM_index.json
-  * Arducam ESP8266 UNO 
+  * Arducam ESP8266 UNO
   * Arducam ESP32S UNO (http://www.arducam.com/downloads/ESP32_UNO/package_ArduCAM_ESP32S_UNO_index.json)
 
 * **Ariadne Bootloader**: https://per1234.github.io/Ariadne-Bootloader/package_codebendercc_ariadne-bootloader_index.json
@@ -60,7 +60,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * All can be programmed via an UNO and the integrated Tiny Safe Boot (TSB) bootloader or the integrated ISP programming
   * More on [the ATFlash website](https://mesom.de/atflash/index_english.html)
 
-* **Atmega & Attiny cores**: http://www.leonardomiliani.com/repository/package_leonardomiliani.com_index.json
+* **ATmega & ATtiny cores**: http://www.leonardomiliani.com/repository/package_leonardomiliani.com_index.json
   * ATmega644/644P & ATmega1284P core (w/bootloader)
   * ATmega168P/328P core (for standalone MCUs)
   * ATtiny24/44/84, ATtiny25/45/85, and ATtiny2313/4313 core (I2C & SoftSerial)
@@ -77,7 +77,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
   * ATtiny441/841, 1634, 828 (optiboot support on 841/1634/828)
 
-* **AutomationDirect.com**: https://raw.githubusercontent.com/facts-engineering/facts-engineering.github.io/master/package_productivity-P1AM-boardmanagermodule_index.json 
+* **AutomationDirect.com**: https://raw.githubusercontent.com/facts-engineering/facts-engineering.github.io/master/package_productivity-P1AM-boardmanagermodule_index.json
   * [P1AM-100](https://facts-engineering.github.io/) The ProductivityOpen P1AM-100 is an automation platform compatible with Productivity1000 Series I/O modules, P1AM Series shields, and Arduino MKR format shields.
 
 * **avdweb**: https://raw.githubusercontent.com/avandalen/SAM15x15/master/package_avdweb_nl_index.json
@@ -93,7 +93,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * [Azure IoT Hub](https://microsoft.github.io/azure-iot-developer-kit/)
 
 * **Barebones ATmega Chips (no bootloader)**: https://raw.githubusercontent.com/carlosefr/atmega/master/package_carlosefr_atmega_index.json
-  * ATmega8/168/168p/328/328P (internal and external clocks)
+  * ATmega8/168/168P/328/328P (internal and external clocks)
 
 * **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
   * [GitHub - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
@@ -221,7 +221,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **FPGArduino**: http://www.nxlab.fer.hr/fpgarduino/package_f32c_core_index.json
   * ULX3S (Lattice ECP5 12F/25F/45F/85F)
   * ULX2S SRAM
-  * Lattice FleaFPGA-Uno (Fleasystems Lattice MachXO2-7000HC) 
+  * Lattice FleaFPGA-Uno (Fleasystems Lattice MachXO2-7000HC)
   * Lattice Brevia / Brevia2
   * Mikroprojekt Kondor AX Lattice ECP5
   * Mikroprojekt Sparrowhawk FX Lattice ECP3
@@ -238,7 +238,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * Xilinx Scarab Hardware miniSpartan6+ Board
   * Xilinx Numato Mimas V2 Spartan-6
   * Xilinx Posedge-One Spartan-6
-  * Xilinx TB299 Board 
+  * Xilinx TB299 Board
   * FPGArduino Generic f32c SoC
 
 * **ftDuino**: https://raw.githubusercontent.com/harbaum/ftduino/master/package_ftduino_index.json
@@ -251,7 +251,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 
 * **HidnSeek**: http://hidnseek.github.io/hidnseek/package_hidnseek_boot_index.json
   * Main HidnSeek site: https://hidnseek.fr
-  * An ATmega328P for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, SIGFOX RF link (w/USB boot loader)
+  * An ATmega328P for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, Sigfox RF link (w/USB boot loader)
 
 * **In-Circuit**: http://library.radino.cc/Arduino_1_8/package_radino_radino32_index.json
   * radino32 DW1000
@@ -283,7 +283,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 
 * **Iteaduino Lite**: https://raw.githubusercontent.com/udif/ITEADSW_Iteaduino-Lite-HSP/master/package/package_iteaduino_lite_index.json
   * [Iteaduino Lite](https://www.itead.cc/wiki/Iteaduino_Lite) is a cheap Arduino clone (no longer sold), which is based on an ATmega88 chip clone called LGT8F88A.
-  * This package is fork of the original Itead GitHub repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
+  * This package is fork of the original ITead GitHub repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
 
 * **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
   * Sanguino
@@ -311,7 +311,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * MediaTek v1.0
 
 * **LinkIt Smart 7688 Duo (Seeed Studio)**: http://download.labs.mediatek.com/package_mtk_linkit_smart_7688_index.json
-  * LinkIt Smart 7688 Duo(Atmega32U4)(3.3V)(8MHz)
+  * LinkIt Smart 7688 Duo(ATmega32U4)(3.3V)(8MHz)
 
 * **LinkIt 7697**: http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json
   * LinkIt 7697
@@ -385,11 +385,11 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * SoK M4 Advance (SAMD51J20A)
 
 * **NicoHood HoodLoader2**: https://raw.githubusercontent.com/NicoHood/HoodLoader2/master/package_NicoHood_HoodLoader2_index.json
-  * ATmega16u2
-  * ATmega32u2
-  * ATmega8u2
+  * ATmega16U2
+  * ATmega32U2
+  * ATmega8U2
   * AT90USB162
-  * Original ATmega16u2 DFU Firmware
+  * Original ATmega16U2 DFU Firmware
   * Arduino Uno HID-Bridge
   * Arduino Mega 2560 HID-Bridge
 
@@ -417,7 +417,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 
 * **OLIMEX**:
   * **OLIMEX (AVR BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/AVR/package_olimex_avr_index.json
-    * Examples for OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32u4, OLIMEXINO-NANO, etc)
+    * Examples for OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32U4, OLIMEXINO-NANO, etc)
     * Examples for OLIMEX AVR Digispark-like boards (OLIMEXINO-85, OLIMEXINO-85S, OLIMEXINO-85BC, FOSDEM-85, etc)
     * Libraries and examples for various OLIMEX shields and UEXT extension boards (MOD-LCD1x9, SHIELD-LCD16x2, MOD-IO2, etc)
   * **OLIMEX (PIC BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/PIC/package_olimex_pic_index.json
@@ -439,7 +439,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * GeoLink [OpenTracker](https://geolink.io/opentracker.php)
 
 * **panStamp**: http://panstamp.org/arduino/package_panstamp_index.json
-  * [panStamp AVR](https://github.com/panStamp/panstamp/wiki/panStamp-AVR-2.-Technical-details) w/ Atmega328p
+  * [panStamp AVR](https://github.com/panStamp/panstamp/wiki/panStamp-AVR-2.-Technical-details) w/ ATmega328P
   * [panStamp NRG](https://github.com/panStamp/panstamp/wiki/panStamp-NRG-2.-Technical-details) w/ CC430F5137 (TI MSP430 core + CC1101)
 
 * **Quirkbot**: https://raw.githubusercontent.com/Quirkbot/QuirkbotArduinoHardware/master/package_quirkbot.com_index.json
@@ -534,7 +534,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
     * STM32G0, STM32G4
     * STM32H7
     * STM32L0, STM32L1, STM32L4
-    * STM32MP1 (cortex-M)
+    * STM32MP1 (Cortex-M)
     * STM32WB
   * List of current supported boards:
     * https://github.com/stm32duino/Arduino_Core_STM32#supported-boards
@@ -543,14 +543,14 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * An Arduino-like programming API that can be used from within the Arduino IDE or for Makefile-controlled builds.
   * Using the SDCC and written in plain C instead of C++.
   * STM8F103 breakout board
-  * ESP14 Wifi board
+  * ESP14 WiFi board
   * STM8S105Discovery board
 
 * **STM32F1xx/STM32F4xx/STM32F3xx Series**: http://dan.drown.org/stm32duino/package_STM32duino_index.json
   * STM32 Discovery F407
   * STM32Stamp F405
   * Netduino2 F405
-  * STM32F3Discovery 
+  * STM32F3Discovery
   * Maple Mini
   * Maple (Rev 3)
   * Maple (RET 6)
@@ -560,7 +560,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * Generic STM32F103R series
   * Generic STM32F103T series
   * Generic STM32F103V series
-  * Generic STM32F103Z series         
+  * Generic STM32F103Z series
   * Generic GD32F103C series
 
 * **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
@@ -618,7 +618,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
     * Line: line detector for robot
 
 * **EBot Arduino core**: https://raw.githubusercontent.com/sanu-krishnan/ebot-arduino-core/master/package_ebots.cc_index.json
-  * based on Atmega1284p
+  * based on ATmega1284P
 
 * **AmbaSat-1 Satellite**: https://ambasat.com/boards/package_ambasat-1.com_index.json
   * [AmbaSat-1 Space Satellite](https://ambasat.com/): The Low Earth Orbit Space Satellite Development Kit
