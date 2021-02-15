@@ -1,7 +1,5 @@
 Have you added support for a non Arduino board to the Arduino IDE? Please let everyone know by publishing your package_**YOUR-NAME**_**PACKAGE-NAME**_index.json URL.
 
-**If you are using Arduino IDE 1.6.6 then you may need to open Boards Manager twice before the entry for a newly added Boards Manager URL will appear** [(issue #3795)](https://github.com/arduino/Arduino/issues/3795)**.**
-
 ### List of 3rd party boards support URLs
 
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
