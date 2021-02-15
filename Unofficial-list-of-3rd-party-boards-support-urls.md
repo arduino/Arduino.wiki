@@ -6,7 +6,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
   * Adafruit SAMD Boards (Feather M0)
-  * [TeeOnArdu](https://github.com/adafruit/TeeOnArdu/tree/1.6.x) USB MIDI support for Leonardo & Micro
+  * [TeeOnArdu](https://github.com/adafruit/TeeOnArdu) USB MIDI support for Leonardo & Micro
   * arcore USB MIDI support for Leonardo & Micro
 
 * **Adelino**: http://adelino.cc/package_adelino_index.json
@@ -294,12 +294,10 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
   * Sanguino
 
-* **Konekt Dash/DashPro (Official)**: http://downloads.konekt.io/arduino/package_konekt_index.json
-  * Cortex M4-based global cellular dev kits, support for all board variants, support for USB and over-the-air programming straight from within Arduino IDE
-  * Main Konekt site: https://konekt.io
-  * Konekt forums: https://community.konekt.io
-  * Konekt GitHub: https://github.com/konektlabs
-  * Tutorial: https://content.konekt.io/tutorials/hardware/konekt-dash/getting-started/
+* **Hologram Dash/DashPro (Official)**: http://downloads.hologram.io/arduino/package_konekt_index.json
+  * Cortex M4-based global cellular dev kits, support for all board variants, support for USB and over-the-air programming straight from within Arduino IDE. Formerly "Konekt".
+  * GitHub: https://github.com/HologramEducation/hologram-dash-arduino-integration
+  * Tutorial: https://www.hologram.io/guides/dash-programming-and-firmware
 
 * **Laika**: https://raw.githubusercontent.com/eightdog/laika_arduino/master/IDE_Board_Manager/package_project_laika.com_index.json
   * Laika Explorer:
@@ -451,15 +449,11 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Quirkbot**: https://raw.githubusercontent.com/Quirkbot/QuirkbotArduinoHardware/master/package_quirkbot.com_index.json
   * [Quirkbot](http://quirkbot.com) support
 
-* **RFduino (Discontinued)**: http://rfduino.com/package_rfduino_index.json
-  * RFduino
-
 * **RedBear**: https://redbearlab.github.io/arduino/package_redbear_index.json
   * RedBear Duo (Cortex-M3, WiFi + BLE)
-  * [RedBear discussion forum](http://discuss.redbear.cc/)
 
 * **RedBearLab**: https://redbearlab.github.io/arduino/package_redbearlab_index.json
-  * RedBearLab AVR+BLE ([ATmega32U4](http://www.atmel.com/devices/atmega32u4.aspx) + [nRF8001](https://www.nordicsemi.com/eng/Products/Bluetooth-Smart-Bluetooth-low-energy/nRF8001)) Boards ([Blend](http://redbearlab.com/blend) and [Blend Micro](http://redbearlab.com/blendmicro)).
+  * RedBearLab AVR+BLE ([ATmega32U4](http://www.atmel.com/devices/atmega32u4.aspx) + [nRF8001](https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF8000-series)) Boards (Blend and Blend Micro).
 
 * **Riddle&Code Ltd.**: https://raw.githubusercontent.com/RiddleAndCode/RnCAtmega256RFR2/master/Board_Manager/package_rnc_index.json
   * ATmega256RFR2 Xplained Pro Evaluation Kit (Complete package including bootloader)
@@ -475,7 +469,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * ATmega32U4
 
 * **Seeed Studio**:
-  * **Seeeduino**: https://raw.githubusercontent.com/Seeed-Studio/Seeeduino-Boards/master/package_seeeduino_index.json
+  * **Seeeduino**: https://raw.githubusercontent.com/Seeed-Studio/Seeed_Platform/master/package_legacy_seeeduino_boards_index.json
       * [Seeeduino V4.2(ATmega328P)](https://www.seeedstudio.com/Seeeduino-V4-2-p-2517.html)
       * [Seeeduino Mega 2560](https://www.seeedstudio.com/Seeeduino-Mega-ATmega2560.html)
       * [Seeeduino V4(ATmega328P)](https://www.seeedstudio.com/Seeeduino-V4-p-669.html)
@@ -615,10 +609,3 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * Advanced interrupt handling support (basically ANY pin can be an interrupt).
   * Advanced pin settings include pull up, pull down, on both input and output
   * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
-
-* **Zoubworld core**: http://zoubworld.com/~zoubworld_Arduino/files/Release/package_Zoubworld_index.json
-  * based on ATSAMC21/ATSAMC20, ATSAMD21, ATSAML22, ATSAML21, ATSAME54 32 bit MCU core (ARM core CM0+ and CM4)
-  * Zoubworld Core (http://zoubworld.com/~zoubworld_Arduino and https://github.com/zoubata/ArduinoCore-samd)
-    * Pilo: extension I/O board for Raspberry Pi
-    * Captor: captor board for robot (Ultrasonic Sensor - HC-SR04, Sharp GP2Y*, motor coder, Photoelectric Sensors Infrared)
-    * Line: line detector for robot
