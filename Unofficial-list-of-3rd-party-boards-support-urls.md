@@ -105,6 +105,11 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Canique**: https://resources.canique.com/ide/package_canique_index.json
   * [Canique MK1](https://www.canique.com/mk1)
 
+* **chip45**
+  * Crumbuino Modules: https://github.com/beegee-tokyo/Crumbuino-Chip45
+    * [Crumbuino-Nano (ATmega328P)](https://www.chip45.com/arduino-nano-module.html)
+    * [Crumbuino-NMega (ATmega2560)](https://www.chip45.com/arduino-mega-module.html)
+
 * **chipKIT**: https://github.com/chipKIT32/chipKIT-core/raw/master/package_chipkit_index.json
   * Microchip PIC32 based boards
   * All supported chipKIT boards including UNO32, MAX32, uC32, Fubarino SD, Fubarino Mini, WF32, WiFire, etc.
