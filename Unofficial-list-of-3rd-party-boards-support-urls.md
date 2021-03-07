@@ -105,7 +105,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Canique**: https://resources.canique.com/ide/package_canique_index.json
   * [Canique MK1](https://www.canique.com/mk1)
 
-* **chip45**
+* **chip45**: https://raw.githubusercontent.com/beegee-tokyo/Crumbuino-Chip45/main/package_crumbuino_index.json
   * Crumbuino Modules: https://github.com/beegee-tokyo/Crumbuino-Chip45
     * [Crumbuino-Nano (ATmega328P)](https://www.chip45.com/arduino-nano-module.html)
     * [Crumbuino-NMega (ATmega2560)](https://www.chip45.com/arduino-mega-module.html)
