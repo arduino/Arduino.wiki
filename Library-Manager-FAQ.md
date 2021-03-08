@@ -18,6 +18,14 @@ Only valid libraries and their tags are published. A library is **not valid** wh
 
 **The job runs every hour. If a new library has been released, you can expect it to be listed within the hour, but it might take longer**.
 
+Arduino has created a command line tool to check libraries for compliance with all the Library Manager requirements:
+
+https://github.com/arduino/arduino-lint
+
+Arduino Lint is also available as a GitHub Actions action that can be used in the CI systems of Arduino library repositories to ensure continued compliance:
+
+https://github.com/arduino/arduino-lint-action
+
 ### How can I add my library to Library Manager?
 
 * Your library repository must be hosted on a major git-hosting website like GitHub, BitBucket or GitLab (other hosting site may be considered on request).
