@@ -296,10 +296,6 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * [Iteaduino Lite](https://www.itead.cc/wiki/Iteaduino_Lite) is a cheap Arduino clone (no longer sold), which is based on an ATmega88 chip clone called LGT8F88A.
   * This package is fork of the original ITead GitHub repository which was intended to be manually installed over an Arduino 1.0.x or 1.5.x and did not contain a JSON based plugin release.
 
-* **Jetbrain Robotics**: https://github.com/somanshraj/Custom_boards/blob/main/package_jetbrainrobotics_index.json
-   * CORE0 Driver ( STM32F412VG )
-   * Discovery ( STM32g205VE )
-
 * **Kristian Sloth Lauszus**: https://raw.githubusercontent.com/Lauszus/Sanguino/master/package_lauszus_sanguino_index.json
   * Sanguino
 
