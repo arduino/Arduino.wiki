@@ -451,6 +451,9 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * [panStamp AVR](https://github.com/panStamp/panstamp/wiki/panStamp-AVR-2.-Technical-details) w/ ATmega328P
   * [panStamp NRG](https://github.com/panStamp/panstamp/wiki/panStamp-NRG-2.-Technical-details) w/ CC430F5137 (TI MSP430 core + CC1101)
 
+* **Pololu**: https://files.pololu.com/arduino/package_pololu_index.json
+  * [Pololu A-Star Programmable Controllers](https://www.pololu.com/category/149/a-star-programmable-controllers)
+
 * **Quirkbot**: https://raw.githubusercontent.com/Quirkbot/QuirkbotArduinoHardware/master/package_quirkbot.com_index.json
   * [Quirkbot](http://quirkbot.com) support
 
