@@ -264,6 +264,13 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * Main HidnSeek site: https://hidnseek.fr
   * An ATmega328P for IoT in low power mode with USB Battery charger, GPS, Accelerometer, Temperature, Pressure, Sigfox RF link (w/USB boot loader)
 
+* **In System MCU**:  http://www.bamfordresearch.com/files/package_jb23_insystemmcu_index.json
+  * Support for the following configurations in-system or on a breadboard:
+    * ATmega328P (8-16+ MHz Crystal)
+    * ATmega328P (8 MHz Internal)
+  * With options for setting the CKDIV8 clock division fuse.
+  * [GitHub - In System MCU](https://github.com/jb-23/in-system-mcu)
+
 * **In-Circuit**: http://library.radino.cc/Arduino_1_8/package_radino_radino32_index.json
   * radino32 DW1000
   * radino32 SX1272
