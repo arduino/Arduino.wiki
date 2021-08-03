@@ -593,6 +593,10 @@ https://github.com/stm32duino/BoardManagerFiles/raw/master/package_stmicroelectr
   * UDOO Quad/Dual
   * UDOO Neo
 
+* ** Cadx Board for avr** : https://novation.ai/robotics-diy/Novation_brain.json
+      *NovationBrain
+       * Atmega 8A 
+
 * **Windows 10 IoT Core**: https://github.com/ms-iot/iot-utilities/raw/master/IotCoreAppDeployment/ArduinoIde/package_iotcore_ide-1.6.6_index.json
   * [Windows 10 IoT Core](http://www.windowsondevices.com/)
     * Raspberry Pi 2 & 3
