@@ -102,6 +102,11 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * [GitHub - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
   * ATmega328P (8 MHz internal)
 
+
+* **Cadx Board for avr** : https://novation.ai/robotics-diy/Novation_brain.json
+      *NovationBrain
+       * Atmega 8A 
+
 * **Canique**: https://resources.canique.com/ide/package_canique_index.json
   * [Canique MK1](https://www.canique.com/mk1)
 
@@ -592,10 +597,6 @@ https://github.com/stm32duino/BoardManagerFiles/raw/master/package_stmicroelectr
 * **UDOO**: https://udooboard.github.io/arduino-board-package/package_udoo_index.json
   * UDOO Quad/Dual
   * UDOO Neo
-
-* ** Cadx Board for avr** : https://novation.ai/robotics-diy/Novation_brain.json
-      *NovationBrain
-       * Atmega 8A 
 
 * **Windows 10 IoT Core**: https://github.com/ms-iot/iot-utilities/raw/master/IotCoreAppDeployment/ArduinoIde/package_iotcore_ide-1.6.6_index.json
   * [Windows 10 IoT Core](http://www.windowsondevices.com/)
