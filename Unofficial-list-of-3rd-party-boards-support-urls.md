@@ -104,8 +104,8 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 
 
 * **Cadx Board for avr** : https://novation.ai/robotics-diy/Novation_brain.json
-      *NovationBrain
-       * Atmega 8A 
+  * NovationBrain
+  * Atmega 8A 
 
 * **Canique**: https://resources.canique.com/ide/package_canique_index.json
   * [Canique MK1](https://www.canique.com/mk1)
