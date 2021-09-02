@@ -103,7 +103,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * ATmega328P (8 MHz internal)
 
 
-* **Cadx Board for avr** : https://novation.ai/robotics-diy/Novation_brain.json
+* **Cadx Board for avr** : https://novation.ai/robotics-diy/Cadxcore.json
   * NovationBrain
   * Atmega 8A 
 
