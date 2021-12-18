@@ -4,7 +4,7 @@
 ### Windows
 On Windows, you'll need Cygwin, a Java JDK, and ant.
 
-Cygwin is downloadable from http://www.cygwin.com/ or specifically: http://www.cygwin.com/setup-x86.exe (32-bit windows) or http://www.cygwin.com/setup-x86_64.exe (64-bit windows) or http://www.redhat.com/services/custom/cygwin/ (if the Cygwin official site is not OK for us!)
+Cygwin is downloadable from [http://www.cygwin.com/](https://linkify.me/vFBHsZ8) or specifically: [http://www.cygwin.com/setup-x86.exe](https://linkify.me/ULLicd5) (32-bit windows) or [http://www.cygwin.com/setup-x86_64.exe](https://linkify.me/yERRuDY) (64-bit windows) or http://www.redhat.com/services/custom/cygwin/ (if the Cygwin official site is not OK for us!)
 
 In the Cygwin setup configuration select the packages:
 * git - used for version control
