@@ -638,3 +638,15 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * Advanced interrupt handling support (basically ANY pin can be an interrupt).
   * Advanced pin settings include pull up, pull down, on both input and output
   * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
+
+* **HelTec cubecell**: https://resource.heltec.cn/download/package_CubeCell_index.json
+  * Github project:  https://github.com/HelTecAutomation/CubeCell-Arduino
+  * Based on an ultra low power design, attains 3.5uA in deep sleep mode, even with the RTC clock running;
+  * LoRa signal output put power range 0~22(±1) dBm;
+  * Low-cost despite its current state of the art technology;
+  * Integrated encryption algorithm protects your investment by rendering cloned firmware inoperative;
+  * Based on proven technology - the new ASR650x, is a combination of the PSoC4000 and SX1262 into a single chip, reducing the overall size to something smaller than the competition;
+  * Solar panel support;
+  * LoRaWAN protocol support;
+  * AT command support;
+  * In the LoRaWAN relevant examples, have a reasonable timeline planning.
