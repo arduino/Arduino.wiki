@@ -652,3 +652,6 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * In the LoRaWAN relevant examples, have a reasonable timeline planning.
 
 * **HelTec Wifi Kit 32**: https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series/releases/download/0.0.5/package_heltec_esp32_index.json
+
+* **CH32 Support**: 
+  * Github project: https://github.com/HaoYuanSama/CH32duino_BoardManagerFiles/blob/main/package_CH32Support_index.json
