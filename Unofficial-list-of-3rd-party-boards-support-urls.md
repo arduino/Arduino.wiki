@@ -337,6 +337,13 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **LinkIt 7697**: http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json
   * LinkIt 7697
 
+* **M5Stack**: https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/package_m5stack_index.json
+  * [M5StickC](https://docs.m5stack.com/en/core/m5stickc) (ESP32)
+  * [M5StickC PLUS](https://docs.m5stack.com/en/core/m5stickc_plus) (ESP32-PICO-D4)
+  * [M5Core2](https://docs.m5stack.com/en/core/core2) (ESP32)
+  * [Core2 for AWS](https://docs.m5stack.com/en/core/core2_for_aws)
+  * [TOUGH](https://docs.m5stack.com/en/core/tough)
+
 * **Macchina**: https://macchina.cc/package_macchina_index.json
   * [Macchina M2](https://www.macchina.cc/)
 
