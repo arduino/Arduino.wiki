@@ -659,5 +659,3 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * In the LoRaWAN relevant examples, have a reasonable timeline planning.
 
 * **HelTec Wifi Kit 32**: https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series/releases/download/0.0.5/package_heltec_esp32_index.json
-
-Note to maintainers: How about a simple list of all JSON URIs? This page is nice, but pulling out the URIs to make them useable is a PITA. -- MartySchrader
