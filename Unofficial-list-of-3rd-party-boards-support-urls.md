@@ -558,12 +558,12 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **SparkFun**: https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
   * AVR Boards (ATmega128RFA1 Development Board, Digital Sandbox, Fio v3, MaKey MaKey, Mega Pro (Mini) 3.3V, ProMicro 3.3V & 5V, Serial 7-Segment Display)
 
-* **STM32 core (official)**: https://raw.githubusercontent.com/stm32duino/BoardManagerFiles/main/package_stmicroelectronics_index.json  
+* **STM32 core (official)**: https://github.com/stm32duino/BoardManagerFiles/raw/main/package_stmicroelectronics_index.json  
   * Provide support of the following STM32 series:
     * STM32F0, STM32F1, STM32F2, STM32F3, STM32F4, STM32F7
     * STM32G0, STM32G4
     * STM32H7
-    * STM32L0, STM32L1, STM32L4,STM32L5, 
+    * STM32L0, STM32L1, STM32L4, STM32L5, 
     * STM32MP1 (Cortex-M)
     * STM32U5
     * STM32WB, STM32WL
