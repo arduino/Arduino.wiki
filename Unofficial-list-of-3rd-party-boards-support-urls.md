@@ -602,18 +602,6 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
   * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
 
-* **Teensy**: https://www.pjrc.com/teensy/package_teensy_index.json
-   * Teensy 4.1
-   * Teensy MicroMod
-   * Teensy 4.0
-   * Teensy 3.6
-   * Teensy 3.5
-   * Teensy 3.2
-   * Teensy 3.0
-   * Teensy LC
-   * Teensy++ 2.0
-   * Teensy 2.0
-
 * **TKJ Electronics**: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
   * Balanduino
 
