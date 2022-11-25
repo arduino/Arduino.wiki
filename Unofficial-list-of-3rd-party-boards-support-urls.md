@@ -347,6 +347,11 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Macchina**: https://macchina.cc/package_macchina_index.json
   * [Macchina M2](https://www.macchina.cc/)
 
+* **Move-Xduino by [Move-X](https://www.move-x.it/)**: https://github.com/Move-X/Move-Xduino/raw/main/package_move-x_index.json
+  * Provide support of the following MAMWLE based boards:
+    * [MAMWLE-XX](https://www.move-x.it/mamwle-module/)
+    * [Cicerone Board](https://www.move-x.it/cicerone-board/)
+
 * **MassDuino**: https://raw.githubusercontent.com/dimag0g/massduino_boards/master/package_massduino_index.json
   * MassDuino UNO Pro (MD3248P-LQFP48)
   * MassDuino UNO (MD3208P-LQFP32)
