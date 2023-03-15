@@ -461,7 +461,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
     * Examples for OLIMEX STM32-E407
 
 * **PJRC**: https://www.pjrc.com/teensy/package_teensy_index.json
- * [Teensy 2/3/4](https://www.pjrc.com/) Teensy 2.X, 3.X, 4.X
+  * [Teensy LC/2/3/4](https://www.pjrc.com/) Teensy LC, 2.0, 2.0++, 3.X, & 4.X
 
 * **OMC**: https://raw.githubusercontent.com/ThamesValleyReprapUserGroup/Beta-TVRRUG-Mendel90/master/Added-Documents/OMC/package_omc_index.json
   * [OMC](http://www.tvrrug.org.uk/): Open Motion Controller
