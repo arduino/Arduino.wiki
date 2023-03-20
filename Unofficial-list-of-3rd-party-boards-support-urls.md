@@ -39,9 +39,9 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
         * AW-CU488 Thing Plus (RTL8721DM)
         * AMB25 (RTL8720DF)
   * **AmebaPro2 Family**: https://github.com/ambiot/ambpro2_arduino/raw/main/Arduino_package/package_realtek.com_amebapro2_index.json
-    * [AmebaPro2](https://github.com/ambiot/ambpro2_arduino) SoC with WiFi 2.4/5G and BLE 5.1
+    * [AmebaPro2](https://github.com/ambiot/ambpro2_arduino) SoC with WiFi 2.4/5G, BLE 5.1, ISP H.264/H.265 encoder, and Integrated Intelligent Engine
         * AMB82-MINI (RTL8735B)
-  * [More information](https://www.amebaiot.com/en/ameba-arduino-summary/)
+  * More information is [here](https://www.amebaiot.com/en/ameba-arduino-summary/)
 
 * **Arduino MKR1000 - Beta**: http://downloads.arduino.cc/packages/package_mkr1000_index.json
   * Hackster.io - MKR1000 Build
