@@ -24,10 +24,24 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **AmbaSat-1 Satellite**: https://ambasat.com/boards/package_ambasat-1.com_index.json
   * [AmbaSat-1 Space Satellite](https://ambasat.com/): The Low Earth Orbit Space Satellite Development Kit
 
-* **Ameba**: https://github.com/ambiot/ambd_arduino/raw/master/Arduino_package/package_realtek.com_amebad_index.json
-  * Amebad SoC with WiFi 5G and BLE 5.0 - RTL8722DM
-  * Amebad SoC with WiFi and BLE 5.0 - RTL8722CSM
-  * Ameba1 (https://github.com/ambiot/amb1_arduino/raw/master/Arduino_package/package_realtek.com_ameba1_index.json) SoC with WiFi - (RTL8195AM, RTL8710AF, RTL8711AM) 
+* **Ameba**:
+  * **Ameba1 Family**: https://github.com/ambiot/amb1_arduino/raw/master/Arduino_package/package_realtek.com_ameba1_index.json
+    * [Ameba1](https://github.com/ambiot/amb1_arduino) SoC with WiFi
+        * AMB01 (RTL8195AM)
+        * AMB02 (RTL8710AF)
+  * **AmebaD Family**: https://github.com/ambiot/ambd_arduino/raw/master/Arduino_package/package_realtek.com_amebad_index.json
+    * [AmebaD](https://github.com/ambiot/ambd_arduino) SoC with WiFi 2.4/5G and BLE 5.0
+        * AMB21 (RTL8722DM)
+        * AMB22 (RTL8722CSM)
+        * AMB23 (RTL8722DM)
+        * BW16 (RTL8720DN)
+        * BW16-TypeC (RTL8720DN)
+        * AW-CU488 Thing Plus (RTL8721DM)
+        * AMB25 (RTL8720DF)
+  * **AmebaPro2 Family**: https://github.com/ambiot/ambpro2_arduino/raw/main/Arduino_package/package_realtek.com_amebapro2_index.json
+    * [AmebaPro2](https://github.com/ambiot/ambpro2_arduino) SoC with WiFi 2.4/5G and BLE 5.1
+        * AMB82-MINI (RTL8735B)
+  * [More information](https://www.amebaiot.com/en/ameba-arduino-summary/)
 
 * **Arduino MKR1000 - Beta**: http://downloads.arduino.cc/packages/package_mkr1000_index.json
   * Hackster.io - MKR1000 Build
@@ -101,7 +115,6 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
   * [GitHub - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
   * ATmega328P (8 MHz internal)
-
 
 * **Cadx Board for avr** : https://novation.ai/robotics-diy/Cadxcore.json
   * NovationBrain
