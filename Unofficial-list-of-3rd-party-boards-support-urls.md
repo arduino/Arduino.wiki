@@ -682,3 +682,14 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * In the LoRaWAN relevant examples, have a reasonable timeline planning.
 
 * **HelTec Wifi Kit 32**: https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series/releases/download/0.0.5/package_heltec_esp32_index.json
+
+* **Z-Wave.Me Z-Uno**:
+  * Arduino-like board with the full support of Z-Wave protocol including Z-Wave Plus and Z-Wave Long Range
+  * Supports always-on, sleeping, and frequently sleeping (FLiRS) modes
+  * [Z-Uno project](https://z-uno.z-wave.me/technical/) page
+  * **Z-Uno 2 (7th gen Z-Wave boards)**: https://z-uno.z-wave.me/files/z-uno2/package_z-wave2.me_index.json
+    * [GitHub project](https://github.com/Z-Wave-Me/Z-Uno-G2-Core) repository
+    * [Projects and examples](https://z-uno.z-wave.me/examples/?zunoVersion=v2)
+  * **Z-Uno 1 (5th gen Z-Wave boards)**: https://z-uno.z-wave.me/files/z-uno/package_z-wave.me_index.json
+    * [GitHub project](https://github.com/Z-Wave-Me/Z-Uno-Core) repository
+    * [Projects and examples](https://z-uno.z-wave.me/examples/?zunoVersion=v1)
