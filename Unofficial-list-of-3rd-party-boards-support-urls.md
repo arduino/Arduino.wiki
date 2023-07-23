@@ -186,7 +186,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **DFRobot ESP32 Iot**: https://git.oschina.net/dfrobot/FireBeetle-ESP32/raw/master/package_esp32_index.json
   * DFRobot ESP32 Iot Mainboard (Firebeetle ESP32 SKU: DFR0478)
 
-* **DFRobot ESP32 v0.2+: https://gist.githubusercontent.com/lion2486/15b73228438756521e33d5c13cd777b6/raw/a65719862523455e3bb820e52731b9c72b8e864a/DFRobot_index.json
+* **DFRobot ESP32 v0.2+**: https://gist.githubusercontent.com/lion2486/15b73228438756521e33d5c13cd777b6/raw/a65719862523455e3bb820e52731b9c72b8e864a/DFRobot_index.json
 
 * **Digistump (Official)**: http://digistump.com/package_digistump_index.json
   * Digispark (16.5 MHz)
