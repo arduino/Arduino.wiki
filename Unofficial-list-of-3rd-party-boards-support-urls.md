@@ -424,6 +424,14 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Move38**: https://boardsmanager.com/package_move38.com-blinks_index.json
   * [blink](https://move38.com/pages/developer)
 
+* **MSP432 Red Launchpad boards from TI**: https://github.com/ndroid/msp432-core/raw/main/package_msp432_index.json
+  * GitHub Project: https://github.com/ndroid/msp432-core
+    * Adapted from Energia cores
+    * Extended features and libraries (added support for MSP432P4111)
+  * MSP432P4xx Boards:
+    * Texas Instrument MSP432P401R Red Launchpad
+    * Texas Instrument MSP432P4111 Red Launchpad
+
 * **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
   * Navspark-GL: Arduino Compatible Development Board with GPS/GLONASS
   * NavSpark: Arduino Compatible Development Board with GPS
