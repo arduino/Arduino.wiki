@@ -701,3 +701,13 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * **Z-Uno 1 (5th gen Z-Wave boards)**: https://z-uno.z-wave.me/files/z-uno/package_z-wave.me_index.json
     * [GitHub project](https://github.com/Z-Wave-Me/Z-Uno-Core) repository
     * [Projects and examples](https://z-uno.z-wave.me/examples/?zunoVersion=v1)
+
+* **W80x_arduino**: https://github.com/board707/w80x_arduino/blob/hal-v0.6.0/package_w80x_index.json
+  * Arduino package for WinnerMicro boards, based on XT-E804 MCU.
+  * GitHub repository: https://github.com/board707/w80x_arduino
+  * Boards:
+    * W801
+    * W806
+    * Air103
+    
+  
