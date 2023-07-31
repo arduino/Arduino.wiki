@@ -471,6 +471,12 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
       * ng-beacon
       * Seeedstudio Tinyble
 
+* **Northern Widget**: https://raw.githubusercontent.com/NorthernWidget/Arduino_Boards/master/package_NorthernWidget_index.json
+  * ALog BottleLogger (legacy)
+  * ALog BottleLogger v2
+  * ATMega644p 8MHz
+  * ATMega1284p 8MHz
+
 * **OLIMEX**:
   * **OLIMEX (AVR BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/AVR/package_olimex_avr_index.json
     * Examples for OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32U4, OLIMEXINO-NANO, etc)
