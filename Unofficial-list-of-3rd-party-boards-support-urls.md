@@ -12,6 +12,10 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Adelino**: http://adelino.cc/package_adelino_index.json
   * [Adelino](http://adelino.cc) is a _dual-microcontroller_ development board based on ATmega32U4 and ESP8266 (using ESP-12F WiFi module), inspired by Arduino Leonardo and Arduino Yún
 
+* **AirMCU** <https://github.com/Air-duino/Arduino-pack-json-ci/releases/download/Nightly/package_air_index.json> or <https://arduino.luatos.com/package_air_cn_index.json> (Users in China can use this link to avoid failing to install due to network factors)
+  * [AirMCU](https://arduino.luatos.com/)is an Arduino-compatible development platform for AirM2M's ARM-Cortex architecture microprocessors.
+  * We currently support the [Air001](https://air001.cn) and [Air32F103](https://air32.cn) series of microprocessors.
+
 * **Akafugu**: https://raw.githubusercontent.com/akafugu/akafugu_core/master/package_akafugu_index.json
   * Akafugu Breadboard Adapter (Internal 8MHz Clock)
   * Akafugu Breadboard Adapter (External 16MHz Clock)
