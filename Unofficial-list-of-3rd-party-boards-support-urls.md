@@ -643,6 +643,10 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
   * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
 
+* **Texas Instruments MSP430, MSP432, TivaC**: https://raw.githubusercontent.com/Andy4495/TI_Platform_Cores_For_Arduino/main/json/package_energia_optimized_index.json
+  * GitHub repo with more info: https://github.com/Andy4495/TI_Platform_Cores_For_Arduino
+  * See also: https://github.com/ndroid/msp432-core/
+
 * **TKJ Electronics**: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
   * Balanduino
 
