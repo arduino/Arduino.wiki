@@ -247,8 +247,10 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * WeMos D1
   * WeMos D1 mini
 
-* **Espressif ESP32**: https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
-  * Many variants of ESP32 boards
+* **Espressif ESP32**: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+  * Many variants of ESP32 boards - ESP32, -S2, -S3, -C3
+  * See wiki at https://docs.espressif.com/projects/arduino-esp32/en/latest/getting_started.html
+
 
 * **FemtoCow**: https://raw.githubusercontent.com/FemtoCow/ATTinyCore/master/Downloads/package_femtocow_attiny_index.json
   * ATtiny84, ATtiny85, ATtiny861, ATtiny167, ATtiny2313, ATtiny88
