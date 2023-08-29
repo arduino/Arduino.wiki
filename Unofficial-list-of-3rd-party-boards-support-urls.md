@@ -358,6 +358,9 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **LinkIt 7697**: http://download.labs.mediatek.com/package_mtk_linkit_7697_index.json
   * LinkIt 7697
 
+* **LGT8F328P**: https://raw.githubusercontent.com/dbuezas/lgt8fx/master/package_lgt8fx_index.json
+  * Clone of the atmega328 by Logic Green
+
 * **M5Stack**: https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/arduino/package_m5stack_index.json
   * [M5StickC](https://docs.m5stack.com/en/core/m5stickc) (ESP32)
   * [M5StickC PLUS](https://docs.m5stack.com/en/core/m5stickc_plus) (ESP32-PICO-D4)
