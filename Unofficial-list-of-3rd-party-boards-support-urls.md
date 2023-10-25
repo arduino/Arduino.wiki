@@ -522,6 +522,9 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Quirkbot**: https://raw.githubusercontent.com/Quirkbot/QuirkbotArduinoHardware/master/package_quirkbot.com_index.json
   * [Quirkbot](http://quirkbot.com) support
 
+* **RAKWireless**: https://raw.githubusercontent.com/RAKwireless/RAKwireless-Arduino-BSP-Index/main/package_rakwireless_index.json
+  * [RAKWireless](https://www.rakwireless.com › en) board support
+
 * **Raspberry Pi RP2040 Boards**: https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
   * All major RP2040-based boards
 
