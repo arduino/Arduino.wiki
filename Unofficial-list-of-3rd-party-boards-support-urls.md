@@ -235,8 +235,8 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * EFM32ZG108
   * EFM32ZG222
   * EFM32ZGUSB
+* **ESP8266 Community**: This is the URL for the ESP8266 board package that you can add to the Arduino IDE: https://arduino.esp8266.com/stable/package_esp8266com_index.json
 
-* **ESP8266 Community**: https://arduino.esp8266.com/stable/package_esp8266com_index.json
   * Generic ESP8266 modules
   * Olimex MOD-WIFI-ESP8266
   * NodeMCU 0.9 (ESP-12)
