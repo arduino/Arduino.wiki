@@ -5,6 +5,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 
 * **Adlink**: https://raw.githubusercontent.com/ADLINK/OT2IT/main/packages_adlink_ot2it.json
   * Adlink OT2IT Board (Atmel)
+    * 
 
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
