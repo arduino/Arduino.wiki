@@ -3,6 +3,9 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 <a id="list-of-3rd-party-boards-support-urls"></a>
 ### List of 3rd party Boards Manager URLs
 
+* **Adlink**: https://raw.githubusercontent.com/ADLINK/OT2IT/main/packages_adlink_ot2it.json
+  * Adlink OT2IT Board (Atmel)
+
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
   * Adafruit SAMD Boards (Feather M0)
