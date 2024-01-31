@@ -4,7 +4,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 ### List of 3rd party Boards Manager URLs
 
 * **Adlink**: https://raw.githubusercontent.com/ADLINK/OT2IT/main/packages_adlink_ot2it.json
-  * Adlink OT2IT Board (Atmel) This high-performance microcontroller series has a 32-bit ARM® Cortex®-M4 processor running at 120 MHz, 256 KB of SRAM and up to 1 MB Dual Panel Flash with ECC. A 10/100 Ethernet MAC and 2 CAN-FD ports provide connectivity for industrial automation, automotive, and general-purpose applications.
+  * [Adlink OT2IT Board](https://www.ipi.wiki/products/i-pi-ot2it), is a high-performance microcontroller that has a 32-bit ARM® Cortex®-M4 processor running at 120 MHz, 256 KB of SRAM and up to 1 MB Dual Panel Flash with ECC. A 10/100 Ethernet MAC and 2 CAN-FD ports provide connectivity for industrial automation, automotive, and general-purpose applications.
 
 * **Adafruit**: https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
   * Adafruit AVR Boards (Flora, Metro, Trinket, Pro Trinket, & Gemma)
