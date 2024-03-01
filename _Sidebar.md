@@ -1,1 +1,0 @@
-Ik zou niet weten waarom er een bladzijde gemaakt moet worden. Sorry.
