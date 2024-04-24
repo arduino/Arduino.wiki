@@ -254,6 +254,9 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * Many variants of ESP32 boards - ESP32, -S2, -S3, -C3
   * See wiki at https://docs.espressif.com/projects/arduino-esp32/en/latest/getting_started.html
 
+* **Explore-M3**: https://raw.githubusercontent.com/ExploreEmbedded/Explore-M3/master/package_ExploreM3_index.json
+  * NXP LPC1768 based Explore Embedded's Explore-M3 board
+  * [GitHub - In System MCU](https://github.com/ExploreEmbedded/Explore-M3/)
 
 * **FemtoCow**: https://raw.githubusercontent.com/FemtoCow/ATTinyCore/master/Downloads/package_femtocow_attiny_index.json
   * ATtiny84, ATtiny85, ATtiny861, ATtiny167, ATtiny2313, ATtiny88
