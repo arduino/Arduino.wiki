@@ -440,16 +440,6 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Move38**: https://boardsmanager.com/package_move38.com-blinks_index.json
   * [blink](https://move38.com/pages/developer)
 
-* **MSP432 Red Launchpad boards from TI**: https://github.com/ndroid/msp432-core/raw/main/package_msp432_index.json
-  * Alternative: https://raw.githubusercontent.com/Andy4495/TI_Platform_Cores_For_Arduino/main/json/package_energia_optimized_index.json
-  * GitHub Project: https://github.com/ndroid/msp432-core
-  * Alternative GitHub Project: https://github.com/Andy4495/TI_Platform_Cores_For_Arduino
-    * Adapted from Energia cores
-    * Extended features and libraries (added support for MSP432P4111)
-  * MSP432P4xx Boards:
-    * Texas Instrument MSP432P401R Red Launchpad
-    * Texas Instrument MSP432P4111 Red Launchpad
-
 * **Navspark**: http://navspark.mybigcommerce.com/content/package_navspark_index.json
   * Navspark-GL: Arduino Compatible Development Board with GPS/GLONASS
   * NavSpark: Arduino Compatible Development Board with GPS
@@ -661,7 +651,15 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
   * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
 
-* **Texas Instruments MSP430, MSP432, TivaC**: https://raw.githubusercontent.com/Andy4495/TI_Platform_Cores_For_Arduino/main/json/package_energia_optimized_index.json
+* **Texas Instruments MSP432 Red Launchpad boards from TI**: https://github.com/ndroid/msp432-core/raw/main/package_msp432_index.json
+  * GitHub Project: https://github.com/ndroid/msp432-core
+    * Adapted from Energia cores
+    * Extended features and libraries (added support for MSP432P4111)
+  * MSP432P4xx Boards:
+    * Texas Instrument MSP432P401R Red Launchpad
+    * Texas Instrument MSP432P4111 Red Launchpad
+
+* **Texas Instruments MSP430, MSP432, TivaC** (alternative to above): https://raw.githubusercontent.com/Andy4495/TI_Platform_Cores_For_Arduino/main/json/package_energia_optimized_index.json
   * GitHub repo with more info: https://github.com/Andy4495/TI_Platform_Cores_For_Arduino
   * See also: https://github.com/ndroid/msp432-core/
 
