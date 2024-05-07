@@ -441,7 +441,9 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * [blink](https://move38.com/pages/developer)
 
 * **MSP432 Red Launchpad boards from TI**: https://github.com/ndroid/msp432-core/raw/main/package_msp432_index.json
+  * Alternative: https://raw.githubusercontent.com/Andy4495/TI_Platform_Cores_For_Arduino/main/json/package_energia_optimized_index.json
   * GitHub Project: https://github.com/ndroid/msp432-core
+  * Alternative GitHub Project: https://github.com/Andy4495/TI_Platform_Cores_For_Arduino
     * Adapted from Energia cores
     * Extended features and libraries (added support for MSP432P4111)
   * MSP432P4xx Boards:
