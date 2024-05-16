@@ -533,6 +533,13 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **RedBearLab**: https://redbearlab.github.io/arduino/package_redbearlab_index.json
   * RedBearLab AVR+BLE ([ATmega32U4](http://www.atmel.com/devices/atmega32u4.aspx) + [nRF8001](https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF8000-series)) Boards (Blend and Blend Micro).
 
+* **Renesas/NEC**: (https://github.com/renesas/Arduino/wiki)
+  * RL78/G24: https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g24_fpb_index.json
+  * RL78/G23-64p: https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g23_fpb_p64_index.json
+  * RL78/G22: https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g22_fpb_index.json
+  * RL78/G16: https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_renesas_rl78g16_fpb_index.json
+  * RL78/G15: https://raw.githubusercontent.com/renesas/Arduino/master/hardware/package_index_rl78g15_fpb_p20_bundled.json
+
 * **Riddle&Code Ltd.**: https://raw.githubusercontent.com/RiddleAndCode/RnCAtmega256RFR2/master/Board_Manager/package_rnc_index.json
   * ATmega256RFR2 Xplained Pro Evaluation Kit (Complete package including bootloader)
 
