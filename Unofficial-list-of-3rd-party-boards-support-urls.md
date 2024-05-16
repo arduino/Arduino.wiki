@@ -746,5 +746,14 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
     * W801
     * W806
     * Air103
+
+* **WinChipHead/WCH**: https://github.com/openwch/board_manager_files/raw/main/package_ch32v_index.json
+ * GitHub page: https://github.com/openwch/arduino_core_ch32
+ * Boards (CH32V series):
+   * CH32V00x EVT Boards
+   * CH32V20x EVT Boards
+   * CH32X035 EVT Boards
+   * CH32V10x EVT Boards
+   * CH32V30x EVT Boards
     
   
