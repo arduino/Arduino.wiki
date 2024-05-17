@@ -459,6 +459,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 
 * **Nordic Semiconductor nRF5 based boards**: https://sandeepmistry.github.io/arduino-nRF5/package_nRF5_boards_index.json
   * GitHub Project: https://github.com/sandeepmistry/arduino-nRF5
+  * RedBearLab Project (deprecated): https://github.com/redbear/nRF5x
   * Plain nRF52 MCU Supported Boards:
     * Nordic Semiconductor nRF52 DK
       * Shenzhen Taida Century Technology nRF52 low cost development board
