@@ -12,7 +12,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Adelino**: http://adelino.cc/package_adelino_index.json
   * [Adelino](http://adelino.cc) is a _dual-microcontroller_ development board based on ATmega32U4 and ESP8266 (using ESP-12F WiFi module), inspired by Arduino Leonardo and Arduino Yún
 
-* **Adlink**: https://raw.githubusercontent.com/ADLINK/OT2IT/main/packages_adlink_ot2it.json
+* **Adlink**: https://raw.githubusercontent.com/ADLINK/OT2IT/main/package_adlink_ot2it.json
   * [Adlink OT2IT Board](https://www.ipi.wiki/products/i-pi-ot2it), is a high-performance microcontroller that has a 32-bit ARM® Cortex®-M4 processor running at 120 MHz, 256 KB of SRAM and up to 1 MB Dual Panel Flash with ECC. A 10/100 Ethernet MAC and 2 CAN-FD ports provide connectivity for industrial automation, automotive, and general-purpose applications.
 
 * **AirMCU** <https://github.com/Air-duino/Arduino-pack-json-ci/releases/download/Nightly/package_air_index.json> or <https://arduino.luatos.com/package_air_cn_index.json> (Users in China can use this link to avoid failing to install due to network factors)
