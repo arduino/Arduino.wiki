@@ -757,7 +757,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
     * CH32V10x EVT Boards
     * CH32V30x EVT Boards
     
-* **RAT**: https://github.com/finnhittson/rat-arduino/tree/main/package_rat_index.json
+* **RAT**: https://github.com/finnhittson/rat-arduino/raw/main/package_rat_index.json
   * GitHub page: https://github.com/finnhittson/rat-arduino
   * Boards:
     * RAT 1.0
