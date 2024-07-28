@@ -715,7 +715,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * Advanced pin settings include pull up, pull down, on both input and output
   * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
 
-* **HelTec cubecell**: https://resource.heltec.cn/download/package_CubeCell_index.json
+* **HelTec CubeCell**: https://github.com/HelTecAutomation/CubeCell-Arduino/releases/latest/download/package_CubeCell_index.json
   * Github project:  https://github.com/HelTecAutomation/CubeCell-Arduino
   * Based on an ultra low power design, attains 3.5uA in deep sleep mode, even with the RTC clock running;
   * LoRa signal output put power range 0~22(±1) dBm;
