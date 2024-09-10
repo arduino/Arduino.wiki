@@ -32,12 +32,12 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * [AmbaSat-1 Space Satellite](https://ambasat.com/): The Low Earth Orbit Space Satellite Development Kit
 
 * **Ameba**:
-  * **Ameba1 Family**: https://github.com/ambiot/amb1_arduino/raw/master/Arduino_package/package_realtek.com_ameba1_index.json
-    * [Ameba1](https://github.com/ambiot/amb1_arduino) SoC with WiFi
+  * **Ameba1 Family**: https://github.com/Ameba-AIoT/ameba-arduino-1/raw/dev/Arduino_package/package_realtek_ameba1_index.json
+    * [Ameba1](https://github.com/Ameba-AIoT/ameba-arduino-1) SoC with WiFi
         * AMB01 (RTL8195AM)
         * AMB02 (RTL8710AF)
-  * **AmebaD Family**: https://github.com/ambiot/ambd_arduino/raw/master/Arduino_package/package_realtek.com_amebad_index.json
-    * [AmebaD](https://github.com/ambiot/ambd_arduino) SoC with WiFi 2.4/5G and BLE 5.0
+  * **AmebaD Family**: https://github.com/Ameba-AIoT/ameba-arduino-d/raw/dev/Arduino_package/package_realtek_amebad_early_index.json
+    * [AmebaD](https://github.com/Ameba-AIoT/ameba-arduino-d) SoC with WiFi 2.4/5G and BLE 5.0
         * AMB21 (RTL8722DM)
         * AMB22 (RTL8722CSM)
         * AMB23 (RTL8722DM)
@@ -46,8 +46,8 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
         * AW-CU488 Thing Plus (RTL8721DM)
         * AMB25 (RTL8720DF)
         * AMB26 (RTL8720DF)
-  * **AmebaPro2 Family**: https://github.com/ambiot/ambpro2_arduino/raw/main/Arduino_package/package_realtek.com_amebapro2_index.json
-    * [AmebaPro2](https://github.com/ambiot/ambpro2_arduino) SoC with WiFi 2.4/5G, BLE 5.1, ISP H.264/H.265 encoder, and Integrated Intelligent Engine
+  * **AmebaPro2 Family**: https://github.com/Ameba-AIoT/ameba-arduino-pro2/raw/dev/Arduino_package/package_realtek_amebapro2_early_index.json
+    * [AmebaPro2](https://github.com/Ameba-AIoT/ameba-arduino-pro2) SoC with WiFi 2.4/5G, BLE 5.1, ISP H.264/H.265 encoder, and Integrated Intelligent Engine
         * AMB82-MINI (RTL8735B)
   * More information is [here](https://www.amebaiot.com/en/ameba-arduino-summary/)
 
