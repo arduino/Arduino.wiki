@@ -120,6 +120,14 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
 * **Barebones ATmega Chips (no bootloader)**: https://raw.githubusercontent.com/carlosefr/atmega/master/package_carlosefr_atmega_index.json
   * ATmega8/168/168P/328/328P (internal and external clocks)
 
+* **Bouffalo Lab (Official)**: 
+https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package_bouffalolab_index.json
+  * [GitHub - Bouffalo Lab Offical](https://github.com/bouffalolab/arduino-bouffalo)
+  * BL616/BL618 
+  * Variants 
+    * Ai Thinker Ai-Voice Ai-M61-32S & Ai-M62-32S [ GitHub - Ai Thinker ](https://github.com/Ai-Thinker-Open)
+    * Sipeed M0sDock(bl616) & M0pDock(bl618) [ GitHub - Sipeed ](https://github.com/orgs/sipeed/repositories)
+
 * **Breadboard Arduino**: https://raw.githubusercontent.com/oshlab/Breadboard-Arduino/master/avr/boardsmanager/package_oshlab_breadboard_index.json
   * [GitHub - Breadboard-Arduino](https://github.com/oshlab/Breadboard-Arduino)
   * ATmega328P (8 MHz internal)
