@@ -685,6 +685,10 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
 * **TL7788 Kit**: https://rawgit.com/hunianhang/nufront_arduino_json/master/package_tl7788_index.json
   * TL7788 Kit v1.0.3
 
+* **Tuya Open**: https://github.com/tuya/arduino-tuyaopen/releases/download/global/package_tuya_open_index.json
+  * T2
+  * T3
+
 * **UDOO**: https://udooboard.github.io/arduino-board-package/package_udoo_index.json
   * UDOO Quad/Dual
   * UDOO Neo
