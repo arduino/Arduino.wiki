@@ -113,6 +113,10 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
     * [List of supported microcontrollers](https://github.com/zevero/avr_boot/tree/gh-pages#supported-microcontrollers)
     * [List of supported boards](https://github.com/zevero/avr_boot/tree/gh-pages#supported-boards)
 
+* **Axiometa**: https://raw.githubusercontent.com/axiometa/axiometa_boards_firmware/refs/heads/main/package_axiometa_index.json
+    * Axiometa Core 1
+    * Axiometa Core WiFi
+
 * **Azure IoT Hub (MXChip)**: https://raw.githubusercontent.com/VSChina/azureiotdevkit_tools/master/package_azureboard_index.json
   * AZ3166 v1.0
   * [Azure IoT Hub](https://microsoft.github.io/azure-iot-developer-kit/)
