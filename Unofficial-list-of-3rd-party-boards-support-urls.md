@@ -651,23 +651,6 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
   * ESP14 WiFi board
   * STM8S105Discovery board
 
-* **STM32F1xx/STM32F4xx/STM32F3xx Series**: http://dan.drown.org/stm32duino/package_STM32duino_index.json
-  * STM32 Discovery F407
-  * STM32Stamp F405
-  * Netduino2 F405
-  * STM32F3Discovery
-  * Maple Mini
-  * Maple (Rev 3)
-  * Maple (RET 6)
-  * Microduino Core STM32 to FLASH
-  * STM Nucleo F103RB (STLink)
-  * Generic STM32F103C series
-  * Generic STM32F103R series
-  * Generic STM32F103T series
-  * Generic STM32F103V series
-  * Generic STM32F103Z series
-  * Generic GD32F103C series
-
 * **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
   * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
 
