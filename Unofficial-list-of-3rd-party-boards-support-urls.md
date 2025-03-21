@@ -671,17 +671,17 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
 * **Talk²**: http://talk2arduino.wisen.com.au/master/package_talk2.wisen.com_index.json
   * [Talk² Whisper Node](https://talk2.wisen.com.au/product-talk2-whisper-node-avr/): Ultra-low power Arduino + RFM69 running on single AA battery
 
-* **Texas Instruments MSP432 Red Launchpad boards from TI**: https://github.com/ndroid/msp432-core/raw/main/package_msp432_index.json
+* **Texas Instruments MSP430, MSP432, TivaC**: https://raw.githubusercontent.com/Andy4495/TI_Platform_Cores_For_Arduino/main/json/package_energia_optimized_index.json
+  * GitHub repo with more info: https://github.com/Andy4495/TI_Platform_Cores_For_Arduino
+  * See also: https://github.com/ndroid/msp432-core/
+
+* **Texas Instruments MSP432 Red Launchpad boards from TI** (alternative to above): https://github.com/ndroid/msp432-core/raw/main/package_msp432_index.json
   * GitHub Project: https://github.com/ndroid/msp432-core
     * Adapted from Energia cores
     * Extended features and libraries (added support for MSP432P4111)
   * MSP432P4xx Boards:
     * Texas Instrument MSP432P401R Red Launchpad
     * Texas Instrument MSP432P4111 Red Launchpad
-
-* **Texas Instruments MSP430, MSP432, TivaC** (alternative to above): https://raw.githubusercontent.com/Andy4495/TI_Platform_Cores_For_Arduino/main/json/package_energia_optimized_index.json
-  * GitHub repo with more info: https://github.com/Andy4495/TI_Platform_Cores_For_Arduino
-  * See also: https://github.com/ndroid/msp432-core/
 
 * **TKJ Electronics**: https://raw.githubusercontent.com/TKJElectronics/Balanduino/master/package_tkj_balanduino_index.json
   * Balanduino
