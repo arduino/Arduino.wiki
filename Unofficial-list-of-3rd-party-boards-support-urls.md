@@ -604,6 +604,15 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
   * **Simba SAM**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/sam/package_simba_sam_index.json
       * Arduino Due
 
+* **Silicon Labs (official)**: https://siliconlabs.github.io/arduino/package_arduinosilabs_index.json
+  * **Github repo and instructions (Gecko Series 2)**: https://github.com/SiliconLabs/arduino
+    * Arduino Nano Matter BLE Matter
+    * SparkFun Thing Plus Matter MGM240P BLE Matter
+    * Silicon Labs xG24 Explorer Kit BLE Matter
+    * Silicon Labs xG24 Dev Kit BLE Matter
+    * Silicon Labs xG27 Dev Kit BLE
+    * Silicon Labs BGM220 Explorer Kit BLE
+
 * **Sipeed**:
   * **kendryte k210 (MAIX)**: http://dl.sipeed.com/MAIX/Maixduino/package_Maixduino_k210_index.json
     * MAIX One Dock
