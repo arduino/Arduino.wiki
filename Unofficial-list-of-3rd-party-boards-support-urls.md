@@ -783,7 +783,3 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
     * CH32V10x EVT Boards
     * CH32V30x EVT Boards
     
-* **RAT**: https://github.com/finnhittson/rat-arduino/raw/main/package_rat_index.json
-  * GitHub page: https://github.com/finnhittson/rat-arduino
-  * Boards:
-    * RAT 1.0
