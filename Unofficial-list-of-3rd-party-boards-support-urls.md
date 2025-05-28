@@ -103,6 +103,10 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
   * ATtiny441/841, 1634, 828 (optiboot support on 841/1634/828)
 
+* **ATtinyCore with Debug Support**: https://felias-fogg.github.io/ATTinyCore/package_drazzy.com_ATTinyCore_index.json
+  * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
+  * ATtiny441/841, 1634, 828 (optiboot support on 841/1634/828)
+
 * **AutomationDirect.com**: https://raw.githubusercontent.com/facts-engineering/facts-engineering.github.io/master/package_productivity-P1AM-boardmanagermodule_index.json
   * [P1AM-100](https://facts-engineering.github.io/) The ProductivityOpen P1AM-100 is an automation platform compatible with Productivity1000 Series I/O modules, P1AM Series shields, and Arduino MKR format shields.
 
