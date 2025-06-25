@@ -159,6 +159,10 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
   * Main chipKIT.net site http://chipkit.net/
   * chipKIT forums http://chipkit.net/forum
 
+* **Circuitneato**: https://circuitneato.github.io/package_circuitneatoboards_index.json
+  * Circuitneato AVR Boards (Tineato 3226)
+  * Circuitneato ARM Boards (STM32 Keyboard Controller)
+
 * **ClearCore**: https://www.teknic.com/files/downloads/package_clearcore_index.json
   * Teknic ClearCore
     * A specialized motion and I/O controller that can control up to 4 axes of point-to-point motion (servos and stepper drives) with 13 points of mixed analog and digital industrial 24V I/O.
