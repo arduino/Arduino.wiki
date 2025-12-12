@@ -52,9 +52,6 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
         * AMB82-MINI (RTL8735B)
   * More information is [here](https://www.amebaiot.com/en/ameba-arduino-summary/)
 
-* **Arduino AVR Boards (Debug enabled)**: https://felias-fogg.github.io/package_debugging_index.json
-  * This is a [fork](https://github.com/felias-fogg/ArduinoCore-avr-debug-enabled) of the official Arduino AVR core. All the boards from the Arduino AVR Boards list are supported with debugging in the Arduino IDE 2 using [PyAvrOCD](https://github.com/felias-fogg/PyAvrOCD). 
-
 * **Arduino MKR1000 - Beta**: http://downloads.arduino.cc/packages/package_mkr1000_index.json
   * Hackster.io - MKR1000 Build
   * This appears to be seriously outdated. MKR1000 support has long since been added to the standard Arduino SAMD Boards package available in Boards Manager without adding a 3rd party URL. Possibly this version was written for the beta test version of the MKR1000, which had a different pinout than the final version of the board?
@@ -99,11 +96,11 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * ATmega64M1
   * Others to come.
 
-* **Atmel AVR Xplained-minis (Debug enabled)**: https://felias-fogg.github.io/package_debugging_index.json
+* **Atmel AVR Xplained-minis (Debug enabled)**: https://downloads.pyavrocd.io/package_debug_enabled_index.json
   * ATmega328P Xplained Mini
   * ATmega168BP Xplained Mini
   * ATmega328PB Xplained Mini
-  * This is basically a [debug-enabled stripped-down version](https://github.com/felias-fogg/avr-xminis-debug-enabled) of [MiniCore](https://github.com/MCUdude/MiniCore) to cater to needs of the XMini boards. It can also be viewed as a working version of the by now defunct [Atmel AVR Xplained-minis core](https://github.com/AtmelUniversityFrance/atmel-avr-xmini-boardmanagermodule) contained in the Arduino distribution.
+  * This is basically a [debug-enabled stripped-down version](https://github.com/felias-fogg/avr-xminis-debug-enabled) of [MiniCore](https://github.com/MCUdude/MiniCore) to cater to needs of the XMini boards. It can also be viewed as a replacement of the [Atmel AVR Xplained-minis core](https://github.com/AtmelUniversityFrance/atmel-avr-xmini-boardmanagermodule) contained in the Arduino distribution.
 
 * **ATtiny**: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
   * ATtiny45 / ATtiny85 and ATtiny44 / ATtiny84 support
@@ -112,7 +109,7 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
   * ATtiny441/841, 1634, 828 (optiboot support on 841/1634/828)
 
-* **ATtinyCore (Debug enabled)**: https://felias-fogg.github.io/package_debugging_index.json
+* **ATtinyCore (Debug enabled)**: https://downloads.pyavrocd.io/package_debug_enabled_index.json
   * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
   * ATtiny441/841, 1634, 828 
   * ATTinyCore 2.0.0-dev by Spence Konde in a [debug-enabled version](https://github.com/felias-fogg/ATTinyCore-debug-enabled)
