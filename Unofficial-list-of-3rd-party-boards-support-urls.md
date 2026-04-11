@@ -96,12 +96,6 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * ATmega64M1
   * Others to come.
 
-* **Atmel AVR Xplained-minis (Debug enabled)**: https://downloads.pyavrocd.io/package_debug_enabled_index.json
-  * ATmega328P Xplained Mini
-  * ATmega168BP Xplained Mini
-  * ATmega328PB Xplained Mini
-  * This is basically a [debug-enabled stripped-down version](https://github.com/felias-fogg/avr-xminis-debug-enabled) of [MiniCore](https://github.com/MCUdude/MiniCore) to cater to needs of the XMini boards. It can also be viewed as a replacement of the [Atmel AVR Xplained-minis core](https://github.com/AtmelUniversityFrance/atmel-avr-xmini-boardmanagermodule) contained in the Arduino distribution.
-
 * **ATtiny**: https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
   * ATtiny45 / ATtiny85 and ATtiny44 / ATtiny84 support
 
@@ -109,10 +103,10 @@ Have you added [Boards Manager](https://www.arduino.cc/en/guide/cores) installat
   * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
   * ATtiny441/841, 1634, 828 (optiboot support on 841/1634/828)
 
-* **ATtinyCore (Debug enabled)**: https://downloads.pyavrocd.io/package_debug_enabled_index.json
+* **ATtinyCore (Debug enabled)**: https://felias-fogg.github.io/ATTinyCore/package_drazzy.com_ATTinyCore_index.json
+  * ATTinyCore 1.5.2 by Spence Konde in a debug-enabled version
   * ATtiny25/45/85, 24/44/85, 261/461/861, 87/167, 48/88, 2313/4313
   * ATtiny441/841, 1634, 828 
-  * ATTinyCore 2.0.0-dev by Spence Konde in a [debug-enabled version](https://github.com/felias-fogg/ATTinyCore-debug-enabled)
 
 * **AutomationDirect.com**: https://raw.githubusercontent.com/facts-engineering/facts-engineering.github.io/master/package_productivity-P1AM-boardmanagermodule_index.json
   * [P1AM-100](https://facts-engineering.github.io/) The ProductivityOpen P1AM-100 is an automation platform compatible with Productivity1000 Series I/O modules, P1AM Series shields, and Arduino MKR format shields.
@@ -755,6 +749,12 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
   * Advanced interrupt handling support (basically ANY pin can be an interrupt).
   * Advanced pin settings include pull up, pull down, on both input and output
   * Project is still in a 'beta' state, but is fully functional for nearly all practical uses, and as 'Arduino compatible' as could be made possible.
+
+* **XMiniCore**: https://felias-fogg.github.io/XMiniCore/package_felias-fogg_XMiniCore_index.json
+  * ATmega328P Xplained Mini
+  * ATmega168BP Xplained Mini
+  * ATmega328PB Xplained Mini
+  * This is basically a [debug-enabled stripped-down version](https://github.com/felias-fogg/XMiniCore) of [MiniCore](https://github.com/MCUdude/MiniCore) to cater to needs of the Xplained Mini boards. It can also be viewed as a replacement of the [Atmel AVR Xplained-minis core](https://github.com/AtmelUniversityFrance/atmel-avr-xmini-boardmanagermodule) contained in the Arduino distribution.
 
 * **HelTec CubeCell**: https://github.com/HelTecAutomation/CubeCell-Arduino/releases/latest/download/package_CubeCell_index.json
   * Github project:  https://github.com/HelTecAutomation/CubeCell-Arduino
