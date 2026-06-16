@@ -502,6 +502,20 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
       * ng-beacon
       * Seeedstudio Tinyble
 
+* **ArduinoNRF** (nRF52840/nRF52833 bare-metal core): https://raw.githubusercontent.com/dunknowcoding/ArduinoNRF/main/package_arduinonrf_index.json
+  * GitHub: https://github.com/dunknowcoding/ArduinoNRF
+  * Maintainer: dunknowcoding (YouTube: NiusRobotLab)
+  * AliExpress ProMicro nRF52840
+  * nice!nano v2
+  * SuperMini nRF52840
+  * nRFMicro nRF52840
+  * Mini nRF52840
+  * XIAO-like nRF52840
+  * Generic nRF52840 Development Board
+  * Generic nRF52833 Development Board
+  * Pitaya Go nRF52840
+  * nRF52840 USB Dongle
+
 * **Northern Widget**: https://raw.githubusercontent.com/NorthernWidget/Arduino_Boards/master/package_NorthernWidget_index.json
   * ALog BottleLogger (legacy)
   * ALog BottleLogger v2
