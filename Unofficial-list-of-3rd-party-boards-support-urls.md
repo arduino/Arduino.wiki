@@ -615,6 +615,9 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
   * **SeeedJP ReButton**
       * Seeed ReButton
 
+* **SiFli**: https://github.com/OpenSiFli/ArduinoCore-zephyr/releases/latest/download/package_sifli_index.json or https://downloads.sifli.com/github_assets/OpenSiFli/ArduinoCore-zephyr/releases/latest/download/package_sifli_index_cn.json (Users in China can use this link to avoid failing to install due to network factors)
+  * Currently supports the SiFli SF32LB52 DevKit LCD board
+
 * **Simba**:
   * **Simba AVR**: https://raw.githubusercontent.com/eerimoq/simba-releases/master/arduino/avr/package_simba_avr_index.json
       * Arduino Mega
