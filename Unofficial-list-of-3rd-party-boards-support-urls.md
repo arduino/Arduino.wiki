@@ -522,7 +522,7 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
   * ATMega644p 8MHz
   * ATMega1284p 8MHz
 
-* NXP FRDM MCX Series (mcx-arduino-core)**: https://raw.githubusercontent.com/teddokano/mcx-arduino-core/main/package_nxp_mcx_index.json
+* **NXP FRDM MCX Series (mcx-arduino-core)**: https://raw.githubusercontent.com/teddokano/mcx-arduino-core/main/package_nxp_mcx_index.json
   * GitHub: https://github.com/teddokano/mcx-arduino-core
   * FRDM-MCXA153 (NXP Cortex-M33)
 
