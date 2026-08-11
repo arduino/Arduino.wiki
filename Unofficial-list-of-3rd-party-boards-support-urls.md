@@ -522,6 +522,10 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
   * ATMega644p 8MHz
   * ATMega1284p 8MHz
 
+* NXP FRDM MCX Series (mcx-arduino-core)**: https://raw.githubusercontent.com/teddokano/mcx-arduino-core/main/package_nxp_mcx_index.json
+  * GitHub: https://github.com/teddokano/mcx-arduino-core
+  * FRDM-MCXA153 (NXP Cortex-M33)
+
 * **OLIMEX**:
   * **OLIMEX (AVR BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/AVR/package_olimex_avr_index.json
     * Examples for OLIMEX AVR Arduino-like boards (OLIMEXINO-328, OLIMEXINO-32U4, OLIMEXINO-NANO, etc)
