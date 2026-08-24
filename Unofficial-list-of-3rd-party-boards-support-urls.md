@@ -525,6 +525,7 @@ https://github.com/bouffalolab/arduino-bouffalo/releases/latest/download/package
 * **NXP FRDM MCX Series (mcx-arduino-core)**: https://raw.githubusercontent.com/teddokano/mcx-arduino-core/main/package_nxp_mcx_index.json
   * GitHub: https://github.com/teddokano/mcx-arduino-core
   * FRDM-MCXA153 (NXP Cortex-M33)
+  * FRDM-MCXN947 (NXP Cortex-M33)
 
 * **OLIMEX**:
   * **OLIMEX (AVR BOARDS)**: https://raw.githubusercontent.com/OLIMEX/Arduino_configurations/master/AVR/package_olimex_avr_index.json
